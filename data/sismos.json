@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T17:45:22.601357Z",
+ "actualizado": "2026-11-28T17:50:20.573680Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 324
+   "n": 323
   }
  },
  "eventos": [
@@ -7569,24 +7569,6 @@
      "mag": 3.2,
      "tipo": "ml",
      "prof": 247.8,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261121174740_-26.32_-66.62",
-   "tiempo": "2026-11-21T17:47:40Z",
-   "lat": -26.32,
-   "lon": -66.62,
-   "prof": 10.0,
-   "lugar": "CATAMARCA, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 2.6,
-   "agencias": {
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "m",
-     "prof": 10.0,
      "url": null
     }
    }
