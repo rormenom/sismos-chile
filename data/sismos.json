@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-11-28T22:45:19.865336Z",
+ "actualizado": "2026-11-28T22:50:20.789389Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 270
+   "n": 271
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 320
+   "n": 321
   }
  },
  "eventos": [
+  {
+   "id": "20261128223650_-44.10_-73.22",
+   "tiempo": "2026-11-28T22:36:50Z",
+   "lat": -44.103,
+   "lon": -73.215,
+   "prof": 10.0,
+   "lugar": "48 km al E de Melinka",
+   "ref": "CSN",
+   "mag_max": 2.7,
+   "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 10.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395014.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 10.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261128221951_-53.67_-71.96",
    "tiempo": "2026-11-28T22:19:51Z",
