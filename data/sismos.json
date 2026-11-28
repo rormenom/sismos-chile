@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-11-28T17:30:29.121112Z",
+ "actualizado": "2026-11-28T17:35:28.077777Z",
  "fuentes": {
   "CSN": {
    "ok": true,
    "n": 273
   },
   "USGS": {
-   "ok": true,
-   "n": 7
+   "ok": false,
+   "error": "HTTP Error 504: Gateway Time-out"
   },
   "GFZ": {
    "ok": true,
@@ -653,12 +653,6 @@
      "prof": 78.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394891.html"
     },
-    "USGS": {
-     "mag": 4.6,
-     "tipo": "mb",
-     "prof": 78.805,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1k"
-    },
     "GFZ": {
      "mag": 4.4,
      "tipo": "Mw",
@@ -698,6 +692,30 @@
    }
   },
   {
+   "id": "20261128022508_-24.23_-67.07",
+   "tiempo": "2026-11-28T02:25:08.040000Z",
+   "lat": -24.225,
+   "lon": -67.066,
+   "prof": 180.0,
+   "lugar": "Chile-Argentina Border Region",
+   "ref": "GFZ",
+   "mag_max": 5.2,
+   "agencias": {
+    "GFZ": {
+     "mag": 5.1,
+     "tipo": "Mw",
+     "prof": 180.0,
+     "url": null
+    },
+    "EMSC": {
+     "mag": 5.2,
+     "tipo": "mw",
+     "prof": 192.0,
+     "url": null
+    }
+   }
+  },
+  {
    "id": "20261128022506_-24.00_-67.50",
    "tiempo": "2026-11-28T02:25:06Z",
    "lat": -24.0,
@@ -712,36 +730,6 @@
      "tipo": "Mw",
      "prof": 208.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394886.html"
-    }
-   }
-  },
-  {
-   "id": "20261128022505_-24.30_-67.24",
-   "tiempo": "2026-11-28T02:25:05.520000Z",
-   "lat": -24.299,
-   "lon": -67.236,
-   "prof": 174.617,
-   "lugar": "93 km W of San Antonio de los Cobres, Argentina",
-   "ref": "USGS",
-   "mag_max": 5.2,
-   "agencias": {
-    "USGS": {
-     "mag": 5.2,
-     "tipo": "mww",
-     "prof": 174.617,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1h"
-    },
-    "GFZ": {
-     "mag": 5.1,
-     "tipo": "Mw",
-     "prof": 180.0,
-     "url": null
-    },
-    "EMSC": {
-     "mag": 5.2,
-     "tipo": "mw",
-     "prof": 192.0,
-     "url": null
     }
    }
   },
@@ -4091,12 +4079,6 @@
      "prof": 51.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394408.html"
     },
-    "USGS": {
-     "mag": 4.6,
-     "tipo": "mb",
-     "prof": 50.858,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udb8"
-    },
     "GFZ": {
      "mag": 4.5,
      "tipo": "ML",
@@ -4420,12 +4402,6 @@
      "tipo": "Mw",
      "prof": 48.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394349.html"
-    },
-    "USGS": {
-     "mag": 4.8,
-     "tipo": "mwr",
-     "prof": 33.412,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud7h"
     },
     "GFZ": {
      "mag": 4.9,
@@ -6293,12 +6269,6 @@
      "prof": 118.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394080.html"
     },
-    "USGS": {
-     "mag": 4.5,
-     "tipo": "mb",
-     "prof": 123.268,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucuj"
-    },
     "EMSC": {
      "mag": 4.5,
      "tipo": "mb",
@@ -7509,31 +7479,13 @@
    "prof": 251.0,
    "lugar": "119 km al NE de Socaire",
    "ref": "CSN",
-   "mag_max": 4.9,
+   "mag_max": 4.99,
    "agencias": {
     "CSN": {
      "mag": 4.9,
      "tipo": "Mw",
      "prof": 251.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/393908.html"
-    }
-   }
-  },
-  {
-   "id": "20261121190303_-23.07_-66.49",
-   "tiempo": "2026-11-21T19:03:03.540000Z",
-   "lat": -23.068,
-   "lon": -66.488,
-   "prof": 203.882,
-   "lugar": "84 km WNW of El Aguilar, Argentina",
-   "ref": "USGS",
-   "mag_max": 4.99,
-   "agencias": {
-    "USGS": {
-     "mag": 4.9,
-     "tipo": "mb",
-     "prof": 203.882,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucni"
     },
     "GFZ": {
      "mag": 5.0,
@@ -7599,19 +7551,13 @@
    "prof": 128.0,
    "lugar": "23 km al SO de Ollagüe",
    "ref": "CSN",
-   "mag_max": 4.3,
+   "mag_max": 3.9,
    "agencias": {
     "CSN": {
      "mag": 3.9,
      "tipo": "Mlv",
      "prof": 128.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/393897.html"
-    },
-    "USGS": {
-     "mag": 4.3,
-     "tipo": "mb",
-     "prof": 124.788,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucn9"
     },
     "EMSC": {
      "mag": 3.9,
