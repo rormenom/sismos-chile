@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-11-28T22:30:23.532065Z",
+ "actualizado": "2026-11-28T22:35:16.976650Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 270
+   "n": 269
   },
   "USGS": {
    "ok": true,
@@ -22,19 +22,13 @@
   {
    "id": "20261128221951_-53.67_-72.05",
    "tiempo": "2026-11-28T22:19:51Z",
-   "lat": -53.668,
-   "lon": -72.052,
-   "prof": 27.0,
-   "lugar": "94 km al SO de Punta Arenas",
-   "ref": "CSN",
+   "lat": -53.67,
+   "lon": -72.05,
+   "prof": 27.5,
+   "lugar": "MAGALLANES, CHILE",
+   "ref": "EMSC",
    "mag_max": 2.5,
    "agencias": {
-    "CSN": {
-     "mag": 2.5,
-     "tipo": "Mlv",
-     "prof": 27.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395013.html"
-    },
     "EMSC": {
      "mag": 2.5,
      "tipo": "ml",
