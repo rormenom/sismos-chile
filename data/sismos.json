@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-11-28T22:15:23.629518Z",
+ "actualizado": "2026-11-28T22:20:21.320404Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 268
+   "n": 269
   },
   "USGS": {
    "ok": true,
@@ -15,30 +15,54 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 318
+   "n": 319
   }
  },
  "eventos": [
   {
-   "id": "20261128220751_-19.97_-69.78",
-   "tiempo": "2026-11-28T22:07:51Z",
-   "lat": -19.971,
-   "lon": -69.784,
-   "prof": 75.0,
-   "lugar": "32 km al N de Pozo Almonte",
+   "id": "20261128221253_-34.80_-71.79",
+   "tiempo": "2026-11-28T22:12:53Z",
+   "lat": -34.795,
+   "lon": -71.79,
+   "prof": 39.0,
+   "lugar": "21 km al NE de Vichuquén",
    "ref": "CSN",
-   "mag_max": 3.5,
+   "mag_max": 2.6,
    "agencias": {
     "CSN": {
-     "mag": 3.5,
+     "mag": 2.6,
      "tipo": "Mlv",
-     "prof": 75.0,
+     "prof": 39.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395012.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 39.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261128220750_-19.98_-69.78",
+   "tiempo": "2026-11-28T22:07:50Z",
+   "lat": -19.98,
+   "lon": -69.784,
+   "prof": 77.0,
+   "lugar": "31 km al N de Pozo Almonte",
+   "ref": "CSN",
+   "mag_max": 3.6,
+   "agencias": {
+    "CSN": {
+     "mag": 3.6,
+     "tipo": "Mlv",
+     "prof": 77.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395011.html"
     },
     "EMSC": {
-     "mag": 3.5,
+     "mag": 3.6,
      "tipo": "ml",
-     "prof": 75.0,
+     "prof": 76.6,
      "url": null
     }
    }
