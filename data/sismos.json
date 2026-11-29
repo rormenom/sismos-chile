@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T10:50:20.950309Z",
+ "actualizado": "2026-11-29T10:55:18.279778Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,10 +15,28 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 327
+   "n": 328
   }
  },
  "eventos": [
+  {
+   "id": "20261129105011_-32.25_-70.79",
+   "tiempo": "2026-11-29T10:50:11Z",
+   "lat": -32.25,
+   "lon": -70.79,
+   "prof": 75.4,
+   "lugar": "VALPARAISO, CHILE",
+   "ref": "EMSC",
+   "mag_max": 3.3,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.3,
+     "tipo": "ml",
+     "prof": 75.4,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261129103801_-32.14_-71.67",
    "tiempo": "2026-11-29T10:38:01Z",
