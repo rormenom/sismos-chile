@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T03:25:18.307996Z",
+ "actualizado": "2026-11-29T03:30:28.638584Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,16 +15,16 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 329
+   "n": 328
   }
  },
  "eventos": [
   {
-   "id": "20261129032027_-38.81_-73.49",
+   "id": "20261129032027_-38.79_-73.44",
    "tiempo": "2026-11-29T03:20:27Z",
-   "lat": -38.814,
-   "lon": -73.49,
-   "prof": 20.0,
+   "lat": -38.79,
+   "lon": -73.445,
+   "prof": 23.0,
    "lugar": "49 km al NO de Toltén",
    "ref": "CSN",
    "mag_max": 3.1,
@@ -32,13 +32,13 @@
     "CSN": {
      "mag": 3.1,
      "tipo": "Mlv",
-     "prof": 20.0,
+     "prof": 23.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395050.html"
     },
     "EMSC": {
      "mag": 3.1,
      "tipo": "ml",
-     "prof": 19.6,
+     "prof": 22.6,
      "url": null
     }
    }
@@ -7707,24 +7707,6 @@
      "mag": 2.7,
      "tipo": "ml",
      "prof": 101.2,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261122033014_-31.89_-68.03",
-   "tiempo": "2026-11-22T03:30:14Z",
-   "lat": -31.89,
-   "lon": -68.03,
-   "prof": 10.0,
-   "lugar": "SAN JUAN, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 2.6,
-   "agencias": {
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "m",
-     "prof": 10.0,
      "url": null
     }
    }
