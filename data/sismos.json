@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-11-29T22:55:17.984122Z",
+ "actualizado": "2026-11-29T23:00:37.277408Z",
  "fuentes": {
   "CSN": {
    "ok": true,
    "n": 276
   },
   "USGS": {
-   "ok": true,
-   "n": 7
+   "ok": false,
+   "error": "HTTP Error 504: Gateway Time-out"
   },
   "GFZ": {
    "ok": true,
@@ -980,21 +980,15 @@
    }
   },
   {
-   "id": "20261129002725_-31.53_-67.11",
-   "tiempo": "2026-11-29T00:27:25.579000Z",
-   "lat": -31.526,
-   "lon": -67.108,
-   "prof": 118.019,
-   "lugar": "104 km SSE of San Agustín de Valle Fértil, Argentina",
-   "ref": "USGS",
+   "id": "20261129002725_-31.52_-67.15",
+   "tiempo": "2026-11-29T00:27:25.780000Z",
+   "lat": -31.524,
+   "lon": -67.152,
+   "prof": 127.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
    "mag_max": 4.4,
    "agencias": {
-    "USGS": {
-     "mag": 4.4,
-     "tipo": "mb",
-     "prof": 118.019,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue84"
-    },
     "EMSC": {
      "mag": 4.4,
      "tipo": "mb",
@@ -1373,12 +1367,6 @@
      "prof": 122.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394966.html"
     },
-    "USGS": {
-     "mag": 4.2,
-     "tipo": "mb",
-     "prof": 132.35,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue4n"
-    },
     "EMSC": {
      "mag": 4.2,
      "tipo": "mb",
@@ -1426,12 +1414,6 @@
      "tipo": "Mlv",
      "prof": 22.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394961.html"
-    },
-    "USGS": {
-     "mag": 4.2,
-     "tipo": "mb",
-     "prof": 10,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue4l"
     },
     "EMSC": {
      "mag": 4.2,
@@ -1955,12 +1937,6 @@
      "prof": 78.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394891.html"
     },
-    "USGS": {
-     "mag": 4.6,
-     "tipo": "mb",
-     "prof": 78.805,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1k"
-    },
     "GFZ": {
      "mag": 4.4,
      "tipo": "Mw",
@@ -2000,6 +1976,30 @@
    }
   },
   {
+   "id": "20261128022508_-24.23_-67.07",
+   "tiempo": "2026-11-28T02:25:08.040000Z",
+   "lat": -24.225,
+   "lon": -67.066,
+   "prof": 180.0,
+   "lugar": "Chile-Argentina Border Region",
+   "ref": "GFZ",
+   "mag_max": 5.2,
+   "agencias": {
+    "GFZ": {
+     "mag": 5.1,
+     "tipo": "Mw",
+     "prof": 180.0,
+     "url": null
+    },
+    "EMSC": {
+     "mag": 5.2,
+     "tipo": "mw",
+     "prof": 192.0,
+     "url": null
+    }
+   }
+  },
+  {
    "id": "20261128022506_-24.00_-67.50",
    "tiempo": "2026-11-28T02:25:06Z",
    "lat": -24.0,
@@ -2014,36 +2014,6 @@
      "tipo": "Mw",
      "prof": 208.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394886.html"
-    }
-   }
-  },
-  {
-   "id": "20261128022505_-24.30_-67.24",
-   "tiempo": "2026-11-28T02:25:05.520000Z",
-   "lat": -24.299,
-   "lon": -67.236,
-   "prof": 174.617,
-   "lugar": "93 km W of San Antonio de los Cobres, Argentina",
-   "ref": "USGS",
-   "mag_max": 5.2,
-   "agencias": {
-    "USGS": {
-     "mag": 5.2,
-     "tipo": "mww",
-     "prof": 174.617,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1h"
-    },
-    "GFZ": {
-     "mag": 5.1,
-     "tipo": "Mw",
-     "prof": 180.0,
-     "url": null
-    },
-    "EMSC": {
-     "mag": 5.2,
-     "tipo": "mw",
-     "prof": 192.0,
-     "url": null
     }
    }
   },
@@ -5393,12 +5363,6 @@
      "prof": 51.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394408.html"
     },
-    "USGS": {
-     "mag": 4.6,
-     "tipo": "mb",
-     "prof": 50.858,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udb8"
-    },
     "GFZ": {
      "mag": 4.5,
      "tipo": "ML",
@@ -5722,12 +5686,6 @@
      "tipo": "Mw",
      "prof": 48.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394349.html"
-    },
-    "USGS": {
-     "mag": 4.8,
-     "tipo": "mwr",
-     "prof": 33.412,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud7h"
     },
     "GFZ": {
      "mag": 4.9,
