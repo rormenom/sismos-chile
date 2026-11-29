@@ -1,24 +1,66 @@
 {
- "actualizado": "2026-11-29T11:01:01.982055Z",
+ "actualizado": "2026-11-29T11:05:27.112755Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 282
+   "n": 283
   },
   "USGS": {
    "ok": true,
    "n": 8
   },
   "GFZ": {
-   "ok": false,
-   "error": "<urlopen error timed out>"
+   "ok": true,
+   "n": 5
   },
   "EMSC": {
    "ok": true,
-   "n": 328
+   "n": 330
   }
  },
  "eventos": [
+  {
+   "id": "20261129105906_-32.10_-71.63",
+   "tiempo": "2026-11-29T10:59:06Z",
+   "lat": -32.1,
+   "lon": -71.63,
+   "prof": 32.7,
+   "lugar": "OFFSHORE COQUIMBO, CHILE",
+   "ref": "EMSC",
+   "mag_max": 3.1,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 32.7,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261129105702_-32.12_-71.69",
+   "tiempo": "2026-11-29T10:57:02Z",
+   "lat": -32.123,
+   "lon": -71.685,
+   "prof": 29.0,
+   "lugar": "15 km al O de Pichidangui",
+   "ref": "CSN",
+   "mag_max": 3.4,
+   "agencias": {
+    "CSN": {
+     "mag": 3.4,
+     "tipo": "Mlv",
+     "prof": 29.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395099.html"
+    },
+    "EMSC": {
+     "mag": 3.4,
+     "tipo": "ml",
+     "prof": 29.5,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261129105011_-32.25_-70.78",
    "tiempo": "2026-11-29T10:50:11Z",
@@ -1451,6 +1493,12 @@
      "prof": 78.805,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1k"
     },
+    "GFZ": {
+     "mag": 4.4,
+     "tipo": "Mw",
+     "prof": 81.0,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.6,
      "tipo": "mb",
@@ -1516,6 +1564,12 @@
      "tipo": "mww",
      "prof": 174.617,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1h"
+    },
+    "GFZ": {
+     "mag": 5.1,
+     "tipo": "Mw",
+     "prof": 180.0,
+     "url": null
     },
     "EMSC": {
      "mag": 5.2,
@@ -2947,10 +3001,16 @@
    "lat": -27.926,
    "lon": -66.797,
    "prof": 203.1,
-   "lugar": "CATAMARCA, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 3.8,
+   "lugar": "Catamarca Province, Argentina",
+   "ref": "GFZ",
+   "mag_max": 4.3,
    "agencias": {
+    "GFZ": {
+     "mag": 4.3,
+     "tipo": "mb",
+     "prof": 203.1,
+     "url": null
+    },
     "EMSC": {
      "mag": 3.8,
      "tipo": "m",
@@ -4871,6 +4931,12 @@
      "prof": 50.858,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udb8"
     },
+    "GFZ": {
+     "mag": 4.5,
+     "tipo": "ML",
+     "prof": 21.4,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.6,
      "tipo": "mb",
@@ -5181,7 +5247,7 @@
    "prof": 48.0,
    "lugar": "23 km al SO de Huasco",
    "ref": "CSN",
-   "mag_max": 4.8,
+   "mag_max": 4.91,
    "agencias": {
     "CSN": {
      "mag": 4.8,
@@ -5194,6 +5260,12 @@
      "tipo": "mwr",
      "prof": 33.412,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud7h"
+    },
+    "GFZ": {
+     "mag": 4.9,
+     "tipo": "Mw",
+     "prof": 25.7,
+     "url": null
     },
     "EMSC": {
      "mag": 4.8,
