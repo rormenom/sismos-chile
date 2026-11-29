@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-11-29T08:05:18.650017Z",
+ "actualizado": "2026-11-29T08:10:20.682333Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 279
+   "n": 280
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 327
+   "n": 328
   }
  },
  "eventos": [
+  {
+   "id": "20261129075535_-24.18_-67.52",
+   "tiempo": "2026-11-29T07:55:35Z",
+   "lat": -24.177,
+   "lon": -67.524,
+   "prof": 219.0,
+   "lugar": "75 km al SE de Socaire",
+   "ref": "CSN",
+   "mag_max": 3.1,
+   "agencias": {
+    "CSN": {
+     "mag": 3.1,
+     "tipo": "Mlv",
+     "prof": 219.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395076.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 219.3,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261129071530_-21.81_-67.55",
    "tiempo": "2026-11-29T07:15:30Z",
@@ -357,7 +381,7 @@
    "prof": 118.019,
    "lugar": "104 km SSE of San Agustín de Valle Fértil, Argentina",
    "ref": "USGS",
-   "mag_max": 4.5,
+   "mag_max": 4.4,
    "agencias": {
     "USGS": {
      "mag": 4.4,
@@ -366,9 +390,9 @@
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue84"
     },
     "EMSC": {
-     "mag": 4.5,
-     "tipo": "m",
-     "prof": 118.0,
+     "mag": 4.4,
+     "tipo": "mb",
+     "prof": 127.0,
      "url": null
     }
    }
