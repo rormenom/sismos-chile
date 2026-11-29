@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-11-29T11:05:27.112755Z",
+ "actualizado": "2026-11-29T11:10:21.301233Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 283
+   "n": 285
   },
   "USGS": {
    "ok": true,
@@ -15,20 +15,50 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 330
+   "n": 331
   }
  },
  "eventos": [
   {
+   "id": "20261129110259_-31.63_-71.17",
+   "tiempo": "2026-11-29T11:02:59Z",
+   "lat": -31.631,
+   "lon": -71.174,
+   "prof": 59.0,
+   "lugar": "1 km al O de Illapel",
+   "ref": "CSN",
+   "mag_max": 2.9,
+   "agencias": {
+    "CSN": {
+     "mag": 2.9,
+     "tipo": "Mlv",
+     "prof": 59.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395102.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 58.6,
+     "url": null
+    }
+   }
+  },
+  {
    "id": "20261129105906_-32.10_-71.63",
    "tiempo": "2026-11-29T10:59:06Z",
-   "lat": -32.1,
-   "lon": -71.63,
-   "prof": 32.7,
-   "lugar": "OFFSHORE COQUIMBO, CHILE",
-   "ref": "EMSC",
+   "lat": -32.105,
+   "lon": -71.631,
+   "prof": 33.0,
+   "lugar": "10 km al O de Pichidangui",
+   "ref": "CSN",
    "mag_max": 3.1,
    "agencias": {
+    "CSN": {
+     "mag": 3.1,
+     "tipo": "Mlv",
+     "prof": 33.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395098.html"
+    },
     "EMSC": {
      "mag": 3.1,
      "tipo": "ml",
