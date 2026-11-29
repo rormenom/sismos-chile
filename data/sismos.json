@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T17:40:25.444484Z",
+ "actualizado": "2026-11-29T17:45:19.817747Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 327
+   "n": 326
   }
  },
  "eventos": [
@@ -188,25 +188,25 @@
    }
   },
   {
-   "id": "20261129132531_-30.90_-71.32",
-   "tiempo": "2026-11-29T13:25:31Z",
-   "lat": -30.896,
-   "lon": -71.323,
-   "prof": 53.0,
-   "lugar": "10 km al SO de Punitaqui",
+   "id": "20261129132530_-30.90_-71.34",
+   "tiempo": "2026-11-29T13:25:30Z",
+   "lat": -30.901,
+   "lon": -71.342,
+   "prof": 54.0,
+   "lugar": "11 km al SO de Punitaqui",
    "ref": "CSN",
-   "mag_max": 3.9,
+   "mag_max": 4.1,
    "agencias": {
     "CSN": {
-     "mag": 3.9,
+     "mag": 4.1,
      "tipo": "Mlv",
-     "prof": 53.0,
+     "prof": 54.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395118.html"
     },
     "EMSC": {
-     "mag": 3.9,
+     "mag": 4.1,
      "tipo": "ml",
-     "prof": 53.1,
+     "prof": 54.4,
      "url": null
     }
    }
@@ -7683,24 +7683,6 @@
      "mag": 3.3,
      "tipo": "m",
      "prof": 222.9,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261122174303_-31.41_-68.43",
-   "tiempo": "2026-11-22T17:43:03Z",
-   "lat": -31.41,
-   "lon": -68.43,
-   "prof": 97.0,
-   "lugar": "SAN JUAN, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 2.5,
-   "agencias": {
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "m",
-     "prof": 97.0,
      "url": null
     }
    }
