@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-11-29T21:45:23.349637Z",
+ "actualizado": "2026-11-29T21:50:20.208796Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 276
+   "n": 275
   },
   "USGS": {
    "ok": true,
-   "n": 8
+   "n": 7
   },
   "GFZ": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 322
+   "n": 321
   }
  },
  "eventos": [
@@ -7551,36 +7551,6 @@
      "mag": 3.1,
      "tipo": "ml",
      "prof": 102.1,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261122214731_-21.88_-68.67",
-   "tiempo": "2026-11-22T21:47:31Z",
-   "lat": -21.881,
-   "lon": -68.665,
-   "prof": 118.0,
-   "lugar": "71 km al NE de Calama",
-   "ref": "CSN",
-   "mag_max": 4.6,
-   "agencias": {
-    "CSN": {
-     "mag": 4.6,
-     "tipo": "Mw",
-     "prof": 118.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394080.html"
-    },
-    "USGS": {
-     "mag": 4.5,
-     "tipo": "mb",
-     "prof": 123.268,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucuj"
-    },
-    "EMSC": {
-     "mag": 4.5,
-     "tipo": "mb",
-     "prof": 118.0,
      "url": null
     }
    }
