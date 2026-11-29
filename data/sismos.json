@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T15:15:21.501984Z",
+ "actualizado": "2026-11-29T15:20:20.756323Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 325
+   "n": 324
   }
  },
  "eventos": [
@@ -23,12 +23,18 @@
    "id": "20261129150853_-19.73_-69.23",
    "tiempo": "2026-11-29T15:08:53Z",
    "lat": -19.73,
-   "lon": -69.23,
-   "prof": 92.1,
-   "lugar": "TARAPACA, CHILE",
-   "ref": "EMSC",
+   "lon": -69.233,
+   "prof": 92.0,
+   "lugar": "51 km al SE de Camiña",
+   "ref": "CSN",
    "mag_max": 3.3,
    "agencias": {
+    "CSN": {
+     "mag": 3.3,
+     "tipo": "Mlv",
+     "prof": 92.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395130.html"
+    },
     "EMSC": {
      "mag": 3.3,
      "tipo": "ml",
@@ -7623,30 +7629,6 @@
      "mag": 2.7,
      "tipo": "ml",
      "prof": 145.4,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261122151946_-31.80_-72.11",
-   "tiempo": "2026-11-22T15:19:46Z",
-   "lat": -31.797,
-   "lon": -72.107,
-   "prof": 25.0,
-   "lugar": "58 km al O de Los Vilos",
-   "ref": "CSN",
-   "mag_max": 3.5,
-   "agencias": {
-    "CSN": {
-     "mag": 3.5,
-     "tipo": "Mlv",
-     "prof": 25.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394030.html"
-    },
-    "EMSC": {
-     "mag": 3.5,
-     "tipo": "ml",
-     "prof": 24.5,
      "url": null
     }
    }
