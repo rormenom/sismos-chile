@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-11-29T12:55:21.688761Z",
+ "actualizado": "2026-11-29T13:00:26.634742Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 281
+   "n": 282
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 327
+   "n": 328
   }
  },
  "eventos": [
+  {
+   "id": "20261129125058_-36.61_-74.57",
+   "tiempo": "2026-11-29T12:50:58Z",
+   "lat": -36.607,
+   "lon": -74.568,
+   "prof": 20.0,
+   "lugar": "132 km al NO de Arauco",
+   "ref": "CSN",
+   "mag_max": 3.7,
+   "agencias": {
+    "CSN": {
+     "mag": 3.7,
+     "tipo": "Mlv",
+     "prof": 20.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395107.html"
+    },
+    "EMSC": {
+     "mag": 3.7,
+     "tipo": "ml",
+     "prof": 20.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261129114730_-31.39_-68.60",
    "tiempo": "2026-11-29T11:47:30Z",
