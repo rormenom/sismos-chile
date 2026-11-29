@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-11-29T13:10:24.663440Z",
+ "actualizado": "2026-11-29T13:15:21.903668Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 283
+   "n": 284
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 329
+   "n": 330
   }
  },
  "eventos": [
+  {
+   "id": "20261129130821_-37.65_-72.11",
+   "tiempo": "2026-11-29T13:08:21Z",
+   "lat": -37.65,
+   "lon": -72.108,
+   "prof": 60.0,
+   "lugar": "29 km al SE de Los Ángeles",
+   "ref": "CSN",
+   "mag_max": 2.5,
+   "agencias": {
+    "CSN": {
+     "mag": 2.5,
+     "tipo": "Mlv",
+     "prof": 60.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395114.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 60.1,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261129125141_-25.22_-69.83",
    "tiempo": "2026-11-29T12:51:41Z",
