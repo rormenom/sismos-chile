@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T18:05:20.572831Z",
+ "actualizado": "2026-11-29T18:09:15.181105Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -238,23 +238,23 @@
   {
    "id": "20261129130818_-37.70_-72.00",
    "tiempo": "2026-11-29T13:08:18Z",
-   "lat": -37.698,
-   "lon": -71.996,
-   "prof": 81.0,
+   "lat": -37.704,
+   "lon": -72.001,
+   "prof": 89.0,
    "lugar": "37 km al NO de Ralco",
    "ref": "CSN",
-   "mag_max": 2.7,
+   "mag_max": 2.8,
    "agencias": {
     "CSN": {
-     "mag": 2.7,
+     "mag": 2.8,
      "tipo": "Mlv",
-     "prof": 81.0,
+     "prof": 89.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395114.html"
     },
     "EMSC": {
-     "mag": 2.7,
+     "mag": 2.8,
      "tipo": "ml",
-     "prof": 81.5,
+     "prof": 88.6,
      "url": null
     }
    }
