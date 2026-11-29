@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-11-28T23:55:18.889209Z",
+ "actualizado": "2026-11-29T00:00:31.594715Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 272
+   "n": 273
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,52 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 321
+   "n": 323
   }
  },
  "eventos": [
+  {
+   "id": "20261128235556_-23.76_-67.08",
+   "tiempo": "2026-11-28T23:55:56Z",
+   "lat": -23.76,
+   "lon": -67.08,
+   "prof": 231.7,
+   "lugar": "JUJUY, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 3.3,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.3,
+     "tipo": "ml",
+     "prof": 231.7,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261128235405_-31.31_-70.41",
+   "tiempo": "2026-11-28T23:54:05Z",
+   "lat": -31.308,
+   "lon": -70.408,
+   "prof": 95.0,
+   "lugar": "58 km al E de Combarbalá",
+   "ref": "CSN",
+   "mag_max": 3.0,
+   "agencias": {
+    "CSN": {
+     "mag": 3.0,
+     "tipo": "Mlv",
+     "prof": 95.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395022.html"
+    },
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "ml",
+     "prof": 94.6,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261128232545_-20.92_-69.06",
    "tiempo": "2026-11-28T23:25:45Z",
