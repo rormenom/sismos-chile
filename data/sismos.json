@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T03:20:23.577464Z",
+ "actualizado": "2026-11-29T03:25:18.307996Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261129032027_-38.81_-73.49",
+   "tiempo": "2026-11-29T03:20:27Z",
+   "lat": -38.814,
+   "lon": -73.49,
+   "prof": 20.0,
+   "lugar": "49 km al NO de Toltén",
+   "ref": "CSN",
+   "mag_max": 3.1,
+   "agencias": {
+    "CSN": {
+     "mag": 3.1,
+     "tipo": "Mlv",
+     "prof": 20.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395050.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 19.6,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261129030046_-21.61_-68.54",
    "tiempo": "2026-11-29T03:00:46Z",
@@ -7701,30 +7725,6 @@
      "mag": 2.6,
      "tipo": "m",
      "prof": 10.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261122032206_-21.29_-70.05",
-   "tiempo": "2026-11-22T03:22:06Z",
-   "lat": -21.29,
-   "lon": -70.05,
-   "prof": 33.0,
-   "lugar": "56 km al S de Patache",
-   "ref": "CSN",
-   "mag_max": 2.6,
-   "agencias": {
-    "CSN": {
-     "mag": 2.6,
-     "tipo": "Mlv",
-     "prof": 33.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/393954.html"
-    },
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "ml",
-     "prof": 32.7,
      "url": null
     }
    }
