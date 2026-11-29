@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-11-29T17:20:20.438985Z",
+ "actualizado": "2026-11-29T17:25:23.612750Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 280
+   "n": 281
   },
   "USGS": {
    "ok": true,
@@ -46,13 +46,19 @@
   {
    "id": "20261129170551_-27.69_-70.52",
    "tiempo": "2026-11-29T17:05:51Z",
-   "lat": -27.69,
-   "lon": -70.52,
+   "lat": -27.689,
+   "lon": -70.523,
    "prof": 81.0,
-   "lugar": "ATACAMA, CHILE",
-   "ref": "EMSC",
+   "lugar": "41 km al SO de Copiapó",
+   "ref": "CSN",
    "mag_max": 3.3,
    "agencias": {
+    "CSN": {
+     "mag": 3.3,
+     "tipo": "Mlv",
+     "prof": 81.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395145.html"
+    },
     "EMSC": {
      "mag": 3.3,
      "tipo": "ml",
