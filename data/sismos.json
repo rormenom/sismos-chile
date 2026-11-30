@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T19:40:53.772777Z",
+ "actualizado": "2026-11-30T19:45:40.417750Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -10,8 +10,8 @@
    "n": 8
   },
   "GFZ": {
-   "ok": false,
-   "error": "<urlopen error timed out>"
+   "ok": true,
+   "n": 7
   },
   "EMSC": {
    "ok": true,
@@ -171,6 +171,24 @@
      "mag": 2.8,
      "tipo": "ml",
      "prof": 77.7,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261130151641_-41.83_-71.30",
+   "tiempo": "2026-11-30T15:16:41.620000Z",
+   "lat": -41.825,
+   "lon": -71.299,
+   "prof": 204.8,
+   "lugar": "Southern Chile-Argentina Border Region",
+   "ref": "GFZ",
+   "mag_max": 4.51,
+   "agencias": {
+    "GFZ": {
+     "mag": 4.5,
+     "tipo": "mb",
+     "prof": 204.8,
      "url": null
     }
    }
@@ -1853,6 +1871,12 @@
      "prof": 118.019,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue84"
     },
+    "GFZ": {
+     "mag": 4.4,
+     "tipo": "mb",
+     "prof": 142.8,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.4,
      "tipo": "mb",
@@ -2819,6 +2843,12 @@
      "prof": 78.805,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1k"
     },
+    "GFZ": {
+     "mag": 4.4,
+     "tipo": "Mw",
+     "prof": 81.0,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.6,
      "tipo": "mb",
@@ -2884,6 +2914,12 @@
      "tipo": "mww",
      "prof": 174.617,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1h"
+    },
+    "GFZ": {
+     "mag": 5.1,
+     "tipo": "Mw",
+     "prof": 180.0,
+     "url": null
     },
     "EMSC": {
      "mag": 5.2,
@@ -4315,10 +4351,16 @@
    "lat": -27.926,
    "lon": -66.797,
    "prof": 203.1,
-   "lugar": "CATAMARCA, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 3.8,
+   "lugar": "Catamarca Province, Argentina",
+   "ref": "GFZ",
+   "mag_max": 4.3,
    "agencias": {
+    "GFZ": {
+     "mag": 4.3,
+     "tipo": "mb",
+     "prof": 203.1,
+     "url": null
+    },
     "EMSC": {
      "mag": 3.8,
      "tipo": "m",
@@ -6239,6 +6281,12 @@
      "prof": 50.858,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udb8"
     },
+    "GFZ": {
+     "mag": 4.5,
+     "tipo": "ML",
+     "prof": 21.4,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.6,
      "tipo": "mb",
@@ -6549,7 +6597,7 @@
    "prof": 48.0,
    "lugar": "23 km al SO de Huasco",
    "ref": "CSN",
-   "mag_max": 4.8,
+   "mag_max": 4.91,
    "agencias": {
     "CSN": {
      "mag": 4.8,
@@ -6562,6 +6610,12 @@
      "tipo": "mwr",
      "prof": 33.412,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud7h"
+    },
+    "GFZ": {
+     "mag": 4.9,
+     "tipo": "Mw",
+     "prof": 25.7,
+     "url": null
     },
     "EMSC": {
      "mag": 4.8,
