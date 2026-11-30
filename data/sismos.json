@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T08:05:20.378349Z",
+ "actualizado": "2026-11-30T08:10:29.906763Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "GFZ": {
    "ok": true,
-   "n": 5
+   "n": 6
   },
   "EMSC": {
    "ok": true,
@@ -1390,6 +1390,12 @@
      "tipo": "mb",
      "prof": 118.019,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue84"
+    },
+    "GFZ": {
+     "mag": 4.4,
+     "tipo": "mb",
+     "prof": 142.8,
+     "url": null
     },
     "EMSC": {
      "mag": 4.4,
