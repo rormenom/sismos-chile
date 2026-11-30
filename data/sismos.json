@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T21:50:20.426800Z",
+ "actualizado": "2026-11-30T21:55:20.264940Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261130214501_-21.17_-67.94",
+   "tiempo": "2026-11-30T21:45:01Z",
+   "lat": -21.173,
+   "lon": -67.944,
+   "prof": 168.0,
+   "lugar": "33 km al E de Ollagüe",
+   "ref": "CSN",
+   "mag_max": 2.8,
+   "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 168.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395398.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 168.4,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261130205651_-29.82_-71.57",
    "tiempo": "2026-11-30T20:56:51Z",
@@ -7497,30 +7521,6 @@
      "mag": 2.6,
      "tipo": "m",
      "prof": 74.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261123215047_-24.11_-67.36",
-   "tiempo": "2026-11-23T21:50:47Z",
-   "lat": -24.115,
-   "lon": -67.359,
-   "prof": 199.0,
-   "lugar": "80 km al SE de Socaire",
-   "ref": "CSN",
-   "mag_max": 3.3,
-   "agencias": {
-    "CSN": {
-     "mag": 3.3,
-     "tipo": "Mlv",
-     "prof": 199.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394252.html"
-    },
-    "EMSC": {
-     "mag": 3.3,
-     "tipo": "ml",
-     "prof": 198.5,
      "url": null
     }
    }
