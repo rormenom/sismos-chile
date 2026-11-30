@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T06:50:20.143452Z",
+ "actualizado": "2026-11-30T06:55:21.566371Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,10 +15,28 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 317
+   "n": 318
   }
  },
  "eventos": [
+  {
+   "id": "20261130064740_-20.91_-69.20",
+   "tiempo": "2026-11-30T06:47:40Z",
+   "lat": -20.91,
+   "lon": -69.2,
+   "prof": 111.7,
+   "lugar": "TARAPACA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 2.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 111.7,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261130062316_-30.59_-71.57",
    "tiempo": "2026-11-30T06:23:16Z",
