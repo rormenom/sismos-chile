@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T15:30:36.456418Z",
+ "actualizado": "2026-11-30T15:35:26.525155Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -10,8 +10,8 @@
    "n": 7
   },
   "GFZ": {
-   "ok": true,
-   "n": 6
+   "ok": false,
+   "error": "HTTP Error 502: Bad Gateway"
   },
   "EMSC": {
    "ok": true,
@@ -1673,12 +1673,6 @@
      "prof": 118.019,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue84"
     },
-    "GFZ": {
-     "mag": 4.4,
-     "tipo": "mb",
-     "prof": 142.8,
-     "url": null
-    },
     "EMSC": {
      "mag": 4.4,
      "tipo": "mb",
@@ -2645,12 +2639,6 @@
      "prof": 78.805,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1k"
     },
-    "GFZ": {
-     "mag": 4.4,
-     "tipo": "Mw",
-     "prof": 81.0,
-     "url": null
-    },
     "EMSC": {
      "mag": 4.6,
      "tipo": "mb",
@@ -2716,12 +2704,6 @@
      "tipo": "mww",
      "prof": 174.617,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1h"
-    },
-    "GFZ": {
-     "mag": 5.1,
-     "tipo": "Mw",
-     "prof": 180.0,
-     "url": null
     },
     "EMSC": {
      "mag": 5.2,
@@ -4153,16 +4135,10 @@
    "lat": -27.926,
    "lon": -66.797,
    "prof": 203.1,
-   "lugar": "Catamarca Province, Argentina",
-   "ref": "GFZ",
-   "mag_max": 4.3,
+   "lugar": "CATAMARCA, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 3.8,
    "agencias": {
-    "GFZ": {
-     "mag": 4.3,
-     "tipo": "mb",
-     "prof": 203.1,
-     "url": null
-    },
     "EMSC": {
      "mag": 3.8,
      "tipo": "m",
@@ -6083,12 +6059,6 @@
      "prof": 50.858,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udb8"
     },
-    "GFZ": {
-     "mag": 4.5,
-     "tipo": "ML",
-     "prof": 21.4,
-     "url": null
-    },
     "EMSC": {
      "mag": 4.6,
      "tipo": "mb",
@@ -6399,7 +6369,7 @@
    "prof": 48.0,
    "lugar": "23 km al SO de Huasco",
    "ref": "CSN",
-   "mag_max": 4.91,
+   "mag_max": 4.8,
    "agencias": {
     "CSN": {
      "mag": 4.8,
@@ -6412,12 +6382,6 @@
      "tipo": "mwr",
      "prof": 33.412,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud7h"
-    },
-    "GFZ": {
-     "mag": 4.9,
-     "tipo": "Mw",
-     "prof": 25.7,
-     "url": null
     },
     "EMSC": {
      "mag": 4.8,
