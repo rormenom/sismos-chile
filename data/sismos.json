@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T07:25:17.621127Z",
+ "actualizado": "2026-11-30T07:30:23.531381Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 319
+   "n": 318
   }
  },
  "eventos": [
@@ -7491,24 +7491,6 @@
      "mag": 4.1,
      "tipo": "ml",
      "prof": 40.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261123072837_-30.36_-68.35",
-   "tiempo": "2026-11-23T07:28:37Z",
-   "lat": -30.36,
-   "lon": -68.35,
-   "prof": 10.0,
-   "lugar": "SAN JUAN, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 3.9,
-   "agencias": {
-    "EMSC": {
-     "mag": 3.9,
-     "tipo": "m",
-     "prof": 10.0,
      "url": null
     }
    }
