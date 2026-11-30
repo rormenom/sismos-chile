@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-11-30T06:05:20.246583Z",
+ "actualizado": "2026-11-30T06:10:21.839887Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 270
+   "n": 271
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,52 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 315
+   "n": 317
   }
  },
  "eventos": [
+  {
+   "id": "20261130060354_-38.74_-74.87",
+   "tiempo": "2026-11-30T06:03:54Z",
+   "lat": -38.74,
+   "lon": -74.87,
+   "prof": 24.7,
+   "lugar": "OFF COAST OF ARAUCANIA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 3.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.5,
+     "tipo": "ml",
+     "prof": 24.7,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261130060021_-34.61_-71.40",
+   "tiempo": "2026-11-30T06:00:21Z",
+   "lat": -34.606,
+   "lon": -71.404,
+   "prof": 74.0,
+   "lugar": "5 km al NO de Santa Cruz",
+   "ref": "CSN",
+   "mag_max": 2.8,
+   "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 74.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395245.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 73.9,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261130055056_-31.20_-68.46",
    "tiempo": "2026-11-30T05:50:56Z",
