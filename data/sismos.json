@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-11-30T13:15:24.408999Z",
+ "actualizado": "2026-11-30T13:20:21.346191Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 270
+   "n": 269
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 317
+   "n": 316
   }
  },
  "eventos": [
@@ -7280,10 +7280,10 @@
    }
   },
   {
-   "id": "20261123174735_-41.61_-73.96",
-   "tiempo": "2026-11-23T17:47:35Z",
-   "lat": -41.608,
-   "lon": -73.96,
+   "id": "20261123174734_-41.61_-73.97",
+   "tiempo": "2026-11-23T17:47:34Z",
+   "lat": -41.607,
+   "lon": -73.967,
    "prof": 17.0,
    "lugar": "31 km al NO de Ancud",
    "ref": "CSN",
@@ -7431,30 +7431,6 @@
      "mag": 2.6,
      "tipo": "ml",
      "prof": 135.5,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261123131734_-21.77_-68.55",
-   "tiempo": "2026-11-23T13:17:34Z",
-   "lat": -21.775,
-   "lon": -68.551,
-   "prof": 122.0,
-   "lugar": "68 km al SO de Ollagüe",
-   "ref": "CSN",
-   "mag_max": 2.5,
-   "agencias": {
-    "CSN": {
-     "mag": 2.5,
-     "tipo": "Mlv",
-     "prof": 122.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394199.html"
-    },
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "ml",
-     "prof": 122.0,
      "url": null
     }
    }
