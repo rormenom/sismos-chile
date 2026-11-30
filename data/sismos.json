@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T17:05:28.921215Z",
+ "actualizado": "2026-11-30T17:10:29.640198Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 322
+   "n": 321
   }
  },
  "eventos": [
@@ -7569,24 +7569,6 @@
      "mag": 3.0,
      "tipo": "ml",
      "prof": 222.5,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261123170722_-17.05_-71.16",
-   "tiempo": "2026-11-23T17:07:22Z",
-   "lat": -17.05,
-   "lon": -71.16,
-   "prof": 40.0,
-   "lugar": "NEAR COAST OF SOUTHERN PERU",
-   "ref": "EMSC",
-   "mag_max": 3.7,
-   "agencias": {
-    "EMSC": {
-     "mag": 3.7,
-     "tipo": "m",
-     "prof": 40.0,
      "url": null
     }
    }
