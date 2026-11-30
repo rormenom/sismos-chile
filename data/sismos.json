@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-11-30T09:35:17.362645Z",
+ "actualizado": "2026-11-30T09:40:20.208311Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 273
+   "n": 272
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 319
+   "n": 318
   }
  },
  "eventos": [
@@ -7485,30 +7485,6 @@
      "mag": 3.6,
      "tipo": "ml",
      "prof": 130.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261123093644_-31.76_-72.15",
-   "tiempo": "2026-11-23T09:36:44Z",
-   "lat": -31.762,
-   "lon": -72.146,
-   "prof": 40.0,
-   "lugar": "62 km al O de Los Vilos",
-   "ref": "CSN",
-   "mag_max": 2.6,
-   "agencias": {
-    "CSN": {
-     "mag": 2.6,
-     "tipo": "Mlv",
-     "prof": 40.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394172.html"
-    },
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "ml",
-     "prof": 39.8,
      "url": null
     }
    }
