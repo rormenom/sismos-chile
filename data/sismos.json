@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T05:10:20.206011Z",
+ "actualizado": "2026-12-01T05:15:23.135598Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,30 +15,48 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 322
+   "n": 323
   }
  },
  "eventos": [
   {
-   "id": "20261201050531_-22.88_-67.03",
-   "tiempo": "2026-12-01T05:05:31Z",
-   "lat": -22.879,
-   "lon": -67.031,
-   "prof": 257.0,
-   "lugar": "118 km al NE de Socaire",
+   "id": "20261201050946_-19.60_-70.70",
+   "tiempo": "2026-12-01T05:09:46Z",
+   "lat": -19.6,
+   "lon": -70.7,
+   "prof": 20.0,
+   "lugar": "OFFSHORE TARAPACA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 2.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 20.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261201050530_-23.16_-66.84",
+   "tiempo": "2026-12-01T05:05:30Z",
+   "lat": -23.156,
+   "lon": -66.844,
+   "prof": 237.0,
+   "lugar": "117 km al NE de Socaire",
    "ref": "CSN",
-   "mag_max": 3.7,
+   "mag_max": 3.8,
    "agencias": {
     "CSN": {
-     "mag": 3.7,
+     "mag": 3.8,
      "tipo": "Mlv",
-     "prof": 257.0,
+     "prof": 237.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395447.html"
     },
     "EMSC": {
-     "mag": 3.7,
+     "mag": 3.8,
      "tipo": "ml",
-     "prof": 257.2,
+     "prof": 237.1,
      "url": null
     }
    }
