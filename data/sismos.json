@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-01T23:10:23.460166Z",
+ "actualizado": "2026-12-01T23:15:20.935299Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 256
+   "n": 255
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 303
+   "n": 302
   }
  },
  "eventos": [
@@ -7113,30 +7113,6 @@
      "mag": 2.5,
      "tipo": "m",
      "prof": 103.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261124231433_-29.26_-69.61",
-   "tiempo": "2026-11-24T23:14:33Z",
-   "lat": -29.258,
-   "lon": -69.613,
-   "prof": 99.0,
-   "lugar": "101 km al SE de Alto del Carmen",
-   "ref": "CSN",
-   "mag_max": 2.8,
-   "agencias": {
-    "CSN": {
-     "mag": 2.8,
-     "tipo": "Mlv",
-     "prof": 99.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394426.html"
-    },
-    "EMSC": {
-     "mag": 2.7,
-     "tipo": "ml",
-     "prof": 98.8,
      "url": null
     }
    }
