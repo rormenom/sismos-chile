@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T05:00:33.141284Z",
+ "actualizado": "2026-12-01T05:05:18.297645Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -44,25 +44,25 @@
    }
   },
   {
-   "id": "20261201043119_-30.47_-69.36",
+   "id": "20261201043119_-30.47_-69.32",
    "tiempo": "2026-12-01T04:31:19Z",
-   "lat": -30.47,
-   "lon": -69.36,
-   "prof": 10.0,
-   "lugar": "121 km al E de Paihuano",
+   "lat": -30.467,
+   "lon": -69.316,
+   "prof": 6.0,
+   "lugar": "125 km al E de Paihuano",
    "ref": "CSN",
    "mag_max": 3.6,
    "agencias": {
     "CSN": {
      "mag": 3.6,
      "tipo": "Mlv",
-     "prof": 10.0,
+     "prof": 6.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395440.html"
     },
     "EMSC": {
      "mag": 3.6,
      "tipo": "ml",
-     "prof": 10.0,
+     "prof": 6.1,
      "url": null
     }
    }
