@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T08:30:26.940259Z",
+ "actualizado": "2026-12-01T08:35:18.699178Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -51,7 +51,7 @@
    "prof": 101.1,
    "lugar": "San Juan Province, Argentina",
    "ref": "GFZ",
-   "mag_max": 4.18,
+   "mag_max": 4.2,
    "agencias": {
     "GFZ": {
      "mag": 4.2,
@@ -60,9 +60,9 @@
      "url": null
     },
     "EMSC": {
-     "mag": 4.0,
-     "tipo": "m",
-     "prof": 101.1,
+     "mag": 4.2,
+     "tipo": "ml",
+     "prof": 108.0,
      "url": null
     }
    }
