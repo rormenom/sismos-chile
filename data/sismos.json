@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-01T05:20:21.464232Z",
+ "actualizado": "2026-12-01T05:25:17.777019Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 275
+   "n": 276
   },
   "USGS": {
    "ok": true,
@@ -46,13 +46,19 @@
   {
    "id": "20261201050720_-31.96_-71.46",
    "tiempo": "2026-12-01T05:07:20Z",
-   "lat": -31.96,
-   "lon": -71.46,
-   "prof": 38.3,
-   "lugar": "COQUIMBO, CHILE",
-   "ref": "EMSC",
+   "lat": -31.962,
+   "lon": -71.463,
+   "prof": 38.0,
+   "lugar": "7 km al SE de Los Vilos",
+   "ref": "CSN",
    "mag_max": 2.5,
    "agencias": {
+    "CSN": {
+     "mag": 2.5,
+     "tipo": "Mlv",
+     "prof": 38.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395448.html"
+    },
     "EMSC": {
      "mag": 2.5,
      "tipo": "ml",
