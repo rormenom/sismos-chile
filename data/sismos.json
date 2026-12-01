@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-01T20:25:21.950756Z",
+ "actualizado": "2026-12-01T20:30:29.088538Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 260
+   "n": 258
   },
   "USGS": {
    "ok": true,
-   "n": 10
+   "n": 9
   },
   "GFZ": {
    "ok": true,
-   "n": 8
+   "n": 7
   },
   "EMSC": {
    "ok": true,
-   "n": 306
+   "n": 305
   }
  },
  "eventos": [
@@ -7185,60 +7185,6 @@
      "mag": 2.9,
      "tipo": "ml",
      "prof": 102.7,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261124202818_-32.59_-71.22",
-   "tiempo": "2026-11-24T20:28:18Z",
-   "lat": -32.59,
-   "lon": -71.22,
-   "prof": 50.0,
-   "lugar": "16 km al S de La Ligua",
-   "ref": "CSN",
-   "mag_max": 3.5,
-   "agencias": {
-    "CSN": {
-     "mag": 3.5,
-     "tipo": "Ml",
-     "prof": 50.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394411.html"
-    }
-   }
-  },
-  {
-   "id": "20261124202756_-30.98_-71.43",
-   "tiempo": "2026-11-24T20:27:56Z",
-   "lat": -30.985,
-   "lon": -71.426,
-   "prof": 51.0,
-   "lugar": "24 km al SO de Punitaqui",
-   "ref": "CSN",
-   "mag_max": 4.6,
-   "agencias": {
-    "CSN": {
-     "mag": 4.4,
-     "tipo": "Mw",
-     "prof": 51.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394408.html"
-    },
-    "USGS": {
-     "mag": 4.6,
-     "tipo": "mb",
-     "prof": 50.858,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udb8"
-    },
-    "GFZ": {
-     "mag": 4.5,
-     "tipo": "ML",
-     "prof": 21.4,
-     "url": null
-    },
-    "EMSC": {
-     "mag": 4.6,
-     "tipo": "mb",
-     "prof": 46.1,
      "url": null
     }
    }
