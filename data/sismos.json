@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T07:05:22.406494Z",
+ "actualizado": "2026-12-01T07:10:19.911801Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -363,7 +363,7 @@
    "prof": 121.0,
    "lugar": "58 km al NE de Camiña",
    "ref": "CSN",
-   "mag_max": 4.7,
+   "mag_max": 4.72,
    "agencias": {
     "CSN": {
      "mag": 4.2,
@@ -380,7 +380,7 @@
     "GFZ": {
      "mag": 4.7,
      "tipo": "mb",
-     "prof": 122.6,
+     "prof": 118.3,
      "url": null
     },
     "EMSC": {
