@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T02:50:23.214344Z",
+ "actualizado": "2026-12-01T02:55:22.273680Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -20,12 +20,12 @@
  },
  "eventos": [
   {
-   "id": "20261201024202_-21.20_-68.80",
+   "id": "20261201024202_-21.19_-68.81",
    "tiempo": "2026-12-01T02:42:02Z",
-   "lat": -21.204,
-   "lon": -68.802,
+   "lat": -21.189,
+   "lon": -68.808,
    "prof": 123.0,
-   "lugar": "45 km al S de Mina Collahuasi",
+   "lugar": "43 km al SO de Mina Collahuasi",
    "ref": "CSN",
    "mag_max": 3.9,
    "agencias": {
@@ -38,7 +38,7 @@
     "EMSC": {
      "mag": 3.9,
      "tipo": "ml",
-     "prof": 123.0,
+     "prof": 123.1,
      "url": null
     }
    }
