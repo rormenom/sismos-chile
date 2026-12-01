@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T05:15:23.135598Z",
+ "actualizado": "2026-12-01T05:20:21.464232Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -22,17 +22,41 @@
   {
    "id": "20261201050946_-19.60_-70.70",
    "tiempo": "2026-12-01T05:09:46Z",
-   "lat": -19.6,
-   "lon": -70.7,
+   "lat": -19.603,
+   "lon": -70.701,
    "prof": 20.0,
-   "lugar": "OFFSHORE TARAPACA, CHILE",
-   "ref": "EMSC",
+   "lugar": "51 km al O de Pisagua",
+   "ref": "CSN",
    "mag_max": 2.6,
    "agencias": {
+    "CSN": {
+     "mag": 2.6,
+     "tipo": "Mlv",
+     "prof": 20.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395449.html"
+    },
     "EMSC": {
      "mag": 2.6,
      "tipo": "ml",
      "prof": 20.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261201050720_-31.96_-71.46",
+   "tiempo": "2026-12-01T05:07:20Z",
+   "lat": -31.96,
+   "lon": -71.46,
+   "prof": 38.3,
+   "lugar": "COQUIMBO, CHILE",
+   "ref": "EMSC",
+   "mag_max": 2.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 38.3,
      "url": null
     }
    }
@@ -7611,30 +7635,6 @@
      "mag": 2.6,
      "tipo": "ml",
      "prof": 20.7,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261124051645_-29.31_-71.33",
-   "tiempo": "2026-11-24T05:16:45Z",
-   "lat": -29.307,
-   "lon": -71.325,
-   "prof": 71.0,
-   "lugar": "15 km al E de Punta de Choros",
-   "ref": "CSN",
-   "mag_max": 3.6,
-   "agencias": {
-    "CSN": {
-     "mag": 3.6,
-     "tipo": "Mlv",
-     "prof": 71.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394301.html"
-    },
-    "EMSC": {
-     "mag": 3.6,
-     "tipo": "ml",
-     "prof": 71.3,
      "url": null
     }
    }
