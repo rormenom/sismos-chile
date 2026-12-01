@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-01T02:00:26.771091Z",
+ "actualizado": "2026-12-01T02:05:17.429630Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 271
+   "n": 272
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 321
+   "n": 320
   }
  },
  "eventos": [
@@ -118,13 +118,19 @@
   {
    "id": "20261201003629_-23.78_-67.01",
    "tiempo": "2026-12-01T00:36:29Z",
-   "lat": -23.78,
-   "lon": -67.01,
+   "lat": -23.783,
+   "lon": -67.011,
    "prof": 132.0,
-   "lugar": "JUJUY, ARGENTINA",
-   "ref": "EMSC",
+   "lugar": "86 km al NO de San Antonio de los Cobres",
+   "ref": "CSN",
    "mag_max": 3.1,
    "agencias": {
+    "CSN": {
+     "mag": 3.1,
+     "tipo": "Mlv",
+     "prof": 132.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395411.html"
+    },
     "EMSC": {
      "mag": 3.1,
      "tipo": "ml",
@@ -7551,24 +7557,6 @@
      "mag": 2.7,
      "tipo": "ml",
      "prof": 189.4,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261124020413_-31.52_-68.63",
-   "tiempo": "2026-11-24T02:04:13Z",
-   "lat": -31.522,
-   "lon": -68.633,
-   "prof": 103.0,
-   "lugar": "SAN JUAN, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 2.5,
-   "agencias": {
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "m",
-     "prof": 103.0,
      "url": null
     }
    }
