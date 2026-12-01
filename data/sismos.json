@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-01T15:30:26.166355Z",
+ "actualizado": "2026-12-01T15:35:20.731732Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 260
+   "n": 259
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 305
+   "n": 303
   }
  },
  "eventos": [
@@ -7179,48 +7179,6 @@
      "mag": 2.6,
      "tipo": "ml",
      "prof": 28.4,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261124153443_-28.07_-66.77",
-   "tiempo": "2026-11-24T15:34:43Z",
-   "lat": -28.066,
-   "lon": -66.77,
-   "prof": 157.0,
-   "lugar": "CATAMARCA, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 2.9,
-   "agencias": {
-    "EMSC": {
-     "mag": 2.9,
-     "tipo": "m",
-     "prof": 157.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261124153314_-23.79_-67.23",
-   "tiempo": "2026-11-24T15:33:14Z",
-   "lat": -23.794,
-   "lon": -67.234,
-   "prof": 241.0,
-   "lugar": "71 km al E de Socaire",
-   "ref": "CSN",
-   "mag_max": 3.2,
-   "agencias": {
-    "CSN": {
-     "mag": 3.2,
-     "tipo": "Mlv",
-     "prof": 241.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394363.html"
-    },
-    "EMSC": {
-     "mag": 3.2,
-     "tipo": "ml",
-     "prof": 241.3,
      "url": null
     }
    }
