@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-01T13:20:20.200830Z",
+ "actualizado": "2026-12-01T13:25:18.071582Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 266
+   "n": 265
   },
   "USGS": {
    "ok": true,
-   "n": 11
+   "n": 10
   },
   "GFZ": {
    "ok": true,
-   "n": 9
+   "n": 8
   },
   "EMSC": {
    "ok": true,
-   "n": 311
+   "n": 310
   }
  },
  "eventos": [
@@ -768,7 +768,7 @@
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395389.html"
     },
     "EMSC": {
-     "mag": 3.3,
+     "mag": 3.2,
      "tipo": "ml",
      "prof": 226.6,
      "url": null
@@ -7341,42 +7341,6 @@
      "mag": 2.6,
      "tipo": "ml",
      "prof": 47.8,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261124132239_-28.65_-71.33",
-   "tiempo": "2026-11-24T13:22:39Z",
-   "lat": -28.651,
-   "lon": -71.332,
-   "prof": 48.0,
-   "lugar": "23 km al SO de Huasco",
-   "ref": "CSN",
-   "mag_max": 4.91,
-   "agencias": {
-    "CSN": {
-     "mag": 4.8,
-     "tipo": "Mw",
-     "prof": 48.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394349.html"
-    },
-    "USGS": {
-     "mag": 4.8,
-     "tipo": "mwr",
-     "prof": 33.412,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud7h"
-    },
-    "GFZ": {
-     "mag": 4.9,
-     "tipo": "Mw",
-     "prof": 25.7,
-     "url": null
-    },
-    "EMSC": {
-     "mag": 4.8,
-     "tipo": "mw",
-     "prof": 24.2,
      "url": null
     }
    }
