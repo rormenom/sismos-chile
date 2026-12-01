@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-01T17:20:24.728155Z",
+ "actualizado": "2026-12-01T17:25:29.164744Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 260
+   "n": 259
   },
   "USGS": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261201163803_-22.21_-68.65",
+   "tiempo": "2026-12-01T16:38:03Z",
+   "lat": -22.21,
+   "lon": -68.652,
+   "prof": 106.0,
+   "lugar": "41 km al NE de Calama",
+   "ref": "CSN",
+   "mag_max": 2.6,
+   "agencias": {
+    "CSN": {
+     "mag": 2.6,
+     "tipo": "Mlv",
+     "prof": 106.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395519.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 106.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261201163030_-18.37_-69.71",
    "tiempo": "2026-12-01T16:30:30Z",
@@ -40,24 +64,6 @@
      "tipo": "ml",
      "prof": 95.0,
      "url": null
-    }
-   }
-  },
-  {
-   "id": "20261201163030_-18.43_-69.67",
-   "tiempo": "2026-12-01T16:30:30Z",
-   "lat": -18.43,
-   "lon": -69.672,
-   "prof": 101.0,
-   "lugar": "29 km al SO de Putre",
-   "ref": "CSN",
-   "mag_max": 2.7,
-   "agencias": {
-    "CSN": {
-     "mag": 2.7,
-     "tipo": "Mlv",
-     "prof": 101.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395517.html"
     }
    }
   },
@@ -7227,30 +7233,6 @@
      "mag": 3.1,
      "tipo": "m",
      "prof": 126.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261124172129_-29.25_-69.25",
-   "tiempo": "2026-11-24T17:21:29Z",
-   "lat": -29.249,
-   "lon": -69.251,
-   "prof": 110.0,
-   "lugar": "132 km al E de Alto del Carmen",
-   "ref": "CSN",
-   "mag_max": 3.4,
-   "agencias": {
-    "CSN": {
-     "mag": 3.4,
-     "tipo": "Mlv",
-     "prof": 110.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394378.html"
-    },
-    "EMSC": {
-     "mag": 3.3,
-     "tipo": "ml",
-     "prof": 109.6,
      "url": null
     }
    }
