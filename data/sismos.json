@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T08:25:19.417769Z",
+ "actualizado": "2026-12-01T08:30:26.940259Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,20 +15,26 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 321
+   "n": 320
   }
  },
  "eventos": [
   {
    "id": "20261201081652_-23.99_-67.26",
    "tiempo": "2026-12-01T08:16:52Z",
-   "lat": -23.99,
-   "lon": -67.26,
-   "prof": 212.5,
-   "lugar": "SALTA, ARGENTINA",
-   "ref": "EMSC",
+   "lat": -23.986,
+   "lon": -67.263,
+   "prof": 212.0,
+   "lugar": "78 km al SE de Socaire",
+   "ref": "CSN",
    "mag_max": 3.1,
    "agencias": {
+    "CSN": {
+     "mag": 3.1,
+     "tipo": "Mlv",
+     "prof": 212.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395471.html"
+    },
     "EMSC": {
      "mag": 3.1,
      "tipo": "ml",
@@ -7569,30 +7575,6 @@
      "mag": 3.1,
      "tipo": "ml",
      "prof": 108.9,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261124082845_-22.59_-68.02",
-   "tiempo": "2026-11-24T08:28:45Z",
-   "lat": -22.594,
-   "lon": -68.016,
-   "prof": 168.0,
-   "lugar": "41 km al NE de San Pedro de Atacama",
-   "ref": "CSN",
-   "mag_max": 3.1,
-   "agencias": {
-    "CSN": {
-     "mag": 3.1,
-     "tipo": "Mlv",
-     "prof": 168.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394316.html"
-    },
-    "EMSC": {
-     "mag": 3.1,
-     "tipo": "ml",
-     "prof": 168.3,
      "url": null
     }
    }
