@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-11-30T23:55:16.701208Z",
+ "actualizado": "2026-12-01T00:00:36.247072Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 271
+   "n": 272
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 318
+   "n": 319
   }
  },
  "eventos": [
+  {
+   "id": "20261130234657_-37.54_-73.83",
+   "tiempo": "2026-11-30T23:46:57Z",
+   "lat": -37.54,
+   "lon": -73.831,
+   "prof": 22.0,
+   "lugar": "17 km al O de Lebu",
+   "ref": "CSN",
+   "mag_max": 3.3,
+   "agencias": {
+    "CSN": {
+     "mag": 3.3,
+     "tipo": "Mlv",
+     "prof": 22.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395406.html"
+    },
+    "EMSC": {
+     "mag": 3.3,
+     "tipo": "ml",
+     "prof": 22.2,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261130214501_-21.17_-67.94",
    "tiempo": "2026-11-30T21:45:01Z",
