@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T04:10:25.178816Z",
+ "actualizado": "2026-12-01T04:15:23.161051Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,20 +15,26 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 321
+   "n": 320
   }
  },
  "eventos": [
   {
    "id": "20261201040358_-17.50_-69.83",
    "tiempo": "2026-12-01T04:03:58Z",
-   "lat": -17.5,
-   "lon": -69.83,
-   "prof": 152.4,
-   "lugar": "SOUTHERN PERU",
-   "ref": "EMSC",
+   "lat": -17.501,
+   "lon": -69.835,
+   "prof": 152.0,
+   "lugar": "39 km al O de Visviri",
+   "ref": "CSN",
    "mag_max": 2.6,
    "agencias": {
+    "CSN": {
+     "mag": 2.6,
+     "tipo": "Mlv",
+     "prof": 152.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395435.html"
+    },
     "EMSC": {
      "mag": 2.6,
      "tipo": "ml",
@@ -7563,30 +7569,6 @@
      "mag": 2.9,
      "tipo": "ml",
      "prof": 32.4,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261124041513_-21.23_-68.60",
-   "tiempo": "2026-11-24T04:15:13Z",
-   "lat": -21.232,
-   "lon": -68.603,
-   "prof": 128.0,
-   "lugar": "36 km al O de Ollagüe",
-   "ref": "CSN",
-   "mag_max": 2.5,
-   "agencias": {
-    "CSN": {
-     "mag": 2.5,
-     "tipo": "Mlv",
-     "prof": 128.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394293.html"
-    },
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "ml",
-     "prof": 128.1,
      "url": null
     }
    }
