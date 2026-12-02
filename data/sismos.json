@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-02T05:25:19.593554Z",
+ "actualizado": "2026-12-02T05:30:31.328750Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 256
+   "n": 257
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 306
+   "n": 307
   }
  },
  "eventos": [
+  {
+   "id": "20261202051044_-23.95_-67.19",
+   "tiempo": "2026-12-02T05:10:44Z",
+   "lat": -23.947,
+   "lon": -67.189,
+   "prof": 224.0,
+   "lugar": "82 km al SE de Socaire",
+   "ref": "CSN",
+   "mag_max": 3.1,
+   "agencias": {
+    "CSN": {
+     "mag": 3.1,
+     "tipo": "Mlv",
+     "prof": 224.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395612.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 224.1,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261202044443_-23.46_-68.89",
    "tiempo": "2026-12-02T04:44:43Z",
@@ -662,25 +686,25 @@
    }
   },
   {
-   "id": "20261201101403_-35.70_-71.08",
+   "id": "20261201101403_-35.69_-71.15",
    "tiempo": "2026-12-01T10:14:03Z",
-   "lat": -35.699,
-   "lon": -71.085,
-   "prof": 100.0,
-   "lugar": "49 km al E de Linares",
+   "lat": -35.688,
+   "lon": -71.15,
+   "prof": 107.0,
+   "lugar": "44 km al E de Linares",
    "ref": "CSN",
-   "mag_max": 2.8,
+   "mag_max": 2.7,
    "agencias": {
     "CSN": {
-     "mag": 2.8,
+     "mag": 2.7,
      "tipo": "Mlv",
-     "prof": 100.0,
+     "prof": 107.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395486.html"
     },
     "EMSC": {
-     "mag": 2.8,
+     "mag": 2.7,
      "tipo": "ml",
-     "prof": 99.7,
+     "prof": 107.2,
      "url": null
     }
    }
