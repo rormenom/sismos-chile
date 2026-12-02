@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T21:50:23.686572Z",
+ "actualizado": "2026-12-02T21:55:21.505705Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "GFZ": {
    "ok": true,
-   "n": 7
+   "n": 8
   },
   "EMSC": {
    "ok": true,
@@ -93,7 +93,7 @@
    "prof": 51.0,
    "lugar": "44 km al SE de Patache",
    "ref": "CSN",
-   "mag_max": 3.9,
+   "mag_max": 3.91,
    "agencias": {
     "CSN": {
      "mag": 3.9,
@@ -101,10 +101,16 @@
      "prof": 51.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395692.html"
     },
+    "GFZ": {
+     "mag": 3.9,
+     "tipo": "MLv",
+     "prof": 30.8,
+     "url": null
+    },
     "EMSC": {
      "mag": 3.9,
      "tipo": "ml",
-     "prof": 50.8,
+     "prof": 30.8,
      "url": null
     }
    }
