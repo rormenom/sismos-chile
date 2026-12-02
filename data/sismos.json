@@ -1,17 +1,17 @@
 {
- "actualizado": "2026-12-02T17:01:05.124195Z",
+ "actualizado": "2026-12-02T17:05:20.255588Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 260
+   "n": 261
   },
   "USGS": {
    "ok": true,
    "n": 9
   },
   "GFZ": {
-   "ok": false,
-   "error": "<urlopen error timed out>"
+   "ok": true,
+   "n": 7
   },
   "EMSC": {
    "ok": true,
@@ -22,13 +22,19 @@
   {
    "id": "20261202165254_-19.76_-69.26",
    "tiempo": "2026-12-02T16:52:54Z",
-   "lat": -19.76,
-   "lon": -69.26,
-   "prof": 95.6,
-   "lugar": "TARAPACA, CHILE",
-   "ref": "EMSC",
+   "lat": -19.757,
+   "lon": -69.256,
+   "prof": 96.0,
+   "lugar": "52 km al S de Camiña",
+   "ref": "CSN",
    "mag_max": 2.5,
    "agencias": {
+    "CSN": {
+     "mag": 2.5,
+     "tipo": "Mlv",
+     "prof": 96.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395677.html"
+    },
     "EMSC": {
      "mag": 2.5,
      "tipo": "ml",
@@ -1211,6 +1217,12 @@
      "prof": 101.714,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ues7"
     },
+    "GFZ": {
+     "mag": 4.2,
+     "tipo": "MLv",
+     "prof": 101.1,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.5,
      "tipo": "mb",
@@ -1563,7 +1575,7 @@
    "prof": 121.0,
    "lugar": "58 km al NE de Camiña",
    "ref": "CSN",
-   "mag_max": 4.6,
+   "mag_max": 4.72,
    "agencias": {
     "CSN": {
      "mag": 4.2,
@@ -1576,6 +1588,12 @@
      "tipo": "mb",
      "prof": 128.8,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uepy"
+    },
+    "GFZ": {
+     "mag": 4.7,
+     "tipo": "mb",
+     "prof": 118.3,
+     "url": null
     },
     "EMSC": {
      "mag": 4.6,
@@ -1928,15 +1946,21 @@
    }
   },
   {
-   "id": "20261130151641_-41.85_-71.22",
-   "tiempo": "2026-11-30T15:16:41.660000Z",
-   "lat": -41.845,
-   "lon": -71.225,
-   "prof": 211.7,
-   "lugar": "RIO NEGRO, ARGENTINA",
-   "ref": "EMSC",
+   "id": "20261130151641_-41.83_-71.30",
+   "tiempo": "2026-11-30T15:16:41.620000Z",
+   "lat": -41.825,
+   "lon": -71.299,
+   "prof": 204.8,
+   "lugar": "Southern Chile-Argentina Border Region",
+   "ref": "GFZ",
    "mag_max": 4.7,
    "agencias": {
+    "GFZ": {
+     "mag": 4.5,
+     "tipo": "mb",
+     "prof": 204.8,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.7,
      "tipo": "mb",
@@ -3617,6 +3641,12 @@
      "prof": 118.019,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue84"
     },
+    "GFZ": {
+     "mag": 4.4,
+     "tipo": "mb",
+     "prof": 142.8,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.4,
      "tipo": "mb",
@@ -4583,6 +4613,12 @@
      "prof": 78.805,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1k"
     },
+    "GFZ": {
+     "mag": 4.4,
+     "tipo": "Mw",
+     "prof": 81.0,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.6,
      "tipo": "mb",
@@ -4648,6 +4684,12 @@
      "tipo": "mww",
      "prof": 174.617,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1h"
+    },
+    "GFZ": {
+     "mag": 5.1,
+     "tipo": "Mw",
+     "prof": 180.0,
+     "url": null
     },
     "EMSC": {
      "mag": 5.2,
@@ -6079,10 +6121,16 @@
    "lat": -27.926,
    "lon": -66.797,
    "prof": 203.1,
-   "lugar": "CATAMARCA, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 3.8,
+   "lugar": "Catamarca Province, Argentina",
+   "ref": "GFZ",
+   "mag_max": 4.3,
    "agencias": {
+    "GFZ": {
+     "mag": 4.3,
+     "tipo": "mb",
+     "prof": 203.1,
+     "url": null
+    },
     "EMSC": {
      "mag": 3.8,
      "tipo": "m",
