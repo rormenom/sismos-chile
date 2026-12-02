@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-02T04:50:19.852529Z",
+ "actualizado": "2026-12-02T04:55:17.383670Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 255
+   "n": 257
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 305
+   "n": 307
   }
  },
  "eventos": [
+  {
+   "id": "20261202044443_-23.46_-68.89",
+   "tiempo": "2026-12-02T04:44:43Z",
+   "lat": -23.457,
+   "lon": -68.895,
+   "prof": 95.0,
+   "lugar": "76 km al SE de Sierra Gorda",
+   "ref": "CSN",
+   "mag_max": 2.6,
+   "agencias": {
+    "CSN": {
+     "mag": 2.6,
+     "tipo": "Mlv",
+     "prof": 95.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395610.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 94.8,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261202043727_-31.70_-69.60",
    "tiempo": "2026-12-02T04:37:27Z",
@@ -195,6 +219,30 @@
      "mag": 2.8,
      "tipo": "ml",
      "prof": 20.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261202025952_-30.90_-71.43",
+   "tiempo": "2026-12-02T02:59:52Z",
+   "lat": -30.897,
+   "lon": -71.43,
+   "prof": 81.0,
+   "lugar": "18 km al O de Punitaqui",
+   "ref": "CSN",
+   "mag_max": 2.6,
+   "agencias": {
+    "CSN": {
+     "mag": 2.6,
+     "tipo": "Mlv",
+     "prof": 81.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395592.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 80.8,
      "url": null
     }
    }
