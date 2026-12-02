@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-02T12:05:18.989127Z",
+ "actualizado": "2026-12-02T12:10:22.040432Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 263
+   "n": 262
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 311
+   "n": 310
   }
  },
  "eventos": [
@@ -3704,10 +3704,10 @@
    }
   },
   {
-   "id": "20261128220750_-19.98_-69.78",
+   "id": "20261128220750_-19.98_-69.79",
    "tiempo": "2026-11-28T22:07:50Z",
-   "lat": -19.98,
-   "lon": -69.784,
+   "lat": -19.977,
+   "lon": -69.794,
    "prof": 77.0,
    "lugar": "31 km al N de Pozo Almonte",
    "ref": "CSN",
@@ -3722,7 +3722,7 @@
     "EMSC": {
      "mag": 3.6,
      "tipo": "ml",
-     "prof": 76.6,
+     "prof": 77.4,
      "url": null
     }
    }
@@ -7299,30 +7299,6 @@
      "mag": 2.7,
      "tipo": "ml",
      "prof": 159.7,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261125120858_-20.99_-68.42",
-   "tiempo": "2026-11-25T12:08:58Z",
-   "lat": -20.989,
-   "lon": -68.423,
-   "prof": 130.0,
-   "lugar": "30 km al SE de Mina Collahuasi",
-   "ref": "CSN",
-   "mag_max": 2.5,
-   "agencias": {
-    "CSN": {
-     "mag": 2.5,
-     "tipo": "Mlv",
-     "prof": 130.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394487.html"
-    },
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "ml",
-     "prof": 129.8,
      "url": null
     }
    }
