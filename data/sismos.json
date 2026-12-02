@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-02T04:40:20.267423Z",
+ "actualizado": "2026-12-02T04:45:19.504167Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 254
+   "n": 255
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,76 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 303
+   "n": 305
   }
  },
  "eventos": [
+  {
+   "id": "20261202043727_-31.70_-69.60",
+   "tiempo": "2026-12-02T04:37:27Z",
+   "lat": -31.7,
+   "lon": -69.6,
+   "prof": 118.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.9,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "m",
+     "prof": 118.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261202043309_-32.06_-71.73",
+   "tiempo": "2026-12-02T04:33:09Z",
+   "lat": -32.064,
+   "lon": -71.735,
+   "prof": 20.0,
+   "lugar": "21 km al O de Pichidangui",
+   "ref": "CSN",
+   "mag_max": 2.8,
+   "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 20.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395605.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 20.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261202043013_-22.02_-68.59",
+   "tiempo": "2026-12-02T04:30:13Z",
+   "lat": -22.016,
+   "lon": -68.593,
+   "prof": 103.0,
+   "lugar": "61 km al NE de Calama",
+   "ref": "CSN",
+   "mag_max": 2.8,
+   "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 103.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395604.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 102.6,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261202042059_-22.47_-68.73",
    "tiempo": "2026-12-02T04:20:59Z",
@@ -7101,30 +7167,6 @@
      "mag": 3.2,
      "tipo": "ml",
      "prof": 86.7,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261125044442_-31.10_-71.75",
-   "tiempo": "2026-11-25T04:44:42Z",
-   "lat": -31.097,
-   "lon": -71.755,
-   "prof": 51.0,
-   "lugar": "44 km al NO de Canela Baja",
-   "ref": "CSN",
-   "mag_max": 2.8,
-   "agencias": {
-    "CSN": {
-     "mag": 2.8,
-     "tipo": "Mlv",
-     "prof": 51.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394453.html"
-    },
-    "EMSC": {
-     "mag": 2.8,
-     "tipo": "ml",
-     "prof": 50.7,
      "url": null
     }
    }
