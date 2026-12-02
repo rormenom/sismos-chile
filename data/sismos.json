@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-02T03:05:51.364772Z",
+ "actualizado": "2026-12-02T03:10:24.019933Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 253
+   "n": 252
   },
   "USGS": {
-   "ok": false,
-   "error": "The read operation timed out"
+   "ok": true,
+   "n": 9
   },
   "GFZ": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 301
+   "n": 300
   }
  },
  "eventos": [
@@ -554,15 +554,21 @@
    }
   },
   {
-   "id": "20261201080353_-31.34_-68.70",
-   "tiempo": "2026-12-01T08:03:53.760000Z",
-   "lat": -31.342,
-   "lon": -68.696,
-   "prof": 101.1,
-   "lugar": "San Juan Province, Argentina",
-   "ref": "GFZ",
+   "id": "20261201080353_-31.29_-68.76",
+   "tiempo": "2026-12-01T08:03:53.420000Z",
+   "lat": -31.292,
+   "lon": -68.757,
+   "prof": 101.714,
+   "lugar": "27 km NW of Albardón, Argentina",
+   "ref": "USGS",
    "mag_max": 4.5,
    "agencias": {
+    "USGS": {
+     "mag": 4.5,
+     "tipo": "mb",
+     "prof": 101.714,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ues7"
+    },
     "GFZ": {
      "mag": 4.2,
      "tipo": "MLv",
@@ -857,6 +863,12 @@
      "prof": 123.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395428.html"
     },
+    "USGS": {
+     "mag": 4.2,
+     "tipo": "mb",
+     "prof": 125.537,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueqc"
+    },
     "EMSC": {
      "mag": 4.2,
      "tipo": "mb",
@@ -922,6 +934,12 @@
      "tipo": "Mlv",
      "prof": 121.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395420.html"
+    },
+    "USGS": {
+     "mag": 4.6,
+     "tipo": "mb",
+     "prof": 128.8,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uepy"
     },
     "GFZ": {
      "mag": 4.7,
@@ -1311,13 +1329,19 @@
    "prof": 222.0,
    "lugar": "57 km al E de Río Puelo",
    "ref": "CSN",
-   "mag_max": 4.0,
+   "mag_max": 4.7,
    "agencias": {
     "CSN": {
      "mag": 4.0,
      "tipo": "Mlv",
      "prof": 222.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395314.html"
+    },
+    "USGS": {
+     "mag": 4.7,
+     "tipo": "mb",
+     "prof": 211.722,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueit"
     }
    }
   },
@@ -2954,15 +2978,21 @@
    }
   },
   {
-   "id": "20261129002725_-31.52_-67.16",
-   "tiempo": "2026-11-29T00:27:25.210000Z",
-   "lat": -31.523,
-   "lon": -67.161,
-   "prof": 142.8,
-   "lugar": "San Juan Province, Argentina",
-   "ref": "GFZ",
+   "id": "20261129002725_-31.53_-67.11",
+   "tiempo": "2026-11-29T00:27:25.579000Z",
+   "lat": -31.526,
+   "lon": -67.108,
+   "prof": 118.019,
+   "lugar": "104 km SSE of San Agustín de Valle Fértil, Argentina",
+   "ref": "USGS",
    "mag_max": 4.4,
    "agencias": {
+    "USGS": {
+     "mag": 4.4,
+     "tipo": "mb",
+     "prof": 118.019,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue84"
+    },
     "GFZ": {
      "mag": 4.4,
      "tipo": "mb",
@@ -3347,6 +3377,12 @@
      "prof": 122.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394966.html"
     },
+    "USGS": {
+     "mag": 4.2,
+     "tipo": "mb",
+     "prof": 132.35,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue4n"
+    },
     "EMSC": {
      "mag": 4.2,
      "tipo": "mb",
@@ -3394,6 +3430,12 @@
      "tipo": "Mlv",
      "prof": 22.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394961.html"
+    },
+    "USGS": {
+     "mag": 4.2,
+     "tipo": "mb",
+     "prof": 10,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue4l"
     },
     "EMSC": {
      "mag": 4.2,
@@ -3917,6 +3959,12 @@
      "prof": 78.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394891.html"
     },
+    "USGS": {
+     "mag": 4.6,
+     "tipo": "mb",
+     "prof": 78.805,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1k"
+    },
     "GFZ": {
      "mag": 4.4,
      "tipo": "Mw",
@@ -3956,30 +4004,6 @@
    }
   },
   {
-   "id": "20261128022508_-24.23_-67.07",
-   "tiempo": "2026-11-28T02:25:08.040000Z",
-   "lat": -24.225,
-   "lon": -67.066,
-   "prof": 180.0,
-   "lugar": "Chile-Argentina Border Region",
-   "ref": "GFZ",
-   "mag_max": 5.2,
-   "agencias": {
-    "GFZ": {
-     "mag": 5.1,
-     "tipo": "Mw",
-     "prof": 180.0,
-     "url": null
-    },
-    "EMSC": {
-     "mag": 5.2,
-     "tipo": "mw",
-     "prof": 192.0,
-     "url": null
-    }
-   }
-  },
-  {
    "id": "20261128022506_-24.00_-67.50",
    "tiempo": "2026-11-28T02:25:06Z",
    "lat": -24.0,
@@ -3994,6 +4018,36 @@
      "tipo": "Mw",
      "prof": 208.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394886.html"
+    }
+   }
+  },
+  {
+   "id": "20261128022505_-24.30_-67.24",
+   "tiempo": "2026-11-28T02:25:05.520000Z",
+   "lat": -24.299,
+   "lon": -67.236,
+   "prof": 174.617,
+   "lugar": "93 km W of San Antonio de los Cobres, Argentina",
+   "ref": "USGS",
+   "mag_max": 5.2,
+   "agencias": {
+    "USGS": {
+     "mag": 5.2,
+     "tipo": "mww",
+     "prof": 174.617,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1h"
+    },
+    "GFZ": {
+     "mag": 5.1,
+     "tipo": "Mw",
+     "prof": 180.0,
+     "url": null
+    },
+    "EMSC": {
+     "mag": 5.2,
+     "tipo": "mw",
+     "prof": 192.0,
+     "url": null
     }
    }
   },
@@ -7005,30 +7059,6 @@
      "mag": 2.8,
      "tipo": "ml",
      "prof": 89.5,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261125030751_-23.17_-66.97",
-   "tiempo": "2026-11-25T03:07:51Z",
-   "lat": -23.17,
-   "lon": -66.971,
-   "prof": 217.0,
-   "lugar": "105 km al NE de Socaire",
-   "ref": "CSN",
-   "mag_max": 3.3,
-   "agencias": {
-    "CSN": {
-     "mag": 3.3,
-     "tipo": "Mlv",
-     "prof": 217.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394445.html"
-    },
-    "EMSC": {
-     "mag": 3.3,
-     "tipo": "ml",
-     "prof": 216.7,
      "url": null
     }
    }
