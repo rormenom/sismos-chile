@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T02:15:20.889984Z",
+ "actualizado": "2026-12-02T02:20:22.021575Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,10 +15,28 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 299
+   "n": 300
   }
  },
  "eventos": [
+  {
+   "id": "20261202020752_-25.93_-66.74",
+   "tiempo": "2026-12-02T02:07:52Z",
+   "lat": -25.93,
+   "lon": -66.74,
+   "prof": 10.0,
+   "lugar": "SALTA, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.7,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "m",
+     "prof": 10.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261202000055_-31.43_-70.05",
    "tiempo": "2026-12-02T00:00:55Z",
