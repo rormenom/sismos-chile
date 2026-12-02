@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-02T14:15:24.712158Z",
+ "actualizado": "2026-12-02T14:20:22.170078Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 259
+   "n": 260
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 306
+   "n": 307
   }
  },
  "eventos": [
+  {
+   "id": "20261202141231_-23.29_-69.30",
+   "tiempo": "2026-12-02T14:12:31Z",
+   "lat": -23.287,
+   "lon": -69.295,
+   "prof": 71.0,
+   "lugar": "44 km al S de Sierra Gorda",
+   "ref": "CSN",
+   "mag_max": 2.9,
+   "agencias": {
+    "CSN": {
+     "mag": 2.9,
+     "tipo": "Mlv",
+     "prof": 71.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395664.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 71.3,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261202123938_-19.47_-69.45",
    "tiempo": "2026-12-02T12:39:38Z",
