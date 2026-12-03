@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-03T11:30:27.429013Z",
+ "actualizado": "2026-12-03T11:35:18.471497Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 246
+   "n": 247
   },
   "USGS": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261203112532_-27.38_-71.31",
+   "tiempo": "2026-12-03T11:25:32Z",
+   "lat": -27.383,
+   "lon": -71.311,
+   "prof": 30.0,
+   "lugar": "60 km al SO de Caldera",
+   "ref": "CSN",
+   "mag_max": 2.7,
+   "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 30.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395786.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 30.4,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261203101750_-32.68_-71.73",
    "tiempo": "2026-12-03T10:17:50Z",
@@ -6885,24 +6909,6 @@
      "mag": 3.1,
      "tipo": "ml",
      "prof": 175.9,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261126113052_-19.06_-67.23",
-   "tiempo": "2026-11-26T11:30:52Z",
-   "lat": -19.058,
-   "lon": -67.23,
-   "prof": 227.0,
-   "lugar": "ORURO, BOLIVIA",
-   "ref": "EMSC",
-   "mag_max": 3.0,
-   "agencias": {
-    "EMSC": {
-     "mag": 3.0,
-     "tipo": "m",
-     "prof": 227.0,
      "url": null
     }
    }
