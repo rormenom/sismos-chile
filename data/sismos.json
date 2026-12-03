@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-03T03:00:31.039066Z",
+ "actualizado": "2026-12-03T03:05:20.856886Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 252
+   "n": 253
   },
   "USGS": {
    "ok": true,
@@ -20,15 +20,21 @@
  },
  "eventos": [
   {
-   "id": "20261203025645_-22.28_-68.65",
+   "id": "20261203025645_-22.28_-68.64",
    "tiempo": "2026-12-03T02:56:45Z",
    "lat": -22.28,
-   "lon": -68.65,
-   "prof": 98.6,
-   "lugar": "ANTOFAGASTA, CHILE",
-   "ref": "EMSC",
+   "lon": -68.645,
+   "prof": 99.0,
+   "lugar": "36 km al NE de Calama",
+   "ref": "CSN",
    "mag_max": 2.6,
    "agencias": {
+    "CSN": {
+     "mag": 2.6,
+     "tipo": "Mlv",
+     "prof": 99.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395739.html"
+    },
     "EMSC": {
      "mag": 2.6,
      "tipo": "ml",
