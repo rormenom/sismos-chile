@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-03T00:55:19.933178Z",
+ "actualizado": "2026-12-03T01:00:29.465980Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 257
+   "n": 255
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 306
+   "n": 304
   }
  },
  "eventos": [
@@ -7155,54 +7155,6 @@
      "mag": 3.4,
      "tipo": "ml",
      "prof": 169.4,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261126005811_-28.44_-69.45",
-   "tiempo": "2026-11-26T00:58:11Z",
-   "lat": -28.438,
-   "lon": -69.451,
-   "prof": 107.0,
-   "lugar": "107 km al E de Alto del Carmen",
-   "ref": "CSN",
-   "mag_max": 2.5,
-   "agencias": {
-    "CSN": {
-     "mag": 2.5,
-     "tipo": "Mlv",
-     "prof": 107.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394568.html"
-    },
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "m",
-     "prof": 107.4,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261126005525_-21.49_-68.64",
-   "tiempo": "2026-11-26T00:55:25Z",
-   "lat": -21.489,
-   "lon": -68.642,
-   "prof": 145.0,
-   "lugar": "50 km al SO de Ollagüe",
-   "ref": "CSN",
-   "mag_max": 2.6,
-   "agencias": {
-    "CSN": {
-     "mag": 2.6,
-     "tipo": "Mlv",
-     "prof": 145.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394567.html"
-    },
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "ml",
-     "prof": 144.6,
      "url": null
     }
    }
