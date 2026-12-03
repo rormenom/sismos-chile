@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-03T04:25:18.643594Z",
+ "actualizado": "2026-12-03T04:30:27.961174Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 252
+   "n": 253
   },
   "USGS": {
    "ok": true,
@@ -40,13 +40,19 @@
   {
    "id": "20261203035919_-23.98_-71.47",
    "tiempo": "2026-12-03T03:59:19Z",
-   "lat": -23.98,
-   "lon": -71.47,
+   "lat": -23.977,
+   "lon": -71.474,
    "prof": 10.0,
-   "lugar": "OFF COAST OF ANTOFAGASTA, CHILE",
-   "ref": "EMSC",
+   "lugar": "101 km al O de Caleta El Cobre",
+   "ref": "CSN",
    "mag_max": 2.8,
    "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 10.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395742.html"
+    },
     "EMSC": {
      "mag": 2.8,
      "tipo": "ml",
