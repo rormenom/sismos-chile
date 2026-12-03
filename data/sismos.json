@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T04:20:23.196575Z",
+ "actualizado": "2026-12-03T04:25:18.643594Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 302
+   "n": 303
   }
  },
  "eventos": [
@@ -33,6 +33,24 @@
      "mag": 2.5,
      "tipo": "m",
      "prof": 91.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261203035919_-23.98_-71.47",
+   "tiempo": "2026-12-03T03:59:19Z",
+   "lat": -23.98,
+   "lon": -71.47,
+   "prof": 10.0,
+   "lugar": "OFF COAST OF ANTOFAGASTA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 2.8,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 10.0,
      "url": null
     }
    }
