@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-03T05:25:19.193756Z",
+ "actualizado": "2026-12-03T05:30:27.897707Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 251
+   "n": 250
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 301
+   "n": 300
   }
  },
  "eventos": [
@@ -7053,30 +7053,6 @@
      "mag": 2.9,
      "tipo": "m",
      "prof": 128.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261126052906_-36.39_-73.04",
-   "tiempo": "2026-11-26T05:29:06Z",
-   "lat": -36.387,
-   "lon": -73.044,
-   "prof": 8.0,
-   "lugar": "36 km al SO de Cobquecura",
-   "ref": "CSN",
-   "mag_max": 2.7,
-   "agencias": {
-    "CSN": {
-     "mag": 2.7,
-     "tipo": "Mlv",
-     "prof": 8.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394594.html"
-    },
-    "EMSC": {
-     "mag": 2.7,
-     "tipo": "ml",
-     "prof": 8.0,
      "url": null
     }
    }
