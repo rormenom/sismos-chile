@@ -1,24 +1,48 @@
 {
- "actualizado": "2026-12-03T08:15:28.821943Z",
+ "actualizado": "2026-12-03T08:20:22.150072Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 245
+   "n": 246
   },
   "USGS": {
    "ok": true,
    "n": 9
   },
   "GFZ": {
-   "ok": false,
-   "error": "HTTP Error 502: Bad Gateway"
+   "ok": true,
+   "n": 8
   },
   "EMSC": {
    "ok": true,
-   "n": 292
+   "n": 293
   }
  },
  "eventos": [
+  {
+   "id": "20261203081045_-21.67_-68.70",
+   "tiempo": "2026-12-03T08:10:45Z",
+   "lat": -21.673,
+   "lon": -68.7,
+   "prof": 117.0,
+   "lugar": "68 km al SO de Ollagüe",
+   "ref": "CSN",
+   "mag_max": 3.1,
+   "agencias": {
+    "CSN": {
+     "mag": 3.1,
+     "tipo": "Mlv",
+     "prof": 117.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395767.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 117.4,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261203074213_-28.29_-69.35",
    "tiempo": "2026-12-03T07:42:13Z",
@@ -417,13 +441,19 @@
    "prof": 51.0,
    "lugar": "44 km al SE de Patache",
    "ref": "CSN",
-   "mag_max": 3.9,
+   "mag_max": 3.91,
    "agencias": {
     "CSN": {
      "mag": 3.9,
      "tipo": "Mlv",
      "prof": 51.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395692.html"
+    },
+    "GFZ": {
+     "mag": 3.9,
+     "tipo": "MLv",
+     "prof": 30.8,
+     "url": null
     },
     "EMSC": {
      "mag": 3.9,
@@ -1673,6 +1703,12 @@
      "prof": 101.714,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ues7"
     },
+    "GFZ": {
+     "mag": 4.2,
+     "tipo": "MLv",
+     "prof": 101.1,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.5,
      "tipo": "mb",
@@ -2025,7 +2061,7 @@
    "prof": 121.0,
    "lugar": "58 km al NE de Camiña",
    "ref": "CSN",
-   "mag_max": 4.6,
+   "mag_max": 4.72,
    "agencias": {
     "CSN": {
      "mag": 4.2,
@@ -2038,6 +2074,12 @@
      "tipo": "mb",
      "prof": 128.8,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uepy"
+    },
+    "GFZ": {
+     "mag": 4.7,
+     "tipo": "mb",
+     "prof": 118.3,
+     "url": null
     },
     "EMSC": {
      "mag": 4.6,
@@ -2390,15 +2432,21 @@
    }
   },
   {
-   "id": "20261130151641_-41.85_-71.22",
-   "tiempo": "2026-11-30T15:16:41.660000Z",
-   "lat": -41.845,
-   "lon": -71.225,
-   "prof": 211.7,
-   "lugar": "RIO NEGRO, ARGENTINA",
-   "ref": "EMSC",
+   "id": "20261130151641_-41.83_-71.30",
+   "tiempo": "2026-11-30T15:16:41.620000Z",
+   "lat": -41.825,
+   "lon": -71.299,
+   "prof": 204.8,
+   "lugar": "Southern Chile-Argentina Border Region",
+   "ref": "GFZ",
    "mag_max": 4.7,
    "agencias": {
+    "GFZ": {
+     "mag": 4.5,
+     "tipo": "mb",
+     "prof": 204.8,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.7,
      "tipo": "mb",
@@ -4079,6 +4127,12 @@
      "prof": 118.019,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue84"
     },
+    "GFZ": {
+     "mag": 4.4,
+     "tipo": "mb",
+     "prof": 142.8,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.4,
      "tipo": "mb",
@@ -5045,6 +5099,12 @@
      "prof": 78.805,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1k"
     },
+    "GFZ": {
+     "mag": 4.4,
+     "tipo": "Mw",
+     "prof": 81.0,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.6,
      "tipo": "mb",
@@ -5110,6 +5170,12 @@
      "tipo": "mww",
      "prof": 174.617,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1h"
+    },
+    "GFZ": {
+     "mag": 5.1,
+     "tipo": "Mw",
+     "prof": 180.0,
+     "url": null
     },
     "EMSC": {
      "mag": 5.2,
@@ -6541,10 +6607,16 @@
    "lat": -27.926,
    "lon": -66.797,
    "prof": 203.1,
-   "lugar": "CATAMARCA, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 3.8,
+   "lugar": "Catamarca Province, Argentina",
+   "ref": "GFZ",
+   "mag_max": 4.3,
    "agencias": {
+    "GFZ": {
+     "mag": 4.3,
+     "tipo": "mb",
+     "prof": 203.1,
+     "url": null
+    },
     "EMSC": {
      "mag": 3.8,
      "tipo": "m",
