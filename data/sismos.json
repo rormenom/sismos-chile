@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-03T14:40:21.399103Z",
+ "actualizado": "2026-12-03T14:45:21.858466Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 247
+   "n": 248
   },
   "USGS": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "GFZ": {
    "ok": true,
-   "n": 8
+   "n": 7
   },
   "EMSC": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261203143730_-20.92_-69.03",
+   "tiempo": "2026-12-03T14:37:30Z",
+   "lat": -20.924,
+   "lon": -69.026,
+   "prof": 107.0,
+   "lugar": "40 km al O de Mina Collahuasi",
+   "ref": "CSN",
+   "mag_max": 2.9,
+   "agencias": {
+    "CSN": {
+     "mag": 2.9,
+     "tipo": "Mlv",
+     "prof": 107.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395806.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 107.2,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261203140035_-22.00_-67.77",
    "tiempo": "2026-12-03T14:00:35Z",
@@ -6867,30 +6891,6 @@
      "mag": 3.1,
      "tipo": "ml",
      "prof": 248.6,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261126144126_-27.93_-66.80",
-   "tiempo": "2026-11-26T14:41:26.810000Z",
-   "lat": -27.926,
-   "lon": -66.797,
-   "prof": 203.1,
-   "lugar": "Catamarca Province, Argentina",
-   "ref": "GFZ",
-   "mag_max": 4.3,
-   "agencias": {
-    "GFZ": {
-     "mag": 4.3,
-     "tipo": "mb",
-     "prof": 203.1,
-     "url": null
-    },
-    "EMSC": {
-     "mag": 3.8,
-     "tipo": "m",
-     "prof": 203.1,
      "url": null
     }
    }
