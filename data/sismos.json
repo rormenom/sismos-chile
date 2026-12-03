@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-03T14:10:21.386647Z",
+ "actualizado": "2026-12-03T14:15:23.610703Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 245
+   "n": 247
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,58 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 290
+   "n": 292
   }
  },
  "eventos": [
+  {
+   "id": "20261203140035_-22.00_-67.77",
+   "tiempo": "2026-12-03T14:00:35Z",
+   "lat": -22.001,
+   "lon": -67.766,
+   "prof": 223.0,
+   "lugar": "100 km al SE de Ollagüe",
+   "ref": "CSN",
+   "mag_max": 2.9,
+   "agencias": {
+    "CSN": {
+     "mag": 2.9,
+     "tipo": "Mlv",
+     "prof": 223.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395803.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 223.2,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261203135404_-21.25_-68.91",
+   "tiempo": "2026-12-03T13:54:04Z",
+   "lat": -21.249,
+   "lon": -68.907,
+   "prof": 127.0,
+   "lugar": "54 km al SO de Mina Collahuasi",
+   "ref": "CSN",
+   "mag_max": 2.7,
+   "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 127.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395802.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 126.5,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261203133409_-23.27_-67.00",
    "tiempo": "2026-12-03T13:34:09Z",
