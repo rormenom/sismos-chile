@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-03T06:15:24.151378Z",
+ "actualizado": "2026-12-03T06:20:21.707857Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 249
+   "n": 248
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 297
+   "n": 296
   }
  },
  "eventos": [
@@ -6969,30 +6969,6 @@
      "mag": 2.6,
      "tipo": "ml",
      "prof": 122.1,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261126061915_-40.26_-74.91",
-   "tiempo": "2026-11-26T06:19:15Z",
-   "lat": -40.26,
-   "lon": -74.905,
-   "prof": 10.0,
-   "lugar": "106 km al O de Bahía Mansa",
-   "ref": "CSN",
-   "mag_max": 3.1,
-   "agencias": {
-    "CSN": {
-     "mag": 3.1,
-     "tipo": "Mlv",
-     "prof": 10.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394601.html"
-    },
-    "EMSC": {
-     "mag": 3.1,
-     "tipo": "ml",
-     "prof": 10.0,
      "url": null
     }
    }
