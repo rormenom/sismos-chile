@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T12:45:20.064554Z",
+ "actualizado": "2026-12-04T12:50:21.201010Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261204124325_-21.62_-68.57",
+   "tiempo": "2026-12-04T12:43:25Z",
+   "lat": -21.622,
+   "lon": -68.57,
+   "prof": 134.0,
+   "lugar": "55 km al SO de Ollagüe",
+   "ref": "CSN",
+   "mag_max": 2.9,
+   "agencias": {
+    "CSN": {
+     "mag": 2.9,
+     "tipo": "Mlv",
+     "prof": 134.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395963.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 133.9,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261204112839_-24.09_-67.12",
    "tiempo": "2026-12-04T11:28:39Z",
@@ -6891,30 +6915,6 @@
      "mag": 3.5,
      "tipo": "ml",
      "prof": 206.6,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261127124853_-28.33_-70.48",
-   "tiempo": "2026-11-27T12:48:53Z",
-   "lat": -28.327,
-   "lon": -70.485,
-   "prof": 85.0,
-   "lugar": "38 km al NE de Vallenar",
-   "ref": "CSN",
-   "mag_max": 3.1,
-   "agencias": {
-    "CSN": {
-     "mag": 3.1,
-     "tipo": "Mlv",
-     "prof": 85.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394791.html"
-    },
-    "EMSC": {
-     "mag": 3.1,
-     "tipo": "ml",
-     "prof": 85.1,
      "url": null
     }
    }
