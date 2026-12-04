@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-04T20:45:22.816927Z",
+ "actualizado": "2026-12-04T20:50:22.895611Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 255
+   "n": 256
   },
   "USGS": {
    "ok": true,
@@ -22,13 +22,19 @@
   {
    "id": "20261204204053_-27.56_-71.85",
    "tiempo": "2026-12-04T20:40:53Z",
-   "lat": -27.56,
-   "lon": -71.85,
+   "lat": -27.556,
+   "lon": -71.847,
    "prof": 30.0,
-   "lugar": "OFFSHORE ATACAMA, CHILE",
-   "ref": "EMSC",
+   "lugar": "90 km al NO de Carrizal Bajo",
+   "ref": "CSN",
    "mag_max": 3.5,
    "agencias": {
+    "CSN": {
+     "mag": 3.5,
+     "tipo": "Mlv",
+     "prof": 30.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396037.html"
+    },
     "EMSC": {
      "mag": 3.5,
      "tipo": "ml",
