@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-04T10:55:17.060518Z",
+ "actualizado": "2026-12-04T11:00:33.881216Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 244
+   "n": 245
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 292
+   "n": 294
   }
  },
  "eventos": [
+  {
+   "id": "20261204104955_-39.97_-72.14",
+   "tiempo": "2026-12-04T10:49:55Z",
+   "lat": -39.968,
+   "lon": -72.138,
+   "prof": 99.0,
+   "lugar": "28 km al NE de Futrono",
+   "ref": "CSN",
+   "mag_max": 2.7,
+   "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 99.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395954.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 99.5,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261204104114_-20.88_-68.19",
    "tiempo": "2026-12-04T10:41:14Z",
@@ -369,6 +393,24 @@
      "mag": 2.5,
      "tipo": "ml",
      "prof": 15.7,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261204054050_-31.45_-69.19",
+   "tiempo": "2026-12-04T05:40:50Z",
+   "lat": -31.445,
+   "lon": -69.195,
+   "prof": 113.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.8,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "m",
+     "prof": 113.0,
      "url": null
     }
    }
