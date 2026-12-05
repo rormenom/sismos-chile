@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-05T02:20:20.232477Z",
+ "actualizado": "2026-12-05T02:25:29.229291Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 256
+   "n": 255
   },
   "USGS": {
    "ok": true,
-   "n": 9
+   "n": 8
   },
   "GFZ": {
    "ok": true,
-   "n": 8
+   "n": 7
   },
   "EMSC": {
    "ok": true,
-   "n": 312
+   "n": 311
   }
  },
  "eventos": [
@@ -7257,54 +7257,6 @@
      "mag": 3.4,
      "tipo": "ml",
      "prof": 217.3,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261128022506_-24.00_-67.50",
-   "tiempo": "2026-11-28T02:25:06Z",
-   "lat": -24.0,
-   "lon": -67.499,
-   "prof": 208.0,
-   "lugar": "61 km al SE de Socaire",
-   "ref": "CSN",
-   "mag_max": 5.0,
-   "agencias": {
-    "CSN": {
-     "mag": 5.0,
-     "tipo": "Mw",
-     "prof": 208.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394886.html"
-    }
-   }
-  },
-  {
-   "id": "20261128022505_-24.30_-67.24",
-   "tiempo": "2026-11-28T02:25:05.520000Z",
-   "lat": -24.299,
-   "lon": -67.236,
-   "prof": 174.617,
-   "lugar": "93 km W of San Antonio de los Cobres, Argentina",
-   "ref": "USGS",
-   "mag_max": 5.2,
-   "agencias": {
-    "USGS": {
-     "mag": 5.2,
-     "tipo": "mww",
-     "prof": 174.617,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1h"
-    },
-    "GFZ": {
-     "mag": 5.1,
-     "tipo": "Mw",
-     "prof": 180.0,
-     "url": null
-    },
-    "EMSC": {
-     "mag": 5.2,
-     "tipo": "mw",
-     "prof": 192.0,
      "url": null
     }
    }
