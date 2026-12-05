@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-05T07:55:18.774319Z",
+ "actualizado": "2026-12-05T08:00:31.264809Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 258
+   "n": 259
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 314
+   "n": 315
   }
  },
  "eventos": [
+  {
+   "id": "20261205075420_-22.14_-68.72",
+   "tiempo": "2026-12-05T07:54:20Z",
+   "lat": -22.136,
+   "lon": -68.722,
+   "prof": 67.0,
+   "lugar": "43 km al NE de Calama",
+   "ref": "CSN",
+   "mag_max": 3.7,
+   "agencias": {
+    "CSN": {
+     "mag": 3.7,
+     "tipo": "Mlv",
+     "prof": 67.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396117.html"
+    },
+    "EMSC": {
+     "mag": 3.7,
+     "tipo": "ml",
+     "prof": 67.2,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261205071421_-40.33_-71.39",
    "tiempo": "2026-12-05T07:14:21Z",
