@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T15:30:23.649411Z",
+ "actualizado": "2026-12-05T15:35:20.760433Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": false,
-   "error": "HTTP Error 500: Internal Server Error"
+   "error": "Remote end closed connection without response"
   }
  },
  "eventos": [
