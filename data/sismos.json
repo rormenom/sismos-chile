@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T03:00:28.335787Z",
+ "actualizado": "2026-12-05T03:05:19.889769Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 311
+   "n": 310
   }
  },
  "eventos": [
@@ -23,12 +23,18 @@
    "id": "20261205025316_-21.08_-68.57",
    "tiempo": "2026-12-05T02:53:16Z",
    "lat": -21.08,
-   "lon": -68.57,
-   "prof": 130.1,
-   "lugar": "ANTOFAGASTA, CHILE",
-   "ref": "EMSC",
+   "lon": -68.568,
+   "prof": 130.0,
+   "lugar": "30 km al S de Mina Collahuasi",
+   "ref": "CSN",
    "mag_max": 3.3,
    "agencias": {
+    "CSN": {
+     "mag": 3.3,
+     "tipo": "Mlv",
+     "prof": 130.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396080.html"
+    },
     "EMSC": {
      "mag": 3.3,
      "tipo": "ml",
@@ -7215,30 +7221,6 @@
      "mag": 2.5,
      "tipo": "ml",
      "prof": 40.5,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261128030319_-22.87_-69.09",
-   "tiempo": "2026-11-28T03:03:19Z",
-   "lat": -22.872,
-   "lon": -69.087,
-   "prof": 97.0,
-   "lugar": "24 km al E de Sierra Gorda",
-   "ref": "CSN",
-   "mag_max": 3.6,
-   "agencias": {
-    "CSN": {
-     "mag": 3.6,
-     "tipo": "Mlv",
-     "prof": 97.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394894.html"
-    },
-    "EMSC": {
-     "mag": 3.6,
-     "tipo": "ml",
-     "prof": 96.9,
      "url": null
     }
    }
