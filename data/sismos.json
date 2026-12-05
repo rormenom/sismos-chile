@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T13:00:37.044176Z",
+ "actualizado": "2026-12-05T13:05:48.171896Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "USGS": {
    "ok": true,
-   "n": 7
+   "n": 8
   },
   "GFZ": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": false,
-   "error": "Remote end closed connection without response"
+   "error": "The read operation timed out"
   }
  },
  "eventos": [
@@ -34,6 +34,12 @@
      "tipo": "Mlv",
      "prof": 80.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396142.html"
+    },
+    "USGS": {
+     "mag": 4.6,
+     "tipo": "mb",
+     "prof": 69.558,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx5"
     }
    }
   },
