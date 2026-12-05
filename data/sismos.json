@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-05T01:40:18.828488Z",
+ "actualizado": "2026-12-05T01:45:20.107995Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 255
+   "n": 256
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 311
+   "n": 312
   }
  },
  "eventos": [
+  {
+   "id": "20261205013534_-41.89_-73.99",
+   "tiempo": "2026-12-05T01:35:34Z",
+   "lat": -41.887,
+   "lon": -73.993,
+   "prof": 36.0,
+   "lugar": "14 km al O de Ancud",
+   "ref": "CSN",
+   "mag_max": 2.8,
+   "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 36.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396068.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 36.3,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261205010748_-21.13_-68.85",
    "tiempo": "2026-12-05T01:07:48Z",
