@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T12:10:22.535458Z",
+ "actualizado": "2026-12-05T12:15:23.356345Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -19,6 +19,24 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261205120808_-21.95_-70.35",
+   "tiempo": "2026-12-05T12:08:08Z",
+   "lat": -21.955,
+   "lon": -70.346,
+   "prof": 28.0,
+   "lugar": "21 km al NO de Tocopilla",
+   "ref": "CSN",
+   "mag_max": 3.4,
+   "agencias": {
+    "CSN": {
+     "mag": 3.4,
+     "tipo": "Mlv",
+     "prof": 28.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396136.html"
+    }
+   }
+  },
   {
    "id": "20261205110655_-23.95_-67.38",
    "tiempo": "2026-12-05T11:06:55Z",
@@ -4684,24 +4702,6 @@
      "tipo": "Mlv",
      "prof": 114.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394946.html"
-    }
-   }
-  },
-  {
-   "id": "20261128121200_-21.40_-68.53",
-   "tiempo": "2026-11-28T12:12:00Z",
-   "lat": -21.403,
-   "lon": -68.53,
-   "prof": 132.0,
-   "lugar": "35 km al SO de Ollagüe",
-   "ref": "CSN",
-   "mag_max": 3.4,
-   "agencias": {
-    "CSN": {
-     "mag": 3.4,
-     "tipo": "Mlv",
-     "prof": 132.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394938.html"
     }
    }
   }
