@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-05T07:20:18.946126Z",
+ "actualizado": "2026-12-05T07:25:16.260618Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 258
+   "n": 259
   },
   "USGS": {
    "ok": true,
@@ -20,6 +20,30 @@
  },
  "eventos": [
   {
+   "id": "20261205071419_-32.86_-71.80",
+   "tiempo": "2026-12-05T07:14:19Z",
+   "lat": -32.86,
+   "lon": -71.795,
+   "prof": 36.0,
+   "lugar": "27 km al NO de Valparaíso",
+   "ref": "CSN",
+   "mag_max": 3.8,
+   "agencias": {
+    "CSN": {
+     "mag": 3.8,
+     "tipo": "Mlv",
+     "prof": 36.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396114.html"
+    },
+    "EMSC": {
+     "mag": 3.8,
+     "tipo": "ml",
+     "prof": 36.3,
+     "url": null
+    }
+   }
+  },
+  {
    "id": "20261205071415_-32.96_-72.13",
    "tiempo": "2026-12-05T07:14:15Z",
    "lat": -32.956,
@@ -34,12 +58,6 @@
      "tipo": "Mlv",
      "prof": 10.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396113.html"
-    },
-    "EMSC": {
-     "mag": 4.1,
-     "tipo": "ml",
-     "prof": 10.0,
-     "url": null
     }
    }
   },
