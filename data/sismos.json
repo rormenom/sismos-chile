@@ -1,17 +1,17 @@
 {
- "actualizado": "2026-12-05T02:55:19.041238Z",
+ "actualizado": "2026-12-05T03:00:28.335787Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 255
+   "n": 254
   },
   "USGS": {
    "ok": true,
-   "n": 8
+   "n": 7
   },
   "GFZ": {
    "ok": true,
-   "n": 7
+   "n": 6
   },
   "EMSC": {
    "ok": true,
@@ -19,6 +19,24 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261205025316_-21.08_-68.57",
+   "tiempo": "2026-12-05T02:53:16Z",
+   "lat": -21.08,
+   "lon": -68.57,
+   "prof": 130.1,
+   "lugar": "ANTOFAGASTA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 3.3,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.3,
+     "tipo": "ml",
+     "prof": 130.1,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261205023541_-18.10_-69.66",
    "tiempo": "2026-12-05T02:35:41Z",
@@ -7221,42 +7239,6 @@
      "mag": 3.6,
      "tipo": "ml",
      "prof": 96.9,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261128025535_-18.97_-70.33",
-   "tiempo": "2026-11-28T02:55:35Z",
-   "lat": -18.966,
-   "lon": -70.327,
-   "prof": 78.0,
-   "lugar": "27 km al NO de Cuya",
-   "ref": "CSN",
-   "mag_max": 4.6,
-   "agencias": {
-    "CSN": {
-     "mag": 4.5,
-     "tipo": "Mw",
-     "prof": 78.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394891.html"
-    },
-    "USGS": {
-     "mag": 4.6,
-     "tipo": "mb",
-     "prof": 78.805,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1k"
-    },
-    "GFZ": {
-     "mag": 4.4,
-     "tipo": "Mw",
-     "prof": 81.0,
-     "url": null
-    },
-    "EMSC": {
-     "mag": 4.6,
-     "tipo": "mb",
-     "prof": 78.8,
      "url": null
     }
    }
