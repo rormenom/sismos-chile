@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-05T07:40:21.440934Z",
+ "actualizado": "2026-12-05T07:45:19.508849Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 259
+   "n": 258
   },
   "USGS": {
    "ok": true,
@@ -82,6 +82,24 @@
      "tipo": "Mlv",
      "prof": 10.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396113.html"
+    }
+   }
+  },
+  {
+   "id": "20261205070517_-21.48_-66.70",
+   "tiempo": "2026-12-05T07:05:17Z",
+   "lat": -21.481,
+   "lon": -66.696,
+   "prof": 221.8,
+   "lugar": "POTOSI, BOLIVIA",
+   "ref": "EMSC",
+   "mag_max": 3.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.6,
+     "tipo": "m",
+     "prof": 221.8,
+     "url": null
     }
    }
   },
@@ -7311,30 +7329,6 @@
      "mag": 2.6,
      "tipo": "ml",
      "prof": 116.2,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261128074446_-20.26_-70.86",
-   "tiempo": "2026-11-28T07:44:46Z",
-   "lat": -20.259,
-   "lon": -70.86,
-   "prof": 23.0,
-   "lugar": "74 km al O de Iquique",
-   "ref": "CSN",
-   "mag_max": 2.8,
-   "agencias": {
-    "CSN": {
-     "mag": 2.8,
-     "tipo": "Mlv",
-     "prof": 23.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394921.html"
-    },
-    "EMSC": {
-     "mag": 2.8,
-     "tipo": "ml",
-     "prof": 22.9,
      "url": null
     }
    }
