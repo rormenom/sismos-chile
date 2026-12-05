@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-05T06:25:17.087183Z",
+ "actualizado": "2026-12-05T06:30:22.761612Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 257
+   "n": 258
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 313
+   "n": 314
   }
  },
  "eventos": [
+  {
+   "id": "20261205061826_-17.69_-69.64",
+   "tiempo": "2026-12-05T06:18:26Z",
+   "lat": -17.686,
+   "lon": -69.642,
+   "prof": 163.0,
+   "lugar": "20 km al SO de Visviri",
+   "ref": "CSN",
+   "mag_max": 3.5,
+   "agencias": {
+    "CSN": {
+     "mag": 3.5,
+     "tipo": "Mlv",
+     "prof": 163.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396103.html"
+    },
+    "EMSC": {
+     "mag": 3.5,
+     "tipo": "ml",
+     "prof": 163.4,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261205060636_-20.14_-69.30",
    "tiempo": "2026-12-05T06:06:36Z",
