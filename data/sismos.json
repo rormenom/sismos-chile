@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-05T15:20:18.971858Z",
+ "actualizado": "2026-12-05T15:25:18.264771Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 253
+   "n": 252
   },
   "USGS": {
    "ok": true,
-   "n": 7
+   "n": 6
   },
   "GFZ": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 311
+   "n": 310
   }
  },
  "eventos": [
@@ -7203,36 +7203,6 @@
      "mag": 2.7,
      "tipo": "ml",
      "prof": 206.4,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261128152509_-21.10_-68.66",
-   "tiempo": "2026-11-28T15:25:09Z",
-   "lat": -21.101,
-   "lon": -68.659,
-   "prof": 122.0,
-   "lugar": "30 km al S de Mina Collahuasi",
-   "ref": "CSN",
-   "mag_max": 4.2,
-   "agencias": {
-    "CSN": {
-     "mag": 4.0,
-     "tipo": "Mlv",
-     "prof": 122.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394966.html"
-    },
-    "USGS": {
-     "mag": 4.2,
-     "tipo": "mb",
-     "prof": 132.35,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue4n"
-    },
-    "EMSC": {
-     "mag": 4.2,
-     "tipo": "mb",
-     "prof": 128.4,
      "url": null
     }
    }
