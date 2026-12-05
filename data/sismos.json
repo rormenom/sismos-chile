@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T07:15:22.589899Z",
+ "actualizado": "2026-12-05T07:20:18.946126Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261205071415_-32.96_-72.13",
+   "tiempo": "2026-12-05T07:14:15Z",
+   "lat": -32.956,
+   "lon": -72.13,
+   "prof": 10.0,
+   "lugar": "49 km al O de Valparaíso",
+   "ref": "CSN",
+   "mag_max": 4.1,
+   "agencias": {
+    "CSN": {
+     "mag": 4.1,
+     "tipo": "Mlv",
+     "prof": 10.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396113.html"
+    },
+    "EMSC": {
+     "mag": 4.1,
+     "tipo": "ml",
+     "prof": 10.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261205061826_-17.69_-69.64",
    "tiempo": "2026-12-05T06:18:26Z",
@@ -7293,30 +7317,6 @@
      "mag": 2.6,
      "tipo": "ml",
      "prof": 108.1,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261128071649_-23.98_-67.53",
-   "tiempo": "2026-11-28T07:16:49Z",
-   "lat": -23.981,
-   "lon": -67.532,
-   "prof": 224.0,
-   "lugar": "57 km al SE de Socaire",
-   "ref": "CSN",
-   "mag_max": 3.0,
-   "agencias": {
-    "CSN": {
-     "mag": 3.0,
-     "tipo": "Mlv",
-     "prof": 224.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394917.html"
-    },
-    "EMSC": {
-     "mag": 3.0,
-     "tipo": "ml",
-     "prof": 223.9,
      "url": null
     }
    }
