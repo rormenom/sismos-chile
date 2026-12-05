@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T07:25:16.260618Z",
+ "actualizado": "2026-12-05T07:30:33.730162Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261205071421_-40.33_-71.39",
+   "tiempo": "2026-12-05T07:14:21Z",
+   "lat": -40.325,
+   "lon": -71.389,
+   "prof": 258.0,
+   "lugar": "19 km al S de San Martín de Los Andes",
+   "ref": "CSN",
+   "mag_max": 2.7,
+   "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 258.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396115.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 258.3,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261205071419_-32.86_-71.80",
    "tiempo": "2026-12-05T07:14:19Z",
@@ -7311,30 +7335,6 @@
      "mag": 2.8,
      "tipo": "ml",
      "prof": 22.9,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261128072634_-28.68_-69.50",
-   "tiempo": "2026-11-28T07:26:34Z",
-   "lat": -28.681,
-   "lon": -69.503,
-   "prof": 108.0,
-   "lugar": "96 km al E de Alto del Carmen",
-   "ref": "CSN",
-   "mag_max": 2.6,
-   "agencias": {
-    "CSN": {
-     "mag": 2.6,
-     "tipo": "Mlv",
-     "prof": 108.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/394920.html"
-    },
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "ml",
-     "prof": 108.1,
      "url": null
     }
    }
