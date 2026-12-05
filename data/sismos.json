@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-05T22:45:21.626947Z",
+ "actualizado": "2026-12-05T22:50:21.957155Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 252
+   "n": 250
   },
   "USGS": {
    "ok": true,
@@ -4624,42 +4624,6 @@
      "tipo": "Mlv",
      "prof": 112.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395018.html"
-    }
-   }
-  },
-  {
-   "id": "20261128224709_-21.03_-68.97",
-   "tiempo": "2026-11-28T22:47:09Z",
-   "lat": -21.029,
-   "lon": -68.965,
-   "prof": 113.0,
-   "lugar": "39 km al SO de Mina Collahuasi",
-   "ref": "CSN",
-   "mag_max": 2.8,
-   "agencias": {
-    "CSN": {
-     "mag": 2.8,
-     "tipo": "Mlv",
-     "prof": 113.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395017.html"
-    }
-   }
-  },
-  {
-   "id": "20261128224626_-21.93_-69.96",
-   "tiempo": "2026-11-28T22:46:26Z",
-   "lat": -21.934,
-   "lon": -69.957,
-   "prof": 83.0,
-   "lugar": "31 km al NE de Tocopilla",
-   "ref": "CSN",
-   "mag_max": 2.8,
-   "agencias": {
-    "CSN": {
-     "mag": 2.8,
-     "tipo": "Mlv",
-     "prof": 83.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395016.html"
     }
    }
   }
