@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-05T19:35:17.905921Z",
+ "actualizado": "2026-12-05T19:40:22.231280Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 252
+   "n": 253
   },
   "USGS": {
    "ok": true,
@@ -19,6 +19,24 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261205193148_-32.36_-71.18",
+   "tiempo": "2026-12-05T19:31:48Z",
+   "lat": -32.364,
+   "lon": -71.184,
+   "prof": 56.0,
+   "lugar": "11 km al NE de La Ligua",
+   "ref": "CSN",
+   "mag_max": 2.9,
+   "agencias": {
+    "CSN": {
+     "mag": 2.9,
+     "tipo": "Mlv",
+     "prof": 56.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396189.html"
+    }
+   }
+  },
   {
    "id": "20261205190850_-26.14_-69.47",
    "tiempo": "2026-12-05T19:08:50Z",
