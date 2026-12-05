@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T10:25:16.677784Z",
+ "actualizado": "2026-12-05T10:30:28.119096Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -489,7 +489,7 @@
    "prof": 135.0,
    "lugar": "86 km al NE de Mina Los Pelambres",
    "ref": "CSN",
-   "mag_max": 2.5,
+   "mag_max": 2.8,
    "agencias": {
     "CSN": {
      "mag": 2.5,
@@ -498,8 +498,8 @@
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396060.html"
     },
     "EMSC": {
-     "mag": 2.5,
-     "tipo": "ml",
+     "mag": 2.8,
+     "tipo": "m",
      "prof": 134.7,
      "url": null
     }
