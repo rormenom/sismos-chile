@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-06T14:00:32.871002Z",
+ "actualizado": "2026-12-06T14:05:17.890887Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 243
+   "n": 244
   },
   "USGS": {
    "ok": true,
@@ -19,6 +19,24 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261206140130_-28.85_-71.45",
+   "tiempo": "2026-12-06T14:01:30Z",
+   "lat": -28.852,
+   "lon": -71.446,
+   "prof": 40.0,
+   "lugar": "44 km al N de Punta de Choros",
+   "ref": "CSN",
+   "mag_max": 4.5,
+   "agencias": {
+    "CSN": {
+     "mag": 4.5,
+     "tipo": "Mlv",
+     "prof": 40.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396318.html"
+    }
+   }
+  },
   {
    "id": "20261206133827_-23.85_-67.39",
    "tiempo": "2026-12-06T13:38:27Z",
