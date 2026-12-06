@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-06T17:05:20.828481Z",
+ "actualizado": "2026-12-06T17:10:23.399631Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 244
+   "n": 242
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 301
+   "n": 299
   }
  },
  "eventos": [
@@ -6945,54 +6945,6 @@
      "mag": 2.8,
      "tipo": "ml",
      "prof": 209.9,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261129170619_-32.38_-71.77",
-   "tiempo": "2026-11-29T17:06:19Z",
-   "lat": -32.378,
-   "lon": -71.771,
-   "prof": 30.0,
-   "lugar": "35 km al SO de Pichidangui",
-   "ref": "CSN",
-   "mag_max": 2.5,
-   "agencias": {
-    "CSN": {
-     "mag": 2.5,
-     "tipo": "Mlv",
-     "prof": 30.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395147.html"
-    },
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "ml",
-     "prof": 30.3,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261129170551_-27.69_-70.52",
-   "tiempo": "2026-11-29T17:05:51Z",
-   "lat": -27.689,
-   "lon": -70.523,
-   "prof": 81.0,
-   "lugar": "41 km al SO de Copiapó",
-   "ref": "CSN",
-   "mag_max": 3.3,
-   "agencias": {
-    "CSN": {
-     "mag": 3.3,
-     "tipo": "Mlv",
-     "prof": 81.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395145.html"
-    },
-    "EMSC": {
-     "mag": 3.3,
-     "tipo": "ml",
-     "prof": 81.0,
      "url": null
     }
    }
