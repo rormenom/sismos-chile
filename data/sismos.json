@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-06T20:50:22.590218Z",
+ "actualizado": "2026-12-06T20:55:17.430767Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 241
+   "n": 242
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,52 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 297
+   "n": 299
   }
  },
  "eventos": [
+  {
+   "id": "20261206205132_-20.86_-69.48",
+   "tiempo": "2026-12-06T20:51:32Z",
+   "lat": -20.86,
+   "lon": -69.48,
+   "prof": 17.8,
+   "lugar": "TARAPACA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 3.7,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.7,
+     "tipo": "ml",
+     "prof": 17.8,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261206204905_-37.86_-73.39",
+   "tiempo": "2026-12-06T20:49:05Z",
+   "lat": -37.862,
+   "lon": -73.395,
+   "prof": 46.0,
+   "lugar": "36 km al SE de Lebu",
+   "ref": "CSN",
+   "mag_max": 3.0,
+   "agencias": {
+    "CSN": {
+     "mag": 3.0,
+     "tipo": "Mlv",
+     "prof": 46.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396379.html"
+    },
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "ml",
+     "prof": 45.5,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261206202142_-20.89_-69.05",
    "tiempo": "2026-12-06T20:21:42Z",
