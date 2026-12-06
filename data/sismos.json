@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-06T12:50:22.448905Z",
+ "actualizado": "2026-12-06T12:55:17.440369Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 247
+   "n": 245
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 305
+   "n": 303
   }
  },
  "eventos": [
@@ -7029,54 +7029,6 @@
      "mag": 2.8,
      "tipo": "ml",
      "prof": 88.6,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261129125141_-25.22_-69.86",
-   "tiempo": "2026-11-29T12:51:41Z",
-   "lat": -25.223,
-   "lon": -69.863,
-   "prof": 78.0,
-   "lugar": "65 km al E de Paposo",
-   "ref": "CSN",
-   "mag_max": 2.9,
-   "agencias": {
-    "CSN": {
-     "mag": 2.9,
-     "tipo": "Mlv",
-     "prof": 78.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395109.html"
-    },
-    "EMSC": {
-     "mag": 2.9,
-     "tipo": "ml",
-     "prof": 77.9,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261129125057_-36.56_-74.61",
-   "tiempo": "2026-11-29T12:50:57Z",
-   "lat": -36.558,
-   "lon": -74.606,
-   "prof": 20.0,
-   "lugar": "138 km al NO de Arauco",
-   "ref": "CSN",
-   "mag_max": 3.8,
-   "agencias": {
-    "CSN": {
-     "mag": 3.8,
-     "tipo": "Mlv",
-     "prof": 20.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395107.html"
-    },
-    "EMSC": {
-     "mag": 3.8,
-     "tipo": "ml",
-     "prof": 20.0,
      "url": null
     }
    }
