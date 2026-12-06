@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-06T13:05:18.494910Z",
+ "actualizado": "2026-12-06T13:10:27.247994Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 245
+   "n": 244
   },
   "USGS": {
    "ok": true,
@@ -19,6 +19,24 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261206130725_-20.85_-70.40",
+   "tiempo": "2026-12-06T13:07:25Z",
+   "lat": -20.85,
+   "lon": -70.4,
+   "prof": 41.1,
+   "lugar": "OFFSHORE TARAPACA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 4.1,
+   "agencias": {
+    "EMSC": {
+     "mag": 4.1,
+     "tipo": "ml",
+     "prof": 41.1,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261206123736_-24.11_-67.40",
    "tiempo": "2026-12-06T12:37:36Z",
@@ -7005,30 +7023,6 @@
      "mag": 3.6,
      "tipo": "ml",
      "prof": 20.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261129130818_-37.70_-72.00",
-   "tiempo": "2026-11-29T13:08:18Z",
-   "lat": -37.704,
-   "lon": -72.001,
-   "prof": 89.0,
-   "lugar": "37 km al NO de Ralco",
-   "ref": "CSN",
-   "mag_max": 2.8,
-   "agencias": {
-    "CSN": {
-     "mag": 2.8,
-     "tipo": "Mlv",
-     "prof": 89.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395114.html"
-    },
-    "EMSC": {
-     "mag": 2.8,
-     "tipo": "ml",
-     "prof": 88.6,
      "url": null
     }
    }
