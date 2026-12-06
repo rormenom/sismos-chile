@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T03:25:17.855762Z",
+ "actualizado": "2026-12-06T03:30:22.717511Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261206032501_-23.20_-69.48",
+   "tiempo": "2026-12-06T03:25:01Z",
+   "lat": -23.205,
+   "lon": -69.481,
+   "prof": 86.0,
+   "lugar": "39 km al SO de Sierra Gorda",
+   "ref": "CSN",
+   "mag_max": 2.9,
+   "agencias": {
+    "CSN": {
+     "mag": 2.9,
+     "tipo": "Mlv",
+     "prof": 86.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396246.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 86.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261206025739_-23.99_-67.36",
    "tiempo": "2026-12-06T02:57:39Z",
@@ -7011,30 +7035,6 @@
      "mag": 3.0,
      "tipo": "ml",
      "prof": 89.6,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261129032854_-20.02_-68.86",
-   "tiempo": "2026-11-29T03:28:54Z",
-   "lat": -20.018,
-   "lon": -68.86,
-   "prof": 133.0,
-   "lugar": "72 km al NE de Pica",
-   "ref": "CSN",
-   "mag_max": 2.8,
-   "agencias": {
-    "CSN": {
-     "mag": 2.8,
-     "tipo": "Mlv",
-     "prof": 133.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395052.html"
-    },
-    "EMSC": {
-     "mag": 2.8,
-     "tipo": "ml",
-     "prof": 133.4,
      "url": null
     }
    }
