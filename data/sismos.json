@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T15:05:20.960290Z",
+ "actualizado": "2026-12-06T15:10:21.919482Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261206150201_-22.13_-69.85",
+   "tiempo": "2026-12-06T15:02:01Z",
+   "lat": -22.129,
+   "lon": -69.852,
+   "prof": 73.0,
+   "lugar": "31 km al NO de María Elena",
+   "ref": "CSN",
+   "mag_max": 2.6,
+   "agencias": {
+    "CSN": {
+     "mag": 2.6,
+     "tipo": "Mlv",
+     "prof": 73.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396329.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 73.2,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261206143632_-23.93_-67.44",
    "tiempo": "2026-12-06T14:36:32Z",
@@ -7011,30 +7035,6 @@
      "mag": 2.7,
      "tipo": "ml",
      "prof": 23.2,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261129150853_-19.73_-69.23",
-   "tiempo": "2026-11-29T15:08:53Z",
-   "lat": -19.73,
-   "lon": -69.233,
-   "prof": 92.0,
-   "lugar": "51 km al SE de Camiña",
-   "ref": "CSN",
-   "mag_max": 3.3,
-   "agencias": {
-    "CSN": {
-     "mag": 3.3,
-     "tipo": "Mlv",
-     "prof": 92.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395130.html"
-    },
-    "EMSC": {
-     "mag": 3.3,
-     "tipo": "ml",
-     "prof": 92.1,
      "url": null
     }
    }
