@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-06T02:20:24.951991Z",
+ "actualizado": "2026-12-06T02:25:24.540472Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 248
+   "n": 247
   },
   "USGS": {
    "ok": true,
@@ -4552,24 +4552,6 @@
      "tipo": "Mlv",
      "prof": 103.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395045.html"
-    }
-   }
-  },
-  {
-   "id": "20261129022510_-21.94_-67.69",
-   "tiempo": "2026-11-29T02:25:10Z",
-   "lat": -21.936,
-   "lon": -67.689,
-   "prof": 233.0,
-   "lugar": "98 km al SE de Ollagüe",
-   "ref": "CSN",
-   "mag_max": 3.3,
-   "agencias": {
-    "CSN": {
-     "mag": 3.3,
-     "tipo": "Mlv",
-     "prof": 233.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395041.html"
     }
    }
   }
