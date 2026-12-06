@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T00:55:16.500683Z",
+ "actualizado": "2026-12-06T01:00:28.045887Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -19,6 +19,24 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261206005309_-29.14_-71.28",
+   "tiempo": "2026-12-06T00:53:09Z",
+   "lat": -29.135,
+   "lon": -71.279,
+   "prof": 52.0,
+   "lugar": "22 km al NE de Punta de Choros",
+   "ref": "CSN",
+   "mag_max": 3.5,
+   "agencias": {
+    "CSN": {
+     "mag": 3.5,
+     "tipo": "Mlv",
+     "prof": 52.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396230.html"
+    }
+   }
+  },
   {
    "id": "20261206003146_-32.54_-71.83",
    "tiempo": "2026-12-06T00:31:46Z",
@@ -4552,24 +4570,6 @@
      "tipo": "Mlv",
      "prof": 10.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395036.html"
-    }
-   }
-  },
-  {
-   "id": "20261129005824_-21.98_-67.78",
-   "tiempo": "2026-11-29T00:58:24Z",
-   "lat": -21.978,
-   "lon": -67.781,
-   "prof": 224.0,
-   "lugar": "97 km al SE de Ollagüe",
-   "ref": "CSN",
-   "mag_max": 3.3,
-   "agencias": {
-    "CSN": {
-     "mag": 3.3,
-     "tipo": "Mlv",
-     "prof": 224.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395033.html"
     }
    }
   }
