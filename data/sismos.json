@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T14:20:42.372163Z",
+ "actualizado": "2026-12-07T14:25:19.116687Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -669,6 +669,24 @@
      "mag": 4.0,
      "tipo": "ml",
      "prof": 99.6,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261207042627_-29.25_-66.92",
+   "tiempo": "2026-12-07T04:26:27Z",
+   "lat": -29.246,
+   "lon": -66.916,
+   "prof": 23.0,
+   "lugar": "LA RIOJA, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 3.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.5,
+     "tipo": "m",
+     "prof": 23.0,
      "url": null
     }
    }
@@ -7270,24 +7288,6 @@
      "tipo": "mb",
      "prof": 211.722,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueit"
-    }
-   }
-  },
-  {
-   "id": "20261130142450_-21.51_-66.76",
-   "tiempo": "2026-11-30T14:24:50Z",
-   "lat": -21.513,
-   "lon": -66.756,
-   "prof": 201.3,
-   "lugar": "POTOSI, BOLIVIA",
-   "ref": "EMSC",
-   "mag_max": 3.4,
-   "agencias": {
-    "EMSC": {
-     "mag": 3.4,
-     "tipo": "m",
-     "prof": 201.3,
-     "url": null
     }
    }
   }
