@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-07T09:10:22.386837Z",
+ "actualizado": "2026-12-07T09:15:21.530788Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 252
+   "n": 251
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 305
+   "n": 304
   }
  },
  "eventos": [
@@ -7095,30 +7095,6 @@
      "mag": 2.6,
      "tipo": "m",
      "prof": 10.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261130091121_-33.73_-70.11",
-   "tiempo": "2026-11-30T09:11:21Z",
-   "lat": -33.731,
-   "lon": -70.112,
-   "prof": 12.0,
-   "lugar": "24 km al E de San José de Maipo",
-   "ref": "CSN",
-   "mag_max": 3.2,
-   "agencias": {
-    "CSN": {
-     "mag": 3.2,
-     "tipo": "Mlv",
-     "prof": 12.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395273.html"
-    },
-    "EMSC": {
-     "mag": 3.2,
-     "tipo": "ml",
-     "prof": 12.1,
      "url": null
     }
    }
