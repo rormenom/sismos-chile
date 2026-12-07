@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-07T19:40:19.050627Z",
+ "actualizado": "2026-12-07T19:45:21.418841Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 255
+   "n": 256
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,28 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 306
+   "n": 308
   }
  },
  "eventos": [
+  {
+   "id": "20261207193727_-20.32_-69.18",
+   "tiempo": "2026-12-07T19:37:27Z",
+   "lat": -20.32,
+   "lon": -69.18,
+   "prof": 96.2,
+   "lugar": "TARAPACA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 2.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 96.2,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261207193157_-22.60_-67.88",
    "tiempo": "2026-12-07T19:31:57Z",
@@ -39,6 +57,30 @@
      "mag": 3.7,
      "tipo": "ml",
      "prof": 168.7,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261207193052_-31.47_-71.64",
+   "tiempo": "2026-12-07T19:30:52Z",
+   "lat": -31.473,
+   "lon": -71.645,
+   "prof": 26.0,
+   "lugar": "20 km al O de Canela Baja",
+   "ref": "CSN",
+   "mag_max": 3.0,
+   "agencias": {
+    "CSN": {
+     "mag": 3.0,
+     "tipo": "Mlv",
+     "prof": 26.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396551.html"
+    },
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "ml",
+     "prof": 26.1,
      "url": null
     }
    }
