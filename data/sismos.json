@@ -1,17 +1,17 @@
 {
- "actualizado": "2026-12-07T22:01:04.670849Z",
+ "actualizado": "2026-12-07T22:05:20.726180Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 257
+   "n": 258
   },
   "USGS": {
    "ok": true,
    "n": 9
   },
   "GFZ": {
-   "ok": false,
-   "error": "<urlopen error timed out>"
+   "ok": true,
+   "n": 10
   },
   "EMSC": {
    "ok": true,
@@ -22,13 +22,19 @@
   {
    "id": "20261207214836_-22.53_-70.63",
    "tiempo": "2026-12-07T21:48:36Z",
-   "lat": -22.53,
-   "lon": -70.63,
-   "prof": 36.3,
-   "lugar": "OFFSHORE ANTOFAGASTA, CHILE",
-   "ref": "EMSC",
+   "lat": -22.529,
+   "lon": -70.634,
+   "prof": 36.0,
+   "lugar": "66 km al SO de Tocopilla",
+   "ref": "CSN",
    "mag_max": 3.5,
    "agencias": {
+    "CSN": {
+     "mag": 3.5,
+     "tipo": "Mlv",
+     "prof": 36.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396577.html"
+    },
     "EMSC": {
      "mag": 3.5,
      "tipo": "ml",
@@ -329,6 +335,12 @@
      "prof": 106.647,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9m"
     },
+    "GFZ": {
+     "mag": 5.0,
+     "tipo": "Mw",
+     "prof": 120.0,
+     "url": null
+    },
     "EMSC": {
      "mag": 5.0,
      "tipo": "mw",
@@ -431,6 +443,12 @@
      "prof": 114.87,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug99"
     },
+    "GFZ": {
+     "mag": 4.4,
+     "tipo": "MLv",
+     "prof": 112.4,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.5,
      "tipo": "mb",
@@ -447,13 +465,19 @@
    "prof": 127.0,
    "lugar": "65 km al SO de Ollagüe",
    "ref": "CSN",
-   "mag_max": 3.4,
+   "mag_max": 4.27,
    "agencias": {
     "CSN": {
      "mag": 3.4,
      "tipo": "Mlv",
      "prof": 127.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396487.html"
+    },
+    "GFZ": {
+     "mag": 4.3,
+     "tipo": "MLv",
+     "prof": 135.9,
+     "url": null
     },
     "EMSC": {
      "mag": 3.4,
@@ -1499,6 +1523,12 @@
      "prof": 49.94,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug42"
     },
+    "GFZ": {
+     "mag": 4.3,
+     "tipo": "Mw",
+     "prof": 46.0,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.4,
      "tipo": "ml",
@@ -2459,6 +2489,12 @@
      "prof": 69.558,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx5"
     },
+    "GFZ": {
+     "mag": 4.7,
+     "tipo": "mb",
+     "prof": 68.5,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.6,
      "tipo": "mb",
@@ -2668,6 +2704,12 @@
      "tipo": "Mlv",
      "prof": 36.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396114.html"
+    },
+    "GFZ": {
+     "mag": 3.9,
+     "tipo": "ML",
+     "prof": 24.2,
+     "url": null
     },
     "EMSC": {
      "mag": 4.0,
@@ -3904,6 +3946,12 @@
      "tipo": "Mlv",
      "prof": 31.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395943.html"
+    },
+    "GFZ": {
+     "mag": 4.0,
+     "tipo": "ML",
+     "prof": 10.0,
+     "url": null
     },
     "EMSC": {
      "mag": 4.2,
@@ -5469,13 +5517,19 @@
    "prof": 51.0,
    "lugar": "44 km al SE de Patache",
    "ref": "CSN",
-   "mag_max": 3.9,
+   "mag_max": 3.91,
    "agencias": {
     "CSN": {
      "mag": 3.9,
      "tipo": "Mlv",
      "prof": 51.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395692.html"
+    },
+    "GFZ": {
+     "mag": 3.9,
+     "tipo": "MLv",
+     "prof": 30.8,
+     "url": null
     },
     "EMSC": {
      "mag": 3.9,
@@ -6725,6 +6779,12 @@
      "prof": 101.714,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ues7"
     },
+    "GFZ": {
+     "mag": 4.2,
+     "tipo": "MLv",
+     "prof": 101.1,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.5,
      "tipo": "mb",
@@ -7077,7 +7137,7 @@
    "prof": 121.0,
    "lugar": "58 km al NE de Camiña",
    "ref": "CSN",
-   "mag_max": 4.6,
+   "mag_max": 4.72,
    "agencias": {
     "CSN": {
      "mag": 4.2,
@@ -7090,6 +7150,12 @@
      "tipo": "mb",
      "prof": 128.8,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uepy"
+    },
+    "GFZ": {
+     "mag": 4.7,
+     "tipo": "mb",
+     "prof": 118.3,
+     "url": null
     },
     "EMSC": {
      "mag": 4.6,
