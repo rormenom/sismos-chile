@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T23:30:24.375393Z",
+ "actualizado": "2026-12-07T23:35:17.927646Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 312
+   "n": 313
   }
  },
  "eventos": [
@@ -63,6 +63,24 @@
      "mag": 3.4,
      "tipo": "ml",
      "prof": 258.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261207230947_-28.85_-71.30",
+   "tiempo": "2026-12-07T23:09:47Z",
+   "lat": -28.85,
+   "lon": -71.3,
+   "prof": 50.1,
+   "lugar": "ATACAMA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 2.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 50.1,
      "url": null
     }
    }
