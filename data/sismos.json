@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-07T09:20:21.458699Z",
+ "actualizado": "2026-12-07T09:25:18.033644Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 251
+   "n": 252
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 304
+   "n": 305
   }
  },
  "eventos": [
+  {
+   "id": "20261207091841_-23.50_-69.29",
+   "tiempo": "2026-12-07T09:18:41Z",
+   "lat": -23.503,
+   "lon": -69.286,
+   "prof": 79.0,
+   "lugar": "60 km al E de Baquedano",
+   "ref": "CSN",
+   "mag_max": 2.5,
+   "agencias": {
+    "CSN": {
+     "mag": 2.5,
+     "tipo": "Mlv",
+     "prof": 79.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396472.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 79.2,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261207084540_-31.48_-68.57",
    "tiempo": "2026-12-07T08:45:40Z",
