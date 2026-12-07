@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-07T23:35:17.927646Z",
+ "actualizado": "2026-12-07T23:38:38.426333Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 261
+   "n": 262
   },
   "USGS": {
    "ok": true,
@@ -68,15 +68,21 @@
    }
   },
   {
-   "id": "20261207230947_-28.85_-71.30",
+   "id": "20261207230947_-28.84_-71.30",
    "tiempo": "2026-12-07T23:09:47Z",
-   "lat": -28.85,
-   "lon": -71.3,
-   "prof": 50.1,
-   "lugar": "ATACAMA, CHILE",
-   "ref": "EMSC",
+   "lat": -28.845,
+   "lon": -71.301,
+   "prof": 50.0,
+   "lugar": "43 km al S de Huasco",
+   "ref": "CSN",
    "mag_max": 2.5,
    "agencias": {
+    "CSN": {
+     "mag": 2.5,
+     "tipo": "Ml",
+     "prof": 50.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396588.html"
+    },
     "EMSC": {
      "mag": 2.5,
      "tipo": "ml",
