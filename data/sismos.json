@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-07T05:00:29.080151Z",
+ "actualizado": "2026-12-07T05:05:20.367137Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 250
+   "n": 251
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,52 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 306
+   "n": 307
   }
  },
  "eventos": [
+  {
+   "id": "20261207050015_-20.26_-69.19",
+   "tiempo": "2026-12-07T05:00:15Z",
+   "lat": -20.26,
+   "lon": -69.19,
+   "prof": 92.6,
+   "lugar": "TARAPACA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 2.8,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 92.6,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261207045836_-21.11_-67.95",
+   "tiempo": "2026-12-07T04:58:36Z",
+   "lat": -21.105,
+   "lon": -67.954,
+   "prof": 246.0,
+   "lugar": "34 km al E de Ollagüe",
+   "ref": "CSN",
+   "mag_max": 3.4,
+   "agencias": {
+    "CSN": {
+     "mag": 3.4,
+     "tipo": "Mlv",
+     "prof": 246.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396445.html"
+    },
+    "EMSC": {
+     "mag": 3.4,
+     "tipo": "ml",
+     "prof": 245.9,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261207044922_-23.88_-67.43",
    "tiempo": "2026-12-07T04:49:22Z",
@@ -7107,24 +7149,6 @@
      "mag": 3.2,
      "tipo": "m",
      "prof": 103.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261130050103_-27.63_-67.71",
-   "tiempo": "2026-11-30T05:01:03Z",
-   "lat": -27.627,
-   "lon": -67.712,
-   "prof": 14.0,
-   "lugar": "CATAMARCA, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 2.6,
-   "agencias": {
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "m",
-     "prof": 14.0,
      "url": null
     }
    }
