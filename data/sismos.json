@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-07T11:05:19.506891Z",
+ "actualizado": "2026-12-07T11:10:29.199807Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 255
+   "n": 257
   },
   "USGS": {
    "ok": true,
@@ -15,24 +15,54 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 308
+   "n": 309
   }
  },
  "eventos": [
   {
-   "id": "20261207110004_-21.78_-68.70",
-   "tiempo": "2026-12-07T11:00:04Z",
-   "lat": -21.78,
-   "lon": -68.7,
+   "id": "20261207110105_-22.08_-68.68",
+   "tiempo": "2026-12-07T11:01:05Z",
+   "lat": -22.08,
+   "lon": -68.677,
    "prof": 112.0,
-   "lugar": "ANTOFAGASTA, CHILE",
-   "ref": "EMSC",
-   "mag_max": 4.2,
+   "lugar": "51 km al NE de Calama",
+   "ref": "CSN",
+   "mag_max": 4.4,
    "agencias": {
-    "EMSC": {
-     "mag": 4.2,
-     "tipo": "ml",
+    "CSN": {
+     "mag": 4.4,
+     "tipo": "Mlv",
      "prof": 112.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396489.html"
+    },
+    "EMSC": {
+     "mag": 4.4,
+     "tipo": "ml",
+     "prof": 112.1,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261207110001_-21.66_-68.67",
+   "tiempo": "2026-12-07T11:00:01Z",
+   "lat": -21.659,
+   "lon": -68.672,
+   "prof": 127.0,
+   "lugar": "65 km al SO de Ollagüe",
+   "ref": "CSN",
+   "mag_max": 3.4,
+   "agencias": {
+    "CSN": {
+     "mag": 3.4,
+     "tipo": "Mlv",
+     "prof": 127.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396487.html"
+    },
+    "EMSC": {
+     "mag": 3.4,
+     "tipo": "ml",
+     "prof": 127.4,
      "url": null
     }
    }
