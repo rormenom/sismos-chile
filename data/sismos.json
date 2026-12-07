@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-07T20:55:19.592994Z",
+ "actualizado": "2026-12-07T21:00:28.453733Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 257
+   "n": 256
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 308
+   "n": 307
   }
  },
  "eventos": [
+  {
+   "id": "20261207205129_-22.38_-68.73",
+   "tiempo": "2026-12-07T20:51:29Z",
+   "lat": -22.378,
+   "lon": -68.735,
+   "prof": 97.0,
+   "lugar": "23 km al NE de Calama",
+   "ref": "CSN",
+   "mag_max": 2.7,
+   "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 97.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396564.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 97.1,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261207194942_-33.78_-72.16",
    "tiempo": "2026-12-07T19:49:42Z",
@@ -7179,54 +7203,6 @@
      "mag": 2.8,
      "tipo": "ml",
      "prof": 168.4,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261130205651_-29.82_-71.57",
-   "tiempo": "2026-11-30T20:56:51Z",
-   "lat": -29.817,
-   "lon": -71.572,
-   "prof": 31.0,
-   "lugar": "32 km al O de La Serena",
-   "ref": "CSN",
-   "mag_max": 2.9,
-   "agencias": {
-    "CSN": {
-     "mag": 2.9,
-     "tipo": "Mlv",
-     "prof": 31.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395395.html"
-    },
-    "EMSC": {
-     "mag": 2.9,
-     "tipo": "ml",
-     "prof": 31.1,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261130205517_-29.80_-71.58",
-   "tiempo": "2026-11-30T20:55:17Z",
-   "lat": -29.803,
-   "lon": -71.576,
-   "prof": 32.0,
-   "lugar": "33 km al O de La Serena",
-   "ref": "CSN",
-   "mag_max": 3.1,
-   "agencias": {
-    "CSN": {
-     "mag": 3.1,
-     "tipo": "Mlv",
-     "prof": 32.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395394.html"
-    },
-    "EMSC": {
-     "mag": 3.1,
-     "tipo": "ml",
-     "prof": 31.9,
      "url": null
     }
    }
