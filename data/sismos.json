@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-07T15:45:27.963514Z",
+ "actualizado": "2026-12-07T15:50:24.830693Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 258
+   "n": 257
   },
   "USGS": {
    "ok": true,
@@ -15,24 +15,24 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 310
+   "n": 309
   }
  },
  "eventos": [
   {
-   "id": "20261207153700_-31.93_-69.25",
-   "tiempo": "2026-12-07T15:37:00Z",
-   "lat": -31.93,
-   "lon": -69.25,
-   "prof": 82.0,
+   "id": "20261207153658_-31.96_-69.25",
+   "tiempo": "2026-12-07T15:36:58Z",
+   "lat": -31.956,
+   "lon": -69.251,
+   "prof": 108.0,
    "lugar": "SAN JUAN, ARGENTINA",
    "ref": "EMSC",
-   "mag_max": 2.6,
+   "mag_max": 3.0,
    "agencias": {
     "EMSC": {
-     "mag": 2.6,
+     "mag": 3.0,
      "tipo": "m",
-     "prof": 82.0,
+     "prof": 108.0,
      "url": null
     }
    }
@@ -7239,30 +7239,6 @@
      "mag": 3.0,
      "tipo": "ml",
      "prof": 103.1,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261130154704_-32.13_-71.08",
-   "tiempo": "2026-11-30T15:47:04Z",
-   "lat": -32.13,
-   "lon": -71.078,
-   "prof": 78.0,
-   "lugar": "19 km al NO de Petorca",
-   "ref": "CSN",
-   "mag_max": 2.8,
-   "agencias": {
-    "CSN": {
-     "mag": 2.8,
-     "tipo": "Mlv",
-     "prof": 78.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395322.html"
-    },
-    "EMSC": {
-     "mag": 2.8,
-     "tipo": "ml",
-     "prof": 77.7,
      "url": null
     }
    }
