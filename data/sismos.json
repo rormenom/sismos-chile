@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T11:30:23.796596Z",
+ "actualizado": "2026-12-07T11:35:17.237927Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "GFZ": {
    "ok": true,
-   "n": 8
+   "n": 9
   },
   "EMSC": {
    "ok": true,
@@ -89,9 +89,15 @@
      "prof": 114.87,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug99"
     },
+    "GFZ": {
+     "mag": 4.4,
+     "tipo": "MLv",
+     "prof": 112.4,
+     "url": null
+    },
     "EMSC": {
-     "mag": 4.5,
-     "tipo": "mb",
+     "mag": 4.4,
+     "tipo": "ml",
      "prof": 115.5,
      "url": null
     }
