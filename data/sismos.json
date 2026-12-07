@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-07T13:15:19.482225Z",
+ "actualizado": "2026-12-07T13:20:20.889215Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 258
+   "n": 259
   },
   "USGS": {
    "ok": true,
@@ -11,14 +11,44 @@
   },
   "GFZ": {
    "ok": true,
-   "n": 9
+   "n": 10
   },
   "EMSC": {
    "ok": true,
-   "n": 310
+   "n": 311
   }
  },
  "eventos": [
+  {
+   "id": "20261207131213_-25.79_-69.25",
+   "tiempo": "2026-12-07T13:12:13Z",
+   "lat": -25.787,
+   "lon": -69.246,
+   "prof": 166.0,
+   "lugar": "64 km al NE de El Salvador",
+   "ref": "CSN",
+   "mag_max": 5.2,
+   "agencias": {
+    "CSN": {
+     "mag": 5.2,
+     "tipo": "Mlv",
+     "prof": 166.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396505.html"
+    },
+    "GFZ": {
+     "mag": 5.1,
+     "tipo": "mb",
+     "prof": 115.2,
+     "url": null
+    },
+    "EMSC": {
+     "mag": 5.0,
+     "tipo": "m",
+     "prof": 115.2,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261207122210_-20.10_-69.33",
    "tiempo": "2026-12-07T12:22:10Z",
