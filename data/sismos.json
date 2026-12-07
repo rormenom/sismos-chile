@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-07T06:45:56.987583Z",
+ "actualizado": "2026-12-07T06:50:23.647642Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 250
+   "n": 249
   },
   "USGS": {
    "ok": true,
    "n": 7
   },
   "GFZ": {
-   "ok": false,
-   "error": "<urlopen error timed out>"
+   "ok": true,
+   "n": 8
   },
   "EMSC": {
    "ok": true,
-   "n": 304
+   "n": 303
   }
  },
  "eventos": [
@@ -730,6 +730,12 @@
      "tipo": "Mlv",
      "prof": 65.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396318.html"
+    },
+    "GFZ": {
+     "mag": 4.3,
+     "tipo": "Mw",
+     "prof": 46.0,
+     "url": null
     },
     "EMSC": {
      "mag": 4.4,
@@ -1691,6 +1697,12 @@
      "prof": 69.558,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx5"
     },
+    "GFZ": {
+     "mag": 4.7,
+     "tipo": "mb",
+     "prof": 68.5,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.6,
      "tipo": "mb",
@@ -1900,6 +1912,12 @@
      "tipo": "Mlv",
      "prof": 36.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396114.html"
+    },
+    "GFZ": {
+     "mag": 3.9,
+     "tipo": "ML",
+     "prof": 24.2,
+     "url": null
     },
     "EMSC": {
      "mag": 4.0,
@@ -3136,6 +3154,12 @@
      "tipo": "Mlv",
      "prof": 31.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395943.html"
+    },
+    "GFZ": {
+     "mag": 4.0,
+     "tipo": "ML",
+     "prof": 10.0,
+     "url": null
     },
     "EMSC": {
      "mag": 4.2,
@@ -4701,13 +4725,19 @@
    "prof": 51.0,
    "lugar": "44 km al SE de Patache",
    "ref": "CSN",
-   "mag_max": 3.9,
+   "mag_max": 3.91,
    "agencias": {
     "CSN": {
      "mag": 3.9,
      "tipo": "Mlv",
      "prof": 51.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395692.html"
+    },
+    "GFZ": {
+     "mag": 3.9,
+     "tipo": "MLv",
+     "prof": 30.8,
+     "url": null
     },
     "EMSC": {
      "mag": 3.9,
@@ -5957,6 +5987,12 @@
      "prof": 101.714,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ues7"
     },
+    "GFZ": {
+     "mag": 4.2,
+     "tipo": "MLv",
+     "prof": 101.1,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.5,
      "tipo": "mb",
@@ -6309,7 +6345,7 @@
    "prof": 121.0,
    "lugar": "58 km al NE de Camiña",
    "ref": "CSN",
-   "mag_max": 4.6,
+   "mag_max": 4.72,
    "agencias": {
     "CSN": {
      "mag": 4.2,
@@ -6322,6 +6358,12 @@
      "tipo": "mb",
      "prof": 128.8,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uepy"
+    },
+    "GFZ": {
+     "mag": 4.7,
+     "tipo": "mb",
+     "prof": 118.3,
+     "url": null
     },
     "EMSC": {
      "mag": 4.6,
@@ -6674,15 +6716,21 @@
    }
   },
   {
-   "id": "20261130151641_-41.85_-71.22",
-   "tiempo": "2026-11-30T15:16:41.660000Z",
-   "lat": -41.845,
-   "lon": -71.225,
-   "prof": 211.7,
-   "lugar": "RIO NEGRO, ARGENTINA",
-   "ref": "EMSC",
+   "id": "20261130151641_-41.83_-71.30",
+   "tiempo": "2026-11-30T15:16:41.620000Z",
+   "lat": -41.825,
+   "lon": -71.299,
+   "prof": 204.8,
+   "lugar": "Southern Chile-Argentina Border Region",
+   "ref": "GFZ",
    "mag_max": 4.7,
    "agencias": {
+    "GFZ": {
+     "mag": 4.5,
+     "tipo": "mb",
+     "prof": 204.8,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.7,
      "tipo": "mb",
@@ -7017,30 +7065,6 @@
      "mag": 3.4,
      "tipo": "ml",
      "prof": 206.8,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261130064740_-20.91_-69.20",
-   "tiempo": "2026-11-30T06:47:40Z",
-   "lat": -20.909,
-   "lon": -69.204,
-   "prof": 112.0,
-   "lugar": "48 km al S de Pica",
-   "ref": "CSN",
-   "mag_max": 2.6,
-   "agencias": {
-    "CSN": {
-     "mag": 2.6,
-     "tipo": "Mlv",
-     "prof": 112.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/11/395260.html"
-    },
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "ml",
-     "prof": 111.7,
      "url": null
     }
    }
