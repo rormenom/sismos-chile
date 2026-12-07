@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T11:00:32.308160Z",
+ "actualizado": "2026-12-07T11:05:19.506891Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,10 +15,28 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 307
+   "n": 308
   }
  },
  "eventos": [
+  {
+   "id": "20261207110004_-21.78_-68.70",
+   "tiempo": "2026-12-07T11:00:04Z",
+   "lat": -21.78,
+   "lon": -68.7,
+   "prof": 112.0,
+   "lugar": "ANTOFAGASTA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 4.2,
+   "agencias": {
+    "EMSC": {
+     "mag": 4.2,
+     "tipo": "ml",
+     "prof": 112.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261207104302_-21.84_-68.57",
    "tiempo": "2026-12-07T10:43:02Z",
