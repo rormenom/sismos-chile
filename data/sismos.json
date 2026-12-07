@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-07T13:30:36.996662Z",
+ "actualizado": "2026-12-07T13:35:20.899965Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 259
+   "n": 260
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 311
+   "n": 312
   }
  },
  "eventos": [
+  {
+   "id": "20261207132939_-20.88_-70.45",
+   "tiempo": "2026-12-07T13:29:39Z",
+   "lat": -20.882,
+   "lon": -70.455,
+   "prof": 35.0,
+   "lugar": "27 km al O de Patache",
+   "ref": "CSN",
+   "mag_max": 3.8,
+   "agencias": {
+    "CSN": {
+     "mag": 3.8,
+     "tipo": "Mlv",
+     "prof": 35.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396509.html"
+    },
+    "EMSC": {
+     "mag": 3.8,
+     "tipo": "ml",
+     "prof": 34.7,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261207131216_-25.62_-69.11",
    "tiempo": "2026-12-07T13:12:16Z",
@@ -45,7 +69,7 @@
    "prof": 106.647,
    "lugar": "133 km ENE of Diego de Almagro, Chile",
    "ref": "USGS",
-   "mag_max": 5.09,
+   "mag_max": 5.0,
    "agencias": {
     "USGS": {
      "mag": 5.0,
@@ -54,8 +78,8 @@
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9m"
     },
     "GFZ": {
-     "mag": 5.1,
-     "tipo": "mb",
+     "mag": 5.0,
+     "tipo": "Mw",
      "prof": 120.0,
      "url": null
     },
