@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T15:50:21.449794Z",
+ "actualizado": "2026-12-08T15:55:25.794198Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -11,11 +11,11 @@
   },
   "GFZ": {
    "ok": true,
-   "n": 10
+   "n": 12
   },
   "EMSC": {
    "ok": true,
-   "n": 307
+   "n": 306
   }
  },
  "eventos": [
@@ -34,6 +34,12 @@
      "tipo": "Mlv",
      "prof": 119.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396678.html"
+    },
+    "GFZ": {
+     "mag": 3.5,
+     "tipo": "MLv",
+     "prof": 123.7,
+     "url": null
     },
     "EMSC": {
      "mag": 3.5,
@@ -59,10 +65,16 @@
      "prof": 67.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396676.html"
     },
+    "GFZ": {
+     "mag": 3.4,
+     "tipo": "ML",
+     "prof": 45.6,
+     "url": null
+    },
     "EMSC": {
      "mag": 3.5,
      "tipo": "ml",
-     "prof": 26.2,
+     "prof": 45.6,
      "url": null
     }
    }
@@ -7185,24 +7197,6 @@
      "mag": 2.9,
      "tipo": "ml",
      "prof": 95.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261201155403_-31.20_-68.32",
-   "tiempo": "2026-12-01T15:54:03Z",
-   "lat": -31.2,
-   "lon": -68.32,
-   "prof": 88.0,
-   "lugar": "SAN JUAN, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 2.5,
-   "agencias": {
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "m",
-     "prof": 88.0,
      "url": null
     }
    }
