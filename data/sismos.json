@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T08:05:17.789803Z",
+ "actualizado": "2026-12-08T08:10:19.557874Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "GFZ": {
    "ok": true,
-   "n": 8
+   "n": 9
   },
   "EMSC": {
    "ok": true,
@@ -269,10 +269,16 @@
      "prof": 230.467,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugw8"
     },
+    "GFZ": {
+     "mag": 4.0,
+     "tipo": "mb",
+     "prof": 203.6,
+     "url": null
+    },
     "EMSC": {
      "mag": 3.9,
      "tipo": "m",
-     "prof": 230.5,
+     "prof": 203.6,
      "url": null
     }
    }
