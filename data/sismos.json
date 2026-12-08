@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-08T02:20:22.358736Z",
+ "actualizado": "2026-12-08T02:25:23.355722Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 262
+   "n": 264
   },
   "USGS": {
    "ok": true,
@@ -15,20 +15,50 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 313
+   "n": 314
   }
  },
  "eventos": [
   {
+   "id": "20261208021658_-27.41_-69.37",
+   "tiempo": "2026-12-08T02:16:58Z",
+   "lat": -27.408,
+   "lon": -69.371,
+   "prof": 104.0,
+   "lugar": "95 km al E de Copiapó",
+   "ref": "CSN",
+   "mag_max": 2.7,
+   "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 104.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396609.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 103.8,
+     "url": null
+    }
+   }
+  },
+  {
    "id": "20261208020828_-28.56_-71.16",
    "tiempo": "2026-12-08T02:08:28Z",
-   "lat": -28.56,
-   "lon": -71.16,
-   "prof": 47.7,
-   "lugar": "ATACAMA, CHILE",
-   "ref": "EMSC",
+   "lat": -28.558,
+   "lon": -71.162,
+   "prof": 48.0,
+   "lugar": "12 km al SE de Huasco",
+   "ref": "CSN",
    "mag_max": 2.5,
    "agencias": {
+    "CSN": {
+     "mag": 2.5,
+     "tipo": "Mlv",
+     "prof": 48.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396608.html"
+    },
     "EMSC": {
      "mag": 2.5,
      "tipo": "ml",
