@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T08:00:34.260265Z",
+ "actualizado": "2026-12-08T08:05:17.789803Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -7,15 +7,15 @@
   },
   "USGS": {
    "ok": true,
-   "n": 8
+   "n": 7
   },
   "GFZ": {
    "ok": true,
-   "n": 9
+   "n": 8
   },
   "EMSC": {
    "ok": true,
-   "n": 305
+   "n": 304
   }
  },
  "eventos": [
@@ -7131,36 +7131,6 @@
      "mag": 3.0,
      "tipo": "ml",
      "prof": 229.2,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261201080353_-31.29_-68.76",
-   "tiempo": "2026-12-01T08:03:53.420000Z",
-   "lat": -31.292,
-   "lon": -68.757,
-   "prof": 101.714,
-   "lugar": "27 km NW of Albardón, Argentina",
-   "ref": "USGS",
-   "mag_max": 4.5,
-   "agencias": {
-    "USGS": {
-     "mag": 4.5,
-     "tipo": "mb",
-     "prof": 101.714,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ues7"
-    },
-    "GFZ": {
-     "mag": 4.2,
-     "tipo": "MLv",
-     "prof": 101.1,
-     "url": null
-    },
-    "EMSC": {
-     "mag": 4.5,
-     "tipo": "mb",
-     "prof": 111.0,
      "url": null
     }
    }
