@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T00:05:18.372369Z",
+ "actualizado": "2026-12-08T00:10:22.161571Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -20,12 +20,12 @@
  },
  "eventos": [
   {
-   "id": "20261208000105_-18.01_-71.04",
+   "id": "20261208000105_-18.07_-71.09",
    "tiempo": "2026-12-08T00:01:05Z",
-   "lat": -18.012,
-   "lon": -71.039,
+   "lat": -18.069,
+   "lon": -71.089,
    "prof": 68.0,
-   "lugar": "52 km al SE de Ilo",
+   "lugar": "54 km al SE de Ilo",
    "ref": "CSN",
    "mag_max": 4.5,
    "agencias": {
