@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T23:30:26.246610Z",
+ "actualizado": "2026-12-08T23:35:17.906362Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261208232653_-19.43_-69.48",
+   "tiempo": "2026-12-08T23:26:53Z",
+   "lat": -19.435,
+   "lon": -69.485,
+   "prof": 111.0,
+   "lugar": "15 km al SO de Camiña",
+   "ref": "CSN",
+   "mag_max": 2.5,
+   "agencias": {
+    "CSN": {
+     "mag": 2.5,
+     "tipo": "Mlv",
+     "prof": 111.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396750.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 111.2,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261208231203_-31.77_-70.33",
    "tiempo": "2026-12-08T23:12:03Z",
@@ -7275,30 +7299,6 @@
      "mag": 2.8,
      "tipo": "ml",
      "prof": 96.2,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261201233215_-22.25_-67.69",
-   "tiempo": "2026-12-01T23:32:15Z",
-   "lat": -22.247,
-   "lon": -67.691,
-   "prof": 189.0,
-   "lugar": "91 km al NE de San Pedro de Atacama",
-   "ref": "CSN",
-   "mag_max": 3.7,
-   "agencias": {
-    "CSN": {
-     "mag": 3.7,
-     "tipo": "Mlv",
-     "prof": 189.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395567.html"
-    },
-    "EMSC": {
-     "mag": 3.7,
-     "tipo": "ml",
-     "prof": 188.6,
      "url": null
     }
    }
