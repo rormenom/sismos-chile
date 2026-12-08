@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-08T04:55:17.760549Z",
+ "actualizado": "2026-12-08T05:00:39.000801Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 261
+   "n": 262
   },
   "USGS": {
    "ok": true,
-   "n": 7
+   "n": 8
   },
   "GFZ": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 311
+   "n": 312
   }
  },
  "eventos": [
+  {
+   "id": "20261208045111_-22.10_-68.66",
+   "tiempo": "2026-12-08T04:51:11Z",
+   "lat": -22.099,
+   "lon": -68.664,
+   "prof": 115.0,
+   "lugar": "49 km al NE de Calama",
+   "ref": "CSN",
+   "mag_max": 2.6,
+   "agencias": {
+    "CSN": {
+     "mag": 2.6,
+     "tipo": "Mlv",
+     "prof": 115.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396623.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 115.3,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261208042605_-22.53_-70.53",
    "tiempo": "2026-12-08T04:26:05Z",
@@ -230,19 +254,25 @@
    }
   },
   {
-   "id": "20261207233159_-19.36_-67.04",
-   "tiempo": "2026-12-07T23:31:59Z",
-   "lat": -19.356,
-   "lon": -67.038,
-   "prof": 252.2,
-   "lugar": "ORURO, BOLIVIA",
-   "ref": "EMSC",
-   "mag_max": 3.9,
+   "id": "20261207233200_-19.37_-67.05",
+   "tiempo": "2026-12-07T23:32:00.441000Z",
+   "lat": -19.371,
+   "lon": -67.051,
+   "prof": 230.467,
+   "lugar": "59 km SSW of Challapata, Bolivia",
+   "ref": "USGS",
+   "mag_max": 4.2,
    "agencias": {
+    "USGS": {
+     "mag": 4.2,
+     "tipo": "mb",
+     "prof": 230.467,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugw8"
+    },
     "EMSC": {
      "mag": 3.9,
      "tipo": "m",
-     "prof": 252.2,
+     "prof": 230.5,
      "url": null
     }
    }
