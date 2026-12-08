@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-07T23:55:19.430358Z",
+ "actualizado": "2026-12-08T00:00:30.721425Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 261
+   "n": 262
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,52 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 312
+   "n": 314
   }
  },
  "eventos": [
+  {
+   "id": "20261207235205_-29.74_-71.71",
+   "tiempo": "2026-12-07T23:52:05Z",
+   "lat": -29.739,
+   "lon": -71.712,
+   "prof": 32.0,
+   "lugar": "48 km al O de La Serena",
+   "ref": "CSN",
+   "mag_max": 2.9,
+   "agencias": {
+    "CSN": {
+     "mag": 2.9,
+     "tipo": "Mlv",
+     "prof": 32.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396593.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 32.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261207233159_-19.36_-67.04",
+   "tiempo": "2026-12-07T23:31:59Z",
+   "lat": -19.356,
+   "lon": -67.038,
+   "prof": 252.2,
+   "lugar": "ORURO, BOLIVIA",
+   "ref": "EMSC",
+   "mag_max": 3.9,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.9,
+     "tipo": "m",
+     "prof": 252.2,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261207231508_-21.33_-68.84",
    "tiempo": "2026-12-07T23:15:08Z",
