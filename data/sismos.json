@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T23:05:17.253186Z",
+ "actualizado": "2026-12-08T23:10:20.193606Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "USGS": {
    "ok": true,
-   "n": 7
+   "n": 8
   },
   "GFZ": {
    "ok": true,
@@ -760,6 +760,24 @@
      "tipo": "ml",
      "prof": 65.0,
      "url": null
+    }
+   }
+  },
+  {
+   "id": "20261208000107_-18.19_-71.08",
+   "tiempo": "2026-12-08T00:01:07.511000Z",
+   "lat": -18.191,
+   "lon": -71.078,
+   "prof": 54.509,
+   "lugar": "65 km WSW of Las Yaras, Peru",
+   "ref": "USGS",
+   "mag_max": 4.4,
+   "agencias": {
+    "USGS": {
+     "mag": 4.4,
+     "tipo": "mb",
+     "prof": 54.509,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugwf"
     }
    }
   },
