@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-08T14:00:31.047484Z",
+ "actualizado": "2026-12-08T14:05:22.837313Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 255
+   "n": 256
   },
   "USGS": {
    "ok": true,
@@ -15,24 +15,48 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 307
+   "n": 308
   }
  },
  "eventos": [
   {
-   "id": "20261208135233_-23.92_-66.94",
-   "tiempo": "2026-12-08T13:52:33Z",
-   "lat": -23.92,
-   "lon": -66.94,
-   "prof": 184.0,
-   "lugar": "JUJUY, ARGENTINA",
+   "id": "20261208140037_-22.66_-68.69",
+   "tiempo": "2026-12-08T14:00:37Z",
+   "lat": -22.66,
+   "lon": -68.69,
+   "prof": 76.4,
+   "lugar": "ANTOFAGASTA, CHILE",
    "ref": "EMSC",
-   "mag_max": 3.0,
+   "mag_max": 2.7,
    "agencias": {
     "EMSC": {
-     "mag": 3.0,
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 76.4,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261208135230_-23.71_-66.87",
+   "tiempo": "2026-12-08T13:52:30Z",
+   "lat": -23.715,
+   "lon": -66.869,
+   "prof": 217.0,
+   "lugar": "80 km al NO de San Antonio de los Cobres",
+   "ref": "CSN",
+   "mag_max": 3.2,
+   "agencias": {
+    "CSN": {
+     "mag": 3.2,
+     "tipo": "M",
+     "prof": 217.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396670.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
      "tipo": "m",
-     "prof": 184.0,
+     "prof": 216.5,
      "url": null
     }
    }
