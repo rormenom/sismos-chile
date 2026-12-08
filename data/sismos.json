@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T10:30:24.676360Z",
+ "actualizado": "2026-12-08T10:35:25.566352Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -11,11 +11,11 @@
   },
   "GFZ": {
    "ok": true,
-   "n": 9
+   "n": 10
   },
   "EMSC": {
    "ok": true,
-   "n": 301
+   "n": 302
   }
  },
  "eventos": [
@@ -255,6 +255,30 @@
      "mag": 3.0,
      "tipo": "ml",
      "prof": 71.8,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261208000111_-18.31_-70.70",
+   "tiempo": "2026-12-08T00:01:11.210000Z",
+   "lat": -18.307,
+   "lon": -70.696,
+   "prof": 65.3,
+   "lugar": "Near Coast of Northern Chile",
+   "ref": "GFZ",
+   "mag_max": 4.5,
+   "agencias": {
+    "GFZ": {
+     "mag": 4.2,
+     "tipo": "Mw",
+     "prof": 65.3,
+     "url": null
+    },
+    "EMSC": {
+     "mag": 4.5,
+     "tipo": "ml",
+     "prof": 65.3,
      "url": null
     }
    }
