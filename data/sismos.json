@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-08T11:05:21.766936Z",
+ "actualizado": "2026-12-08T11:10:23.016129Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 252
+   "n": 254
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,58 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 302
+   "n": 304
   }
  },
  "eventos": [
+  {
+   "id": "20261208110256_-23.88_-67.36",
+   "tiempo": "2026-12-08T11:02:56Z",
+   "lat": -23.884,
+   "lon": -67.365,
+   "prof": 197.0,
+   "lugar": "63 km al SE de Socaire",
+   "ref": "CSN",
+   "mag_max": 2.8,
+   "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 197.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396650.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 196.8,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261208110016_-28.94_-71.50",
+   "tiempo": "2026-12-08T11:00:16Z",
+   "lat": -28.936,
+   "lon": -71.495,
+   "prof": 30.0,
+   "lugar": "35 km al N de Punta de Choros",
+   "ref": "CSN",
+   "mag_max": 2.7,
+   "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 30.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396649.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 29.9,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261208090251_-23.20_-67.56",
    "tiempo": "2026-12-08T09:02:51Z",
