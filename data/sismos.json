@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-08T22:10:21.867764Z",
+ "actualizado": "2026-12-08T22:15:25.811386Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 257
+   "n": 258
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,52 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 305
+   "n": 307
   }
  },
  "eventos": [
+  {
+   "id": "20261208220741_-20.73_-69.22",
+   "tiempo": "2026-12-08T22:07:41Z",
+   "lat": -20.73,
+   "lon": -69.221,
+   "prof": 111.0,
+   "lugar": "29 km al SE de Pica",
+   "ref": "CSN",
+   "mag_max": 2.5,
+   "agencias": {
+    "CSN": {
+     "mag": 2.5,
+     "tipo": "Mlv",
+     "prof": 111.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396744.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 110.6,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261208220711_-31.81_-69.05",
+   "tiempo": "2026-12-08T22:07:11Z",
+   "lat": -31.81,
+   "lon": -69.05,
+   "prof": 76.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.7,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "m",
+     "prof": 76.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261208194645_-26.44_-70.82",
    "tiempo": "2026-12-08T19:46:45Z",
