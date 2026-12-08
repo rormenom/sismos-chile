@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-08T05:30:25.027340Z",
+ "actualizado": "2026-12-08T05:35:20.222601Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 259
+   "n": 258
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 309
+   "n": 308
   }
  },
  "eventos": [
@@ -7233,30 +7233,6 @@
      "mag": 3.3,
      "tipo": "ml",
      "prof": 121.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261201053156_-32.09_-71.11",
-   "tiempo": "2026-12-01T05:31:56Z",
-   "lat": -32.09,
-   "lon": -71.112,
-   "prof": 86.0,
-   "lugar": "25 km al NO de Petorca",
-   "ref": "CSN",
-   "mag_max": 3.3,
-   "agencias": {
-    "CSN": {
-     "mag": 3.3,
-     "tipo": "Mlv",
-     "prof": 86.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395453.html"
-    },
-    "EMSC": {
-     "mag": 3.3,
-     "tipo": "ml",
-     "prof": 85.5,
      "url": null
     }
    }
