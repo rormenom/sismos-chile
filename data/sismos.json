@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T11:15:39.827044Z",
+ "actualizado": "2026-12-09T11:20:22.688151Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -27,11 +27,11 @@
    "prof": 57.0,
    "lugar": "29 km al NO de Toltén",
    "ref": "CSN",
-   "mag_max": 4.7,
+   "mag_max": 4.6,
    "agencias": {
     "CSN": {
-     "mag": 4.7,
-     "tipo": "Mlv",
+     "mag": 4.6,
+     "tipo": "Mw",
      "prof": 57.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396828.html"
     }
