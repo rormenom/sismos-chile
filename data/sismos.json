@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-09T00:35:16.284750Z",
+ "actualizado": "2026-12-09T00:40:21.751074Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 260
+   "n": 261
   },
   "USGS": {
    "ok": true,
@@ -22,13 +22,19 @@
   {
    "id": "20261209002748_-18.00_-69.06",
    "tiempo": "2026-12-09T00:27:48Z",
-   "lat": -18.0,
-   "lon": -69.06,
+   "lat": -17.996,
+   "lon": -69.064,
    "prof": 85.0,
-   "lugar": "LA PAZ, BOLIVIA",
-   "ref": "EMSC",
+   "lugar": "57 km al E de Putre",
+   "ref": "CSN",
    "mag_max": 2.8,
    "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 85.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396757.html"
+    },
     "EMSC": {
      "mag": 2.8,
      "tipo": "ml",
