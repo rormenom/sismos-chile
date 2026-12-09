@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T06:00:30.929475Z",
+ "actualizado": "2026-12-09T06:05:19.075112Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -19,6 +19,54 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261209055606_-36.03_-72.06",
+   "tiempo": "2026-12-09T05:56:06Z",
+   "lat": -36.032,
+   "lon": -72.059,
+   "prof": 56.0,
+   "lugar": "24 km al E de Cauquenes",
+   "ref": "CSN",
+   "mag_max": 2.6,
+   "agencias": {
+    "CSN": {
+     "mag": 2.6,
+     "tipo": "Mlv",
+     "prof": 56.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396792.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 55.5,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261209055438_-24.25_-67.38",
+   "tiempo": "2026-12-09T05:54:38Z",
+   "lat": -24.247,
+   "lon": -67.379,
+   "prof": 204.0,
+   "lugar": "90 km al SE de Socaire",
+   "ref": "CSN",
+   "mag_max": 3.2,
+   "agencias": {
+    "CSN": {
+     "mag": 3.2,
+     "tipo": "Mlv",
+     "prof": 204.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396791.html"
+    },
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 204.1,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261209054242_-28.60_-71.35",
    "tiempo": "2026-12-09T05:42:42Z",
@@ -7119,54 +7167,6 @@
      "mag": 2.7,
      "tipo": "m",
      "prof": 110.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261202060503_-18.90_-69.28",
-   "tiempo": "2026-12-02T06:05:03Z",
-   "lat": -18.901,
-   "lon": -69.282,
-   "prof": 102.0,
-   "lugar": "48 km al N de Camiña",
-   "ref": "CSN",
-   "mag_max": 2.5,
-   "agencias": {
-    "CSN": {
-     "mag": 2.5,
-     "tipo": "Mlv",
-     "prof": 102.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395618.html"
-    },
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "ml",
-     "prof": 101.5,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261202060135_-21.05_-69.05",
-   "tiempo": "2026-12-02T06:01:35Z",
-   "lat": -21.055,
-   "lon": -69.051,
-   "prof": 97.0,
-   "lugar": "48 km al SO de Mina Collahuasi",
-   "ref": "CSN",
-   "mag_max": 2.7,
-   "agencias": {
-    "CSN": {
-     "mag": 2.7,
-     "tipo": "Mlv",
-     "prof": 97.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395617.html"
-    },
-    "EMSC": {
-     "mag": 2.7,
-     "tipo": "ml",
-     "prof": 97.2,
      "url": null
     }
    }
