@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-09T16:35:19.512944Z",
+ "actualizado": "2026-12-09T16:40:25.007487Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 264
+   "n": 263
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 313
+   "n": 312
   }
  },
  "eventos": [
@@ -7377,30 +7377,6 @@
      "mag": 2.5,
      "tipo": "ml",
      "prof": 95.6,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261202163522_-19.24_-68.70",
-   "tiempo": "2026-12-02T16:35:22Z",
-   "lat": -19.244,
-   "lon": -68.699,
-   "prof": 144.0,
-   "lugar": "7 km al NO de Colchane",
-   "ref": "CSN",
-   "mag_max": 2.8,
-   "agencias": {
-    "CSN": {
-     "mag": 2.8,
-     "tipo": "Mlv",
-     "prof": 144.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395675.html"
-    },
-    "EMSC": {
-     "mag": 2.8,
-     "tipo": "ml",
-     "prof": 144.0,
      "url": null
     }
    }
