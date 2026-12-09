@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T16:55:31.968952Z",
+ "actualizado": "2026-12-09T17:00:30.980110Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "USGS": {
    "ok": true,
-   "n": 10
+   "n": 11
   },
   "GFZ": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 311
+   "n": 312
   }
  },
  "eventos": [
@@ -63,6 +63,30 @@
      "mag": 2.5,
      "tipo": "ml",
      "prof": 38.8,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261209160704_-31.25_-69.20",
+   "tiempo": "2026-12-09T16:07:04.524000Z",
+   "lat": -31.255,
+   "lon": -69.199,
+   "prof": 117.509,
+   "lugar": "22 km ENE of Calingasta, Argentina",
+   "ref": "USGS",
+   "mag_max": 4.5,
+   "agencias": {
+    "USGS": {
+     "mag": 4.5,
+     "tipo": "mb",
+     "prof": 117.509,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh99"
+    },
+    "EMSC": {
+     "mag": 4.0,
+     "tipo": "m",
+     "prof": 117.5,
      "url": null
     }
    }
