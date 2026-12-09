@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T23:20:21.710191Z",
+ "actualizado": "2026-12-09T23:25:21.401247Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,10 +15,28 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 306
+   "n": 307
   }
  },
  "eventos": [
+  {
+   "id": "20261209225534_-34.61_-73.97",
+   "tiempo": "2026-12-09T22:55:34Z",
+   "lat": -34.61,
+   "lon": -73.97,
+   "prof": 30.7,
+   "lugar": "OFF COAST OF O'HIGGINS, CHILE",
+   "ref": "EMSC",
+   "mag_max": 3.1,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 30.7,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261209213322_-54.95_-68.65",
    "tiempo": "2026-12-09T21:33:22Z",
