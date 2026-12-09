@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-09T10:45:22.713435Z",
+ "actualizado": "2026-12-09T10:50:22.208250Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 262
+   "n": 261
   },
   "USGS": {
    "ok": true,
@@ -11,14 +11,38 @@
   },
   "GFZ": {
    "ok": true,
-   "n": 12
+   "n": 13
   },
   "EMSC": {
    "ok": true,
-   "n": 310
+   "n": 309
   }
  },
  "eventos": [
+  {
+   "id": "20261209104701_-20.90_-68.86",
+   "tiempo": "2026-12-09T10:47:01Z",
+   "lat": -20.896,
+   "lon": -68.862,
+   "prof": 105.0,
+   "lugar": "23 km al O de Mina Collahuasi",
+   "ref": "CSN",
+   "mag_max": 2.5,
+   "agencias": {
+    "CSN": {
+     "mag": 2.5,
+     "tipo": "Mlv",
+     "prof": 105.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396824.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 104.9,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261209101136_-20.15_-69.17",
    "tiempo": "2026-12-09T10:11:36Z",
@@ -322,6 +346,12 @@
      "tipo": "Mlv",
      "prof": 260.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396786.html"
+    },
+    "GFZ": {
+     "mag": 4.1,
+     "tipo": "mb",
+     "prof": 264.4,
+     "url": null
     },
     "EMSC": {
      "mag": 3.7,
@@ -7269,54 +7299,6 @@
      "mag": 2.8,
      "tipo": "ml",
      "prof": 104.8,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261202104839_-23.07_-67.06",
-   "tiempo": "2026-12-02T10:48:39Z",
-   "lat": -23.07,
-   "lon": -67.061,
-   "prof": 228.0,
-   "lugar": "102 km al NE de Socaire",
-   "ref": "CSN",
-   "mag_max": 2.9,
-   "agencias": {
-    "CSN": {
-     "mag": 2.9,
-     "tipo": "Mlv",
-     "prof": 228.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395650.html"
-    },
-    "EMSC": {
-     "mag": 2.9,
-     "tipo": "ml",
-     "prof": 227.8,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261202104554_-21.71_-68.73",
-   "tiempo": "2026-12-02T10:45:54Z",
-   "lat": -21.711,
-   "lon": -68.731,
-   "prof": 102.0,
-   "lugar": "73 km al SO de Ollagüe",
-   "ref": "CSN",
-   "mag_max": 3.0,
-   "agencias": {
-    "CSN": {
-     "mag": 3.0,
-     "tipo": "Mlv",
-     "prof": 102.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395648.html"
-    },
-    "EMSC": {
-     "mag": 3.0,
-     "tipo": "ml",
-     "prof": 101.7,
      "url": null
     }
    }
