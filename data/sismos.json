@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-09T10:10:23.814236Z",
+ "actualizado": "2026-12-09T10:15:25.665714Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 260
+   "n": 262
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 308
+   "n": 310
   }
  },
  "eventos": [
+  {
+   "id": "20261209101136_-20.15_-69.17",
+   "tiempo": "2026-12-09T10:11:36Z",
+   "lat": -20.152,
+   "lon": -69.171,
+   "prof": 98.0,
+   "lugar": "41 km al NE de Pica",
+   "ref": "CSN",
+   "mag_max": 2.5,
+   "agencias": {
+    "CSN": {
+     "mag": 2.5,
+     "tipo": "Mlv",
+     "prof": 98.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396820.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 98.4,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261209095754_-28.75_-71.23",
    "tiempo": "2026-12-09T09:57:54Z",
@@ -369,6 +393,30 @@
      "mag": 2.6,
      "tipo": "ml",
      "prof": 89.8,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261209025518_-21.67_-68.83",
+   "tiempo": "2026-12-09T02:55:18Z",
+   "lat": -21.674,
+   "lon": -68.828,
+   "prof": 70.0,
+   "lugar": "73 km al E de Quillagua",
+   "ref": "CSN",
+   "mag_max": 2.6,
+   "agencias": {
+    "CSN": {
+     "mag": 2.6,
+     "tipo": "Mlv",
+     "prof": 70.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396782.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 69.9,
      "url": null
     }
    }
