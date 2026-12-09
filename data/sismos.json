@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T09:10:20.000759Z",
+ "actualizado": "2026-12-09T09:15:22.136455Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,17 +15,17 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 305
+   "n": 306
   }
  },
  "eventos": [
   {
-   "id": "20261209090415_-38.32_-71.95",
+   "id": "20261209090415_-38.30_-71.97",
    "tiempo": "2026-12-09T09:04:15Z",
-   "lat": -38.324,
-   "lon": -71.951,
+   "lat": -38.305,
+   "lon": -71.968,
    "prof": 100.0,
-   "lugar": "35 km al E de Victoria",
+   "lugar": "33 km al E de Victoria",
    "ref": "CSN",
    "mag_max": 3.7,
    "agencias": {
@@ -38,7 +38,25 @@
     "EMSC": {
      "mag": 3.7,
      "tipo": "ml",
-     "prof": 99.7,
+     "prof": 100.5,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261209090357_-23.66_-68.63",
+   "tiempo": "2026-12-09T09:03:57Z",
+   "lat": -23.66,
+   "lon": -68.63,
+   "prof": 101.7,
+   "lugar": "ANTOFAGASTA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 2.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 101.7,
      "url": null
     }
    }
