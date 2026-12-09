@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T09:20:20.227100Z",
+ "actualizado": "2026-12-09T09:25:20.291806Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -20,25 +20,25 @@
  },
  "eventos": [
   {
-   "id": "20261209090415_-38.30_-71.97",
+   "id": "20261209090415_-38.31_-71.98",
    "tiempo": "2026-12-09T09:04:15Z",
-   "lat": -38.305,
-   "lon": -71.968,
-   "prof": 100.0,
-   "lugar": "33 km al E de Victoria",
+   "lat": -38.308,
+   "lon": -71.982,
+   "prof": 101.0,
+   "lugar": "32 km al E de Victoria",
    "ref": "CSN",
-   "mag_max": 3.7,
+   "mag_max": 3.6,
    "agencias": {
     "CSN": {
-     "mag": 3.7,
+     "mag": 3.6,
      "tipo": "Mlv",
-     "prof": 100.0,
+     "prof": 101.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396813.html"
     },
     "EMSC": {
-     "mag": 3.7,
+     "mag": 3.6,
      "tipo": "ml",
-     "prof": 100.5,
+     "prof": 100.6,
      "url": null
     }
    }
