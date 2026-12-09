@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T07:35:21.468830Z",
+ "actualizado": "2026-12-09T07:40:23.644139Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -1083,18 +1083,12 @@
    "prof": 65.3,
    "lugar": "Near Coast of Northern Chile",
    "ref": "GFZ",
-   "mag_max": 4.5,
+   "mag_max": 4.2,
    "agencias": {
     "GFZ": {
      "mag": 4.2,
      "tipo": "Mw",
      "prof": 65.3,
-     "url": null
-    },
-    "EMSC": {
-     "mag": 4.5,
-     "tipo": "ml",
-     "prof": 65.0,
      "url": null
     }
    }
@@ -1114,6 +1108,12 @@
      "tipo": "mb",
      "prof": 54.509,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugwf"
+    },
+    "EMSC": {
+     "mag": 4.4,
+     "tipo": "mb",
+     "prof": 54.5,
+     "url": null
     }
    }
   },
@@ -5568,9 +5568,9 @@
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufj7"
     },
     "EMSC": {
-     "mag": 4.0,
-     "tipo": "ml",
-     "prof": 123.0,
+     "mag": 4.1,
+     "tipo": "mb",
+     "prof": 121.2,
      "url": null
     }
    }
