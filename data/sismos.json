@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T12:15:22.054323Z",
+ "actualizado": "2026-12-09T12:20:23.907932Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,10 +15,28 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 309
+   "n": 310
   }
  },
  "eventos": [
+  {
+   "id": "20261209120656_-54.90_-68.45",
+   "tiempo": "2026-12-09T12:06:56Z",
+   "lat": -54.9,
+   "lon": -68.45,
+   "prof": 21.4,
+   "lugar": "S. CHILE-ARGENTINA BORDER REGION",
+   "ref": "EMSC",
+   "mag_max": 3.0,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "ml",
+     "prof": 21.4,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261209110831_-38.93_-73.36",
    "tiempo": "2026-12-09T11:08:31Z",
