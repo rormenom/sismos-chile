@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-09T21:35:19.688693Z",
+ "actualizado": "2026-12-09T21:40:26.592118Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 260
+   "n": 261
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 307
+   "n": 308
   }
  },
  "eventos": [
+  {
+   "id": "20261209213322_-54.95_-68.67",
+   "tiempo": "2026-12-09T21:33:22Z",
+   "lat": -54.952,
+   "lon": -68.671,
+   "prof": 27.0,
+   "lugar": "31 km al O de Ushuaia",
+   "ref": "CSN",
+   "mag_max": 3.7,
+   "agencias": {
+    "CSN": {
+     "mag": 3.7,
+     "tipo": "Mlv",
+     "prof": 27.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396890.html"
+    },
+    "EMSC": {
+     "mag": 3.7,
+     "tipo": "ml",
+     "prof": 27.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261209212408_-29.36_-70.60",
    "tiempo": "2026-12-09T21:24:08Z",
