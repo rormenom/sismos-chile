@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-09T03:30:25.049327Z",
+ "actualizado": "2026-12-09T03:35:25.863150Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 260
+   "n": 259
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 310
+   "n": 309
   }
  },
  "eventos": [
@@ -7281,30 +7281,6 @@
      "mag": 2.9,
      "tipo": "m",
      "prof": 117.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261202033255_-30.61_-71.42",
-   "tiempo": "2026-12-02T03:32:55Z",
-   "lat": -30.605,
-   "lon": -71.421,
-   "prof": 40.0,
-   "lugar": "21 km al O de Ovalle",
-   "ref": "CSN",
-   "mag_max": 2.5,
-   "agencias": {
-    "CSN": {
-     "mag": 2.5,
-     "tipo": "Mlv",
-     "prof": 40.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395599.html"
-    },
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "ml",
-     "prof": 40.3,
      "url": null
     }
    }
