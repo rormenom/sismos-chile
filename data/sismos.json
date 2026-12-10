@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-10T07:40:24.285300Z",
+ "actualizado": "2026-12-10T07:45:24.506969Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 263
+   "n": 262
   },
   "USGS": {
    "ok": true,
@@ -19,6 +19,24 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261210073103_-31.80_-67.28",
+   "tiempo": "2026-12-10T07:31:03Z",
+   "lat": -31.8,
+   "lon": -67.28,
+   "prof": 87.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.8,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "m",
+     "prof": 87.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261210055234_-28.06_-70.26",
    "tiempo": "2026-12-10T05:52:34Z",
@@ -468,9 +486,9 @@
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh99"
     },
     "EMSC": {
-     "mag": 4.0,
-     "tipo": "m",
-     "prof": 117.5,
+     "mag": 4.5,
+     "tipo": "mb",
+     "prof": 111.5,
      "url": null
     }
    }
@@ -7245,30 +7263,6 @@
      "mag": 3.1,
      "tipo": "ml",
      "prof": 117.4,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261203074213_-28.29_-69.35",
-   "tiempo": "2026-12-03T07:42:13Z",
-   "lat": -28.294,
-   "lon": -69.354,
-   "prof": 103.0,
-   "lugar": "122 km al E de Alto del Carmen",
-   "ref": "CSN",
-   "mag_max": 3.4,
-   "agencias": {
-    "CSN": {
-     "mag": 3.4,
-     "tipo": "Mlv",
-     "prof": 103.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395763.html"
-    },
-    "EMSC": {
-     "mag": 3.3,
-     "tipo": "ml",
-     "prof": 103.5,
      "url": null
     }
    }
