@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T02:25:19.479619Z",
+ "actualizado": "2026-12-10T02:30:24.052800Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 304
+   "n": 303
   }
  },
  "eventos": [
@@ -7185,24 +7185,6 @@
      "mag": 2.6,
      "tipo": "ml",
      "prof": 98.6,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261203022759_-17.70_-68.56",
-   "tiempo": "2026-12-03T02:27:59Z",
-   "lat": -17.699,
-   "lon": -68.563,
-   "prof": 207.7,
-   "lugar": "LA PAZ, BOLIVIA",
-   "ref": "EMSC",
-   "mag_max": 3.0,
-   "agencias": {
-    "EMSC": {
-     "mag": 3.0,
-     "tipo": "m",
-     "prof": 207.7,
      "url": null
     }
    }
