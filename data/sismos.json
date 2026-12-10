@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T17:05:27.984795Z",
+ "actualizado": "2026-12-10T17:10:22.424203Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -20,21 +20,33 @@
  },
  "eventos": [
   {
-   "id": "20261210165649_-23.94_-66.84",
-   "tiempo": "2026-12-10T16:56:49Z",
-   "lat": -23.942,
-   "lon": -66.839,
-   "prof": 203.0,
-   "lugar": "61 km al NO de San Antonio de los Cobres",
+   "id": "20261210165650_-23.69_-67.31",
+   "tiempo": "2026-12-10T16:56:50Z",
+   "lat": -23.692,
+   "lon": -67.315,
+   "prof": 251.0,
+   "lugar": "60 km al E de Socaire",
    "ref": "CSN",
-   "mag_max": 4.7,
+   "mag_max": 4.5,
    "agencias": {
     "CSN": {
-     "mag": 4.7,
-     "tipo": "Mwp",
-     "prof": 203.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397010.html"
-    },
+     "mag": 4.5,
+     "tipo": "Mw",
+     "prof": 251.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397009.html"
+    }
+   }
+  },
+  {
+   "id": "20261210165648_-23.94_-66.67",
+   "tiempo": "2026-12-10T16:56:48.730000Z",
+   "lat": -23.937,
+   "lon": -66.675,
+   "prof": 195.7,
+   "lugar": "Jujuy Province, Argentina",
+   "ref": "GFZ",
+   "mag_max": 4.58,
+   "agencias": {
     "GFZ": {
      "mag": 4.6,
      "tipo": "mb",
@@ -42,7 +54,7 @@
      "url": null
     },
     "EMSC": {
-     "mag": 4.7,
+     "mag": 4.5,
      "tipo": "m",
      "prof": 227.0,
      "url": null
