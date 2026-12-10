@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-10T18:30:26.545482Z",
+ "actualizado": "2026-12-10T18:35:24.525603Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 270
+   "n": 271
   },
   "USGS": {
    "ok": true,
@@ -22,13 +22,19 @@
   {
    "id": "20261210175723_-21.81_-67.42",
    "tiempo": "2026-12-10T17:57:23Z",
-   "lat": -21.81,
-   "lon": -67.42,
-   "prof": 215.8,
-   "lugar": "POTOSI, BOLIVIA",
-   "ref": "EMSC",
+   "lat": -21.811,
+   "lon": -67.419,
+   "prof": 216.0,
+   "lugar": "108 km al SE de Ollagüe",
+   "ref": "CSN",
    "mag_max": 2.8,
    "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 216.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397022.html"
+    },
     "EMSC": {
      "mag": 2.8,
      "tipo": "ml",
