@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T08:20:22.164785Z",
+ "actualizado": "2026-12-10T08:25:24.395385Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -20,25 +20,25 @@
  },
  "eventos": [
   {
-   "id": "20261210081222_-24.24_-67.26",
-   "tiempo": "2026-12-10T08:12:22Z",
-   "lat": -24.24,
-   "lon": -67.26,
-   "prof": 237.0,
-   "lugar": "95 km al O de San Antonio de los Cobres",
+   "id": "20261210081224_-24.27_-67.30",
+   "tiempo": "2026-12-10T08:12:24Z",
+   "lat": -24.265,
+   "lon": -67.298,
+   "prof": 199.0,
+   "lugar": "96 km al SE de Socaire",
    "ref": "CSN",
    "mag_max": 3.8,
    "agencias": {
     "CSN": {
      "mag": 3.8,
      "tipo": "Mlv",
-     "prof": 237.0,
+     "prof": 199.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396955.html"
     },
     "EMSC": {
-     "mag": 3.8,
+     "mag": 3.3,
      "tipo": "ml",
-     "prof": 237.2,
+     "prof": 199.0,
      "url": null
     }
    }
