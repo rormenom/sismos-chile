@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-10T11:25:19.673856Z",
+ "actualizado": "2026-12-10T11:30:26.776990Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 270
+   "n": 269
   },
   "USGS": {
    "ok": true,
@@ -129,6 +129,24 @@
      "mag": 2.5,
      "tipo": "ml",
      "prof": 132.1,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261210095131_-32.92_-68.25",
+   "tiempo": "2026-12-10T09:51:31Z",
+   "lat": -32.917,
+   "lon": -68.25,
+   "prof": 0.0,
+   "lugar": "MENDOZA, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.7,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "m",
+     "prof": 0.0,
      "url": null
     }
    }
@@ -7467,30 +7485,6 @@
      "mag": 3.1,
      "tipo": "ml",
      "prof": 238.8,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261203112532_-27.38_-71.31",
-   "tiempo": "2026-12-03T11:25:32Z",
-   "lat": -27.383,
-   "lon": -71.311,
-   "prof": 30.0,
-   "lugar": "60 km al SO de Caldera",
-   "ref": "CSN",
-   "mag_max": 2.7,
-   "agencias": {
-    "CSN": {
-     "mag": 2.7,
-     "tipo": "Mlv",
-     "prof": 30.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395786.html"
-    },
-    "EMSC": {
-     "mag": 2.7,
-     "tipo": "ml",
-     "prof": 30.4,
      "url": null
     }
    }
