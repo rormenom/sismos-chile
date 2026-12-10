@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-10T21:50:21.220714Z",
+ "actualizado": "2026-12-10T21:55:21.770133Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 268
+   "n": 269
   },
   "USGS": {
    "ok": true,
@@ -22,13 +22,19 @@
   {
    "id": "20261210214146_-36.23_-73.63",
    "tiempo": "2026-12-10T21:41:46Z",
-   "lat": -36.23,
+   "lat": -36.227,
    "lon": -73.63,
    "prof": 10.0,
-   "lugar": "OFFSHORE BIO-BIO, CHILE",
-   "ref": "EMSC",
+   "lugar": "76 km al O de Cobquecura",
+   "ref": "CSN",
    "mag_max": 3.4,
    "agencias": {
+    "CSN": {
+     "mag": 3.4,
+     "tipo": "Mlv",
+     "prof": 10.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397040.html"
+    },
     "EMSC": {
      "mag": 3.4,
      "tipo": "ml",
