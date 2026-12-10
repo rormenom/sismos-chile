@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-10T19:10:21.800769Z",
+ "actualizado": "2026-12-10T19:15:22.811837Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 271
+   "n": 269
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 319
+   "n": 317
   }
  },
  "eventos": [
@@ -7527,54 +7527,6 @@
      "mag": 3.3,
      "tipo": "m",
      "prof": 137.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261203191449_-34.73_-73.67",
-   "tiempo": "2026-12-03T19:14:49Z",
-   "lat": -34.731,
-   "lon": -73.666,
-   "prof": 36.0,
-   "lugar": "132 km al NO de Constitución",
-   "ref": "CSN",
-   "mag_max": 2.9,
-   "agencias": {
-    "CSN": {
-     "mag": 2.9,
-     "tipo": "Mlv",
-     "prof": 36.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395850.html"
-    },
-    "EMSC": {
-     "mag": 2.9,
-     "tipo": "ml",
-     "prof": 35.9,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261203191358_-29.22_-71.73",
-   "tiempo": "2026-12-03T19:13:58Z",
-   "lat": -29.217,
-   "lon": -71.733,
-   "prof": 39.0,
-   "lugar": "26 km al O de Punta de Choros",
-   "ref": "CSN",
-   "mag_max": 2.7,
-   "agencias": {
-    "CSN": {
-     "mag": 2.7,
-     "tipo": "Mlv",
-     "prof": 39.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395847.html"
-    },
-    "EMSC": {
-     "mag": 2.7,
-     "tipo": "ml",
-     "prof": 39.4,
      "url": null
     }
    }
