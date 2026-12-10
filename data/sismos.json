@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-10T10:10:21.360955Z",
+ "actualizado": "2026-12-10T10:15:29.805411Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 265
+   "n": 267
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 309
+   "n": 312
   }
  },
  "eventos": [
+  {
+   "id": "20261210100416_-21.29_-68.45",
+   "tiempo": "2026-12-10T10:04:16Z",
+   "lat": -21.289,
+   "lon": -68.454,
+   "prof": 132.0,
+   "lugar": "22 km al O de Ollagüe",
+   "ref": "CSN",
+   "mag_max": 2.5,
+   "agencias": {
+    "CSN": {
+     "mag": 2.5,
+     "tipo": "Mlv",
+     "prof": 132.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396968.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 132.1,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261210094157_-22.86_-69.53",
    "tiempo": "2026-12-10T09:41:57Z",
@@ -63,6 +87,24 @@
      "mag": 2.9,
      "tipo": "m",
      "prof": 17.5,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261210084743_-31.41_-68.80",
+   "tiempo": "2026-12-10T08:47:43Z",
+   "lat": -31.407,
+   "lon": -68.796,
+   "prof": 105.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "m",
+     "prof": 105.0,
      "url": null
     }
    }
@@ -459,6 +501,30 @@
      "mag": 2.6,
      "tipo": "ml",
      "prof": 24.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261210021558_-23.91_-66.99",
+   "tiempo": "2026-12-10T02:15:58Z",
+   "lat": -23.91,
+   "lon": -66.987,
+   "prof": 224.0,
+   "lugar": "76 km al NO de San Antonio de los Cobres",
+   "ref": "CSN",
+   "mag_max": 2.7,
+   "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 224.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396923.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 223.9,
      "url": null
     }
    }
