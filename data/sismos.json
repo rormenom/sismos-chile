@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-10T05:45:24.640150Z",
+ "actualizado": "2026-12-10T05:50:22.511057Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 262
+   "n": 263
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 305
+   "n": 306
   }
  },
  "eventos": [
+  {
+   "id": "20261210053504_-33.85_-72.24",
+   "tiempo": "2026-12-10T05:35:04Z",
+   "lat": -33.855,
+   "lon": -72.244,
+   "prof": 24.0,
+   "lugar": "40 km al O de Navidad",
+   "ref": "CSN",
+   "mag_max": 2.6,
+   "agencias": {
+    "CSN": {
+     "mag": 2.6,
+     "tipo": "Mlv",
+     "prof": 24.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396945.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 24.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261210053448_-20.86_-69.23",
    "tiempo": "2026-12-10T05:34:48Z",
