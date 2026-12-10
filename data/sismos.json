@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-10T07:35:16.822047Z",
+ "actualizado": "2026-12-10T07:40:24.285300Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 264
+   "n": 263
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 307
+   "n": 306
   }
  },
  "eventos": [
@@ -7269,30 +7269,6 @@
      "mag": 3.3,
      "tipo": "ml",
      "prof": 103.5,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261203073721_-18.87_-69.44",
-   "tiempo": "2026-12-03T07:37:21Z",
-   "lat": -18.868,
-   "lon": -69.442,
-   "prof": 105.0,
-   "lugar": "50 km al N de Camiña",
-   "ref": "CSN",
-   "mag_max": 3.2,
-   "agencias": {
-    "CSN": {
-     "mag": 3.2,
-     "tipo": "Mlv",
-     "prof": 105.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395760.html"
-    },
-    "EMSC": {
-     "mag": 3.2,
-     "tipo": "ml",
-     "prof": 104.5,
      "url": null
     }
    }
