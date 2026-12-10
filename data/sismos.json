@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-10T11:20:26.609756Z",
+ "actualizado": "2026-12-10T11:25:19.673856Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 269
+   "n": 270
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 315
+   "n": 316
   }
  },
  "eventos": [
+  {
+   "id": "20261210111516_-36.96_-73.54",
+   "tiempo": "2026-12-10T11:15:16Z",
+   "lat": -36.959,
+   "lon": -73.544,
+   "prof": 25.0,
+   "lugar": "36 km al O de Coronel",
+   "ref": "CSN",
+   "mag_max": 3.6,
+   "agencias": {
+    "CSN": {
+     "mag": 3.6,
+     "tipo": "Mlv",
+     "prof": 25.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396976.html"
+    },
+    "EMSC": {
+     "mag": 3.6,
+     "tipo": "ml",
+     "prof": 25.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261210104322_-31.93_-69.17",
    "tiempo": "2026-12-10T10:43:22Z",
