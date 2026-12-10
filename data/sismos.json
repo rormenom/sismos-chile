@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T10:15:29.805411Z",
+ "actualizado": "2026-12-10T10:20:32.973462Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261210101105_-20.25_-69.31",
+   "tiempo": "2026-12-10T10:11:05Z",
+   "lat": -20.248,
+   "lon": -69.307,
+   "prof": 94.0,
+   "lugar": "27 km al N de Pica",
+   "ref": "CSN",
+   "mag_max": 2.8,
+   "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 94.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396969.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 94.2,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261210100416_-21.29_-68.45",
    "tiempo": "2026-12-10T10:04:16Z",
@@ -498,9 +522,9 @@
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396924.html"
     },
     "EMSC": {
-     "mag": 2.6,
+     "mag": 2.5,
      "tipo": "ml",
-     "prof": 24.0,
+     "prof": 34.3,
      "url": null
     }
    }
@@ -7377,30 +7401,6 @@
      "mag": 2.7,
      "tipo": "ml",
      "prof": 30.4,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261203101750_-32.68_-71.73",
-   "tiempo": "2026-12-03T10:17:50Z",
-   "lat": -32.683,
-   "lon": -71.729,
-   "prof": 32.0,
-   "lugar": "22 km al NO de Quintero",
-   "ref": "CSN",
-   "mag_max": 2.5,
-   "agencias": {
-    "CSN": {
-     "mag": 2.5,
-     "tipo": "Mlv",
-     "prof": 32.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395781.html"
-    },
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "ml",
-     "prof": 31.6,
      "url": null
     }
    }
