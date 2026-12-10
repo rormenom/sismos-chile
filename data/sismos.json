@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-10T10:45:23.400143Z",
+ "actualizado": "2026-12-10T10:50:22.161748Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 267
+   "n": 269
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,52 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 313
+   "n": 315
   }
  },
  "eventos": [
+  {
+   "id": "20261210104322_-31.93_-69.17",
+   "tiempo": "2026-12-10T10:43:22Z",
+   "lat": -31.93,
+   "lon": -69.17,
+   "prof": 109.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "m",
+     "prof": 109.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261210104032_-21.22_-68.20",
+   "tiempo": "2026-12-10T10:40:32Z",
+   "lat": -21.221,
+   "lon": -68.2,
+   "prof": 186.0,
+   "lugar": "6 km al E de Ollagüe",
+   "ref": "CSN",
+   "mag_max": 3.3,
+   "agencias": {
+    "CSN": {
+     "mag": 3.3,
+     "tipo": "Mlv",
+     "prof": 186.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396972.html"
+    },
+    "EMSC": {
+     "mag": 3.3,
+     "tipo": "ml",
+     "prof": 186.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261210101105_-20.25_-69.31",
    "tiempo": "2026-12-10T10:11:05Z",
@@ -508,13 +550,19 @@
   {
    "id": "20261210035236_-22.42_-67.49",
    "tiempo": "2026-12-10T03:52:36Z",
-   "lat": -22.42,
-   "lon": -67.49,
-   "prof": 212.4,
-   "lugar": "POTOSI, BOLIVIA",
-   "ref": "EMSC",
+   "lat": -22.423,
+   "lon": -67.488,
+   "prof": 212.0,
+   "lugar": "92 km al NE de San Pedro de Atacama",
+   "ref": "CSN",
    "mag_max": 3.1,
    "agencias": {
+    "CSN": {
+     "mag": 3.1,
+     "tipo": "Mlv",
+     "prof": 212.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396932.html"
+    },
     "EMSC": {
      "mag": 3.1,
      "tipo": "ml",
