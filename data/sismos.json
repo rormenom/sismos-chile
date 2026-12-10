@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-10T20:15:23.058934Z",
+ "actualizado": "2026-12-10T20:20:21.476593Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 269
+   "n": 268
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 318
+   "n": 316
   }
  },
  "eventos": [
@@ -7503,48 +7503,6 @@
      "mag": 2.5,
      "tipo": "ml",
      "prof": 28.2,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261203201807_-31.84_-70.19",
-   "tiempo": "2026-12-03T20:18:07Z",
-   "lat": -31.841,
-   "lon": -70.186,
-   "prof": 114.0,
-   "lugar": "38 km al E de Mina Los Pelambres",
-   "ref": "CSN",
-   "mag_max": 2.8,
-   "agencias": {
-    "CSN": {
-     "mag": 2.8,
-     "tipo": "Mlv",
-     "prof": 114.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395856.html"
-    },
-    "EMSC": {
-     "mag": 2.8,
-     "tipo": "ml",
-     "prof": 114.2,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261203201745_-25.89_-66.53",
-   "tiempo": "2026-12-03T20:17:45Z",
-   "lat": -25.895,
-   "lon": -66.529,
-   "prof": 3.0,
-   "lugar": "SALTA, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 2.7,
-   "agencias": {
-    "EMSC": {
-     "mag": 2.7,
-     "tipo": "m",
-     "prof": 3.0,
      "url": null
     }
    }
