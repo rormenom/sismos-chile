@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T08:17:23.109845Z",
+ "actualizado": "2026-12-10T08:20:22.164785Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 308
+   "n": 307
   }
  },
  "eventos": [
@@ -24,11 +24,17 @@
    "tiempo": "2026-12-10T08:12:22Z",
    "lat": -24.24,
    "lon": -67.26,
-   "prof": 237.2,
-   "lugar": "SALTA, ARGENTINA",
-   "ref": "EMSC",
+   "prof": 237.0,
+   "lugar": "95 km al O de San Antonio de los Cobres",
+   "ref": "CSN",
    "mag_max": 3.8,
    "agencias": {
+    "CSN": {
+     "mag": 3.8,
+     "tipo": "Mlv",
+     "prof": 237.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396955.html"
+    },
     "EMSC": {
      "mag": 3.8,
      "tipo": "ml",
@@ -7281,30 +7287,6 @@
      "mag": 3.0,
      "tipo": "m",
      "prof": 145.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261203081820_-21.79_-67.73",
-   "tiempo": "2026-12-03T08:18:20Z",
-   "lat": -21.793,
-   "lon": -67.73,
-   "prof": 226.0,
-   "lugar": "83 km al SE de Ollagüe",
-   "ref": "CSN",
-   "mag_max": 2.9,
-   "agencias": {
-    "CSN": {
-     "mag": 2.9,
-     "tipo": "Mlv",
-     "prof": 226.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395769.html"
-    },
-    "EMSC": {
-     "mag": 2.9,
-     "tipo": "ml",
-     "prof": 225.9,
      "url": null
     }
    }
