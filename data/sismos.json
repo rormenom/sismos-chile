@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-10T23:25:21.590640Z",
+ "actualizado": "2026-12-10T23:30:32.480023Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 270
+   "n": 271
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,52 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 316
+   "n": 318
   }
  },
  "eventos": [
+  {
+   "id": "20261210232037_-24.11_-67.36",
+   "tiempo": "2026-12-10T23:20:37Z",
+   "lat": -24.11,
+   "lon": -67.364,
+   "prof": 208.0,
+   "lugar": "79 km al SE de Socaire",
+   "ref": "CSN",
+   "mag_max": 3.1,
+   "agencias": {
+    "CSN": {
+     "mag": 3.1,
+     "tipo": "Mlv",
+     "prof": 208.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397056.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 207.9,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261210230049_-20.89_-67.87",
+   "tiempo": "2026-12-10T23:00:49Z",
+   "lat": -20.89,
+   "lon": -67.87,
+   "prof": 168.9,
+   "lugar": "POTOSI, BOLIVIA",
+   "ref": "EMSC",
+   "mag_max": 3.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.5,
+     "tipo": "m",
+     "prof": 168.9,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261210223552_-32.31_-67.23",
    "tiempo": "2026-12-10T22:35:52Z",
