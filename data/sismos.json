@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-10T21:40:24.284464Z",
+ "actualizado": "2026-12-10T21:45:28.843270Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 269
+   "n": 268
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 314
+   "n": 313
   }
  },
  "eventos": [
@@ -7449,30 +7449,6 @@
      "mag": 3.9,
      "tipo": "ml",
      "prof": 64.6,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261203214356_-18.51_-71.06",
-   "tiempo": "2026-12-03T21:43:56Z",
-   "lat": -18.507,
-   "lon": -71.065,
-   "prof": 24.0,
-   "lugar": "78 km al O de Arica",
-   "ref": "CSN",
-   "mag_max": 2.6,
-   "agencias": {
-    "CSN": {
-     "mag": 2.6,
-     "tipo": "Mlv",
-     "prof": 24.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395869.html"
-    },
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "ml",
-     "prof": 24.1,
      "url": null
     }
    }
