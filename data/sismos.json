@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T21:45:28.843270Z",
+ "actualizado": "2026-12-10T21:50:21.220714Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,10 +15,28 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 313
+   "n": 314
   }
  },
  "eventos": [
+  {
+   "id": "20261210214146_-36.23_-73.63",
+   "tiempo": "2026-12-10T21:41:46Z",
+   "lat": -36.23,
+   "lon": -73.63,
+   "prof": 10.0,
+   "lugar": "OFFSHORE BIO-BIO, CHILE",
+   "ref": "EMSC",
+   "mag_max": 3.4,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.4,
+     "tipo": "ml",
+     "prof": 10.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261210213500_-20.01_-69.16",
    "tiempo": "2026-12-10T21:35:00Z",
