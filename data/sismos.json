@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-11T08:30:24.196307Z",
+ "actualizado": "2026-12-11T08:35:18.789020Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 279
+   "n": 278
   },
   "USGS": {
    "ok": true,
@@ -19,6 +19,24 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261211083044_-24.62_-69.37",
+   "tiempo": "2026-12-11T08:30:44Z",
+   "lat": -24.62,
+   "lon": -69.37,
+   "prof": 80.9,
+   "lugar": "ANTOFAGASTA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 2.9,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 80.9,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261211080713_-22.89_-66.83",
    "tiempo": "2026-12-11T08:07:13Z",
@@ -7689,30 +7707,6 @@
      "mag": 3.2,
      "tipo": "ml",
      "prof": 151.1,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261204083101_-31.18_-72.77",
-   "tiempo": "2026-12-04T08:31:01Z",
-   "lat": -31.18,
-   "lon": -72.766,
-   "prof": 39.0,
-   "lugar": "118 km al SO de Parque Fray Jorge",
-   "ref": "CSN",
-   "mag_max": 3.1,
-   "agencias": {
-    "CSN": {
-     "mag": 3.1,
-     "tipo": "Mlv",
-     "prof": 39.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395927.html"
-    },
-    "EMSC": {
-     "mag": 3.1,
-     "tipo": "ml",
-     "prof": 38.7,
      "url": null
     }
    }
