@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-11T11:20:23.013840Z",
+ "actualizado": "2026-12-11T11:25:17.979827Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 277
+   "n": 276
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 321
+   "n": 320
   }
  },
  "eventos": [
@@ -7629,30 +7629,6 @@
      "mag": 3.1,
      "tipo": "ml",
      "prof": 173.7,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261204112121_-20.18_-70.79",
-   "tiempo": "2026-12-04T11:21:21Z",
-   "lat": -20.176,
-   "lon": -70.793,
-   "prof": 24.0,
-   "lugar": "67 km al O de Iquique",
-   "ref": "CSN",
-   "mag_max": 2.6,
-   "agencias": {
-    "CSN": {
-     "mag": 2.6,
-     "tipo": "Mlv",
-     "prof": 24.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395955.html"
-    },
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "ml",
-     "prof": 24.0,
      "url": null
     }
    }
