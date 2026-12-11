@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-11T18:15:28.909262Z",
+ "actualizado": "2026-12-11T18:20:30.392221Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 268
+   "n": 267
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 315
+   "n": 313
   }
  },
  "eventos": [
@@ -7455,48 +7455,6 @@
      "mag": 2.5,
      "tipo": "ml",
      "prof": 134.4,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261204181858_-21.31_-68.87",
-   "tiempo": "2026-12-04T18:18:58Z",
-   "lat": -21.313,
-   "lon": -68.87,
-   "prof": 111.0,
-   "lugar": "58 km al SO de Mina Collahuasi",
-   "ref": "CSN",
-   "mag_max": 2.8,
-   "agencias": {
-    "CSN": {
-     "mag": 2.8,
-     "tipo": "Mlv",
-     "prof": 111.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396018.html"
-    },
-    "EMSC": {
-     "mag": 2.8,
-     "tipo": "ml",
-     "prof": 111.3,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261204181629_-25.93_-66.91",
-   "tiempo": "2026-12-04T18:16:29Z",
-   "lat": -25.935,
-   "lon": -66.913,
-   "prof": 20.0,
-   "lugar": "CATAMARCA, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 2.5,
-   "agencias": {
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "m",
-     "prof": 20.0,
      "url": null
     }
    }
