@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-11T16:40:26.103133Z",
+ "actualizado": "2026-12-11T16:45:20.569179Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 271
+   "n": 270
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 318
+   "n": 316
   }
  },
  "eventos": [
@@ -7521,48 +7521,6 @@
      "mag": 3.2,
      "tipo": "ml",
      "prof": 123.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261204164119_-23.34_-67.32",
-   "tiempo": "2026-12-04T16:41:19Z",
-   "lat": -23.342,
-   "lon": -67.317,
-   "prof": 220.0,
-   "lugar": "65 km al NE de Socaire",
-   "ref": "CSN",
-   "mag_max": 2.8,
-   "agencias": {
-    "CSN": {
-     "mag": 2.8,
-     "tipo": "Mlv",
-     "prof": 220.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395993.html"
-    },
-    "EMSC": {
-     "mag": 2.8,
-     "tipo": "ml",
-     "prof": 219.6,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261204164115_-30.75_-68.97",
-   "tiempo": "2026-12-04T16:41:15Z",
-   "lat": -30.749,
-   "lon": -68.973,
-   "prof": 110.0,
-   "lugar": "SAN JUAN, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 2.5,
-   "agencias": {
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "m",
-     "prof": 110.0,
      "url": null
     }
    }
