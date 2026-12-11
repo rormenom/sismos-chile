@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-11T04:35:20.141308Z",
+ "actualizado": "2026-12-11T04:40:22.020367Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 278
+   "n": 279
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 323
+   "n": 324
   }
  },
  "eventos": [
+  {
+   "id": "20261211043126_-35.79_-71.34",
+   "tiempo": "2026-12-11T04:31:26Z",
+   "lat": -35.787,
+   "lon": -71.336,
+   "prof": 105.0,
+   "lugar": "25 km al E de Linares",
+   "ref": "CSN",
+   "mag_max": 2.8,
+   "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 105.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397090.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 104.8,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261211042235_-32.55_-71.02",
    "tiempo": "2026-12-11T04:22:35Z",
