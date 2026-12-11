@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T10:15:24.375669Z",
+ "actualizado": "2026-12-11T10:20:20.507256Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261211101310_-21.44_-70.52",
+   "tiempo": "2026-12-11T10:13:10Z",
+   "lat": -21.441,
+   "lon": -70.517,
+   "prof": 36.0,
+   "lugar": "77 km al SO de Patache",
+   "ref": "CSN",
+   "mag_max": 2.6,
+   "agencias": {
+    "CSN": {
+     "mag": 2.6,
+     "tipo": "Mlv",
+     "prof": 36.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397133.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 35.7,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261211100002_-36.72_-73.53",
    "tiempo": "2026-12-11T10:00:02Z",
@@ -2056,6 +2080,12 @@
      "tipo": "mb",
      "prof": 117.509,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh99"
+    },
+    "GFZ": {
+     "mag": 4.2,
+     "tipo": "mb",
+     "prof": 117.2,
+     "url": null
     },
     "EMSC": {
      "mag": 4.5,
@@ -7695,36 +7725,6 @@
      "mag": 3.0,
      "tipo": "ml",
      "prof": 32.2,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261204101958_-20.16_-70.77",
-   "tiempo": "2026-12-04T10:19:58Z",
-   "lat": -20.165,
-   "lon": -70.768,
-   "prof": 31.0,
-   "lugar": "64 km al O de Iquique",
-   "ref": "CSN",
-   "mag_max": 4.2,
-   "agencias": {
-    "CSN": {
-     "mag": 4.2,
-     "tipo": "Mlv",
-     "prof": 31.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395943.html"
-    },
-    "GFZ": {
-     "mag": 4.0,
-     "tipo": "ML",
-     "prof": 10.0,
-     "url": null
-    },
-    "EMSC": {
-     "mag": 4.2,
-     "tipo": "ml",
-     "prof": 31.4,
      "url": null
     }
    }
