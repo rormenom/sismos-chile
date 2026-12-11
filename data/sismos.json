@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T09:05:18.701405Z",
+ "actualizado": "2026-12-11T09:10:22.237602Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 323
+   "n": 322
   }
  },
  "eventos": [
+  {
+   "id": "20261211090219_-22.67_-68.93",
+   "tiempo": "2026-12-11T09:02:19Z",
+   "lat": -22.667,
+   "lon": -68.926,
+   "prof": 80.0,
+   "lugar": "22 km al S de Calama",
+   "ref": "CSN",
+   "mag_max": 2.6,
+   "agencias": {
+    "CSN": {
+     "mag": 2.6,
+     "tipo": "Mlv",
+     "prof": 80.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397123.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 80.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261211083044_-24.62_-69.37",
    "tiempo": "2026-12-11T08:30:44Z",
@@ -7647,48 +7671,6 @@
      "mag": 3.6,
      "tipo": "ml",
      "prof": 89.3,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261204090953_-32.20_-68.54",
-   "tiempo": "2026-12-04T09:09:53Z",
-   "lat": -32.2,
-   "lon": -68.54,
-   "prof": 94.0,
-   "lugar": "MENDOZA, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 2.6,
-   "agencias": {
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "m",
-     "prof": 94.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261204090906_-24.23_-67.11",
-   "tiempo": "2026-12-04T09:09:06Z",
-   "lat": -24.234,
-   "lon": -67.11,
-   "prof": 193.0,
-   "lugar": "80 km al O de San Antonio de los Cobres",
-   "ref": "CSN",
-   "mag_max": 3.8,
-   "agencias": {
-    "CSN": {
-     "mag": 3.8,
-     "tipo": "Mlv",
-     "prof": 193.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395935.html"
-    },
-    "EMSC": {
-     "mag": 3.8,
-     "tipo": "ml",
-     "prof": 193.1,
      "url": null
     }
    }
