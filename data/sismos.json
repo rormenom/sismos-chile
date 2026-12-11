@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-11T06:00:33.504100Z",
+ "actualizado": "2026-12-11T06:05:22.271592Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 283
+   "n": 284
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 327
+   "n": 328
   }
  },
  "eventos": [
+  {
+   "id": "20261211055730_-21.29_-69.22",
+   "tiempo": "2026-12-11T05:57:30Z",
+   "lat": -21.29,
+   "lon": -69.217,
+   "prof": 91.0,
+   "lugar": "53 km al NE de Quillagua",
+   "ref": "CSN",
+   "mag_max": 2.9,
+   "agencias": {
+    "CSN": {
+     "mag": 2.9,
+     "tipo": "Mlv",
+     "prof": 91.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397102.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 91.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261211054854_-23.95_-66.82",
    "tiempo": "2026-12-11T05:48:54Z",
