@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-11T14:45:24.600464Z",
+ "actualizado": "2026-12-11T14:50:21.520775Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 272
+   "n": 271
   },
   "USGS": {
    "ok": true,
@@ -15,24 +15,30 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 321
+   "n": 319
   }
  },
  "eventos": [
   {
-   "id": "20261211143957_-19.22_-67.96",
-   "tiempo": "2026-12-11T14:39:57Z",
-   "lat": -19.22,
-   "lon": -67.96,
-   "prof": 239.9,
-   "lugar": "ORURO, BOLIVIA",
-   "ref": "EMSC",
+   "id": "20261211143955_-19.22_-67.83",
+   "tiempo": "2026-12-11T14:39:55Z",
+   "lat": -19.216,
+   "lon": -67.829,
+   "prof": 221.0,
+   "lugar": "85 km al E de Colchane",
+   "ref": "CSN",
    "mag_max": 4.3,
    "agencias": {
+    "CSN": {
+     "mag": 4.3,
+     "tipo": "Mlv",
+     "prof": 221.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397150.html"
+    },
     "EMSC": {
      "mag": 4.3,
      "tipo": "ml",
-     "prof": 239.9,
+     "prof": 220.7,
      "url": null
     }
    }
@@ -7575,54 +7581,6 @@
      "mag": 2.8,
      "tipo": "ml",
      "prof": 53.8,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261204144916_-22.81_-68.43",
-   "tiempo": "2026-12-04T14:49:16Z",
-   "lat": -22.811,
-   "lon": -68.426,
-   "prof": 138.0,
-   "lugar": "26 km al NO de San Pedro de Atacama",
-   "ref": "CSN",
-   "mag_max": 2.6,
-   "agencias": {
-    "CSN": {
-     "mag": 2.6,
-     "tipo": "Mlv",
-     "prof": 138.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395980.html"
-    },
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "ml",
-     "prof": 137.5,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261204144710_-36.88_-72.41",
-   "tiempo": "2026-12-04T14:47:10Z",
-   "lat": -36.881,
-   "lon": -72.411,
-   "prof": 59.0,
-   "lugar": "17 km al N de Cabrero",
-   "ref": "CSN",
-   "mag_max": 4.3,
-   "agencias": {
-    "CSN": {
-     "mag": 4.3,
-     "tipo": "Mlv",
-     "prof": 59.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395977.html"
-    },
-    "EMSC": {
-     "mag": 4.3,
-     "tipo": "ml",
-     "prof": 58.7,
      "url": null
     }
    }
