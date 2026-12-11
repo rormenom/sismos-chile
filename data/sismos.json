@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-11T10:05:20.043137Z",
+ "actualizado": "2026-12-11T10:10:26.382181Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 279
+   "n": 280
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 323
+   "n": 324
   }
  },
  "eventos": [
+  {
+   "id": "20261211100002_-36.72_-73.53",
+   "tiempo": "2026-12-11T10:00:02Z",
+   "lat": -36.717,
+   "lon": -73.53,
+   "prof": 40.0,
+   "lugar": "44 km al O de Concepción",
+   "ref": "CSN",
+   "mag_max": 3.2,
+   "agencias": {
+    "CSN": {
+     "mag": 3.2,
+     "tipo": "Mlv",
+     "prof": 40.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397130.html"
+    },
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 40.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261211094851_-21.46_-68.14",
    "tiempo": "2026-12-11T09:48:51Z",
