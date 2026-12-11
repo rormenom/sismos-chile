@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T19:05:17.481491Z",
+ "actualizado": "2026-12-11T19:10:24.175477Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 313
+   "n": 312
   }
  },
  "eventos": [
@@ -7437,24 +7437,6 @@
      "mag": 2.7,
      "tipo": "ml",
      "prof": 120.7,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261204190539_-32.99_-67.95",
-   "tiempo": "2026-12-04T19:05:39Z",
-   "lat": -32.99,
-   "lon": -67.95,
-   "prof": 10.0,
-   "lugar": "MENDOZA, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 3.3,
-   "agencias": {
-    "EMSC": {
-     "mag": 3.3,
-     "tipo": "m",
-     "prof": 10.0,
      "url": null
     }
    }
