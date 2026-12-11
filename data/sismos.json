@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T23:25:18.950204Z",
+ "actualizado": "2026-12-11T23:30:25.417112Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,10 +15,28 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 307
+   "n": 308
   }
  },
  "eventos": [
+  {
+   "id": "20261211232656_-32.77_-71.74",
+   "tiempo": "2026-12-11T23:26:56Z",
+   "lat": -32.77,
+   "lon": -71.74,
+   "prof": 12.8,
+   "lugar": "OFFSHORE VALPARAISO, CHILE",
+   "ref": "EMSC",
+   "mag_max": 3.8,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.8,
+     "tipo": "ml",
+     "prof": 12.8,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261211215926_-22.43_-68.18",
    "tiempo": "2026-12-11T21:59:26Z",
