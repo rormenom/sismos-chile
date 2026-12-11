@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T09:30:29.269155Z",
+ "actualizado": "2026-12-11T09:35:21.375829Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "USGS": {
    "ok": true,
-   "n": 12
+   "n": 13
   },
   "GFZ": {
    "ok": true,
@@ -117,13 +117,19 @@
    "prof": 174.0,
    "lugar": "84 km al O de San Antonio de los Cobres",
    "ref": "CSN",
-   "mag_max": 3.9,
+   "mag_max": 4.2,
    "agencias": {
     "CSN": {
      "mag": 3.9,
      "tipo": "Mlv",
      "prof": 174.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397110.html"
+    },
+    "USGS": {
+     "mag": 4.2,
+     "tipo": "mb",
+     "prof": 178.197,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5jx"
     },
     "EMSC": {
      "mag": 3.5,
