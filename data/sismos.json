@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T23:30:25.417112Z",
+ "actualizado": "2026-12-11T23:35:22.222214Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,24 +15,30 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 308
+   "n": 307
   }
  },
  "eventos": [
   {
-   "id": "20261211232656_-32.77_-71.74",
-   "tiempo": "2026-12-11T23:26:56Z",
-   "lat": -32.77,
-   "lon": -71.74,
-   "prof": 12.8,
-   "lugar": "OFFSHORE VALPARAISO, CHILE",
-   "ref": "EMSC",
-   "mag_max": 3.8,
+   "id": "20261211232657_-32.78_-71.67",
+   "tiempo": "2026-12-11T23:26:57Z",
+   "lat": -32.779,
+   "lon": -71.668,
+   "prof": 30.0,
+   "lugar": "13 km al O de Quintero",
+   "ref": "CSN",
+   "mag_max": 3.6,
    "agencias": {
+    "CSN": {
+     "mag": 3.6,
+     "tipo": "Mlv",
+     "prof": 30.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397217.html"
+    },
     "EMSC": {
-     "mag": 3.8,
+     "mag": 3.6,
      "tipo": "ml",
-     "prof": 12.8,
+     "prof": 29.6,
      "url": null
     }
    }
@@ -7317,30 +7323,6 @@
      "mag": 2.8,
      "tipo": "m",
      "prof": 134.7,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261204233436_-21.22_-70.23",
-   "tiempo": "2026-12-04T23:34:36Z",
-   "lat": -21.22,
-   "lon": -70.234,
-   "prof": 39.0,
-   "lugar": "46 km al S de Patache",
-   "ref": "CSN",
-   "mag_max": 2.5,
-   "agencias": {
-    "CSN": {
-     "mag": 2.5,
-     "tipo": "Mlv",
-     "prof": 39.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396057.html"
-    },
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "ml",
-     "prof": 39.3,
      "url": null
     }
    }
