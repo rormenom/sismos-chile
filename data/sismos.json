@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-11T10:45:23.036927Z",
+ "actualizado": "2026-12-11T10:50:23.111487Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 279
+   "n": 278
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 323
+   "n": 322
   }
  },
  "eventos": [
@@ -7677,30 +7677,6 @@
      "mag": 2.6,
      "tipo": "ml",
      "prof": 29.8,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261204104955_-39.97_-72.14",
-   "tiempo": "2026-12-04T10:49:55Z",
-   "lat": -39.968,
-   "lon": -72.138,
-   "prof": 99.0,
-   "lugar": "28 km al NE de Futrono",
-   "ref": "CSN",
-   "mag_max": 2.7,
-   "agencias": {
-    "CSN": {
-     "mag": 2.7,
-     "tipo": "Mlv",
-     "prof": 99.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395954.html"
-    },
-    "EMSC": {
-     "mag": 2.7,
-     "tipo": "ml",
-     "prof": 99.5,
      "url": null
     }
    }
