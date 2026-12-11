@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-11T10:50:23.111487Z",
+ "actualizado": "2026-12-11T10:55:20.548563Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 278
+   "n": 277
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 322
+   "n": 321
   }
  },
  "eventos": [
@@ -7653,30 +7653,6 @@
      "mag": 2.6,
      "tipo": "ml",
      "prof": 24.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261204105404_-32.78_-71.75",
-   "tiempo": "2026-12-04T10:54:04Z",
-   "lat": -32.779,
-   "lon": -71.75,
-   "prof": 30.0,
-   "lugar": "21 km al O de Quintero",
-   "ref": "CSN",
-   "mag_max": 2.6,
-   "agencias": {
-    "CSN": {
-     "mag": 2.6,
-     "tipo": "Mlv",
-     "prof": 30.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/395952.html"
-    },
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "ml",
-     "prof": 29.8,
      "url": null
     }
    }
