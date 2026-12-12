@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-12T03:50:28.361095Z",
+ "actualizado": "2026-12-12T03:55:28.004795Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 262
+   "n": 263
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 308
+   "n": 309
   }
  },
  "eventos": [
+  {
+   "id": "20261212034546_-22.95_-68.65",
+   "tiempo": "2026-12-12T03:45:46Z",
+   "lat": -22.954,
+   "lon": -68.647,
+   "prof": 96.0,
+   "lugar": "46 km al O de San Pedro de Atacama",
+   "ref": "CSN",
+   "mag_max": 3.1,
+   "agencias": {
+    "CSN": {
+     "mag": 3.1,
+     "tipo": "Mlv",
+     "prof": 96.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397253.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 96.1,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261212031025_-31.75_-71.79",
    "tiempo": "2026-12-12T03:10:25Z",
