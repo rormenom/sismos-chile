@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-12T02:40:24.401009Z",
+ "actualizado": "2026-12-12T02:45:21.881872Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 258
+   "n": 259
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,52 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 303
+   "n": 305
   }
  },
  "eventos": [
+  {
+   "id": "20261212023630_-20.96_-69.21",
+   "tiempo": "2026-12-12T02:36:30Z",
+   "lat": -20.957,
+   "lon": -69.214,
+   "prof": 100.0,
+   "lugar": "53 km al S de Pica",
+   "ref": "CSN",
+   "mag_max": 2.5,
+   "agencias": {
+    "CSN": {
+     "mag": 2.5,
+     "tipo": "Mlv",
+     "prof": 100.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397243.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 99.6,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261212022012_-20.45_-67.19",
+   "tiempo": "2026-12-12T02:20:12Z",
+   "lat": -20.45,
+   "lon": -67.19,
+   "prof": 210.3,
+   "lugar": "POTOSI, BOLIVIA",
+   "ref": "EMSC",
+   "mag_max": 3.4,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.4,
+     "tipo": "m",
+     "prof": 210.3,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261212020318_-24.45_-67.25",
    "tiempo": "2026-12-12T02:03:18Z",
