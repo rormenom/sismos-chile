@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-12T15:35:21.511194Z",
+ "actualizado": "2026-12-12T15:40:22.624375Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 267
+   "n": 268
   },
   "USGS": {
    "ok": true,
@@ -22,13 +22,19 @@
   {
    "id": "20261212153116_-21.29_-68.69",
    "tiempo": "2026-12-12T15:31:16Z",
-   "lat": -21.29,
-   "lon": -68.69,
-   "prof": 137.9,
-   "lugar": "ANTOFAGASTA, CHILE",
-   "ref": "EMSC",
+   "lat": -21.294,
+   "lon": -68.693,
+   "prof": 138.0,
+   "lugar": "46 km al O de Ollagüe",
+   "ref": "CSN",
    "mag_max": 2.7,
    "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 138.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397335.html"
+    },
     "EMSC": {
      "mag": 2.7,
      "tipo": "ml",
