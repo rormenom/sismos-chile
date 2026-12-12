@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T12:35:57.092628Z",
+ "actualizado": "2026-12-12T12:40:25.687951Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -10,8 +10,8 @@
    "n": 16
   },
   "GFZ": {
-   "ok": false,
-   "error": "<urlopen error timed out>"
+   "ok": true,
+   "n": 15
   },
   "EMSC": {
    "ok": true,
@@ -148,6 +148,12 @@
      "tipo": "mb",
      "prof": 172.133,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u3"
+    },
+    "GFZ": {
+     "mag": 4.0,
+     "tipo": "mb",
+     "prof": 223.1,
+     "url": null
     },
     "EMSC": {
      "mag": 3.9,
@@ -934,6 +940,12 @@
      "tipo": "Mlv",
      "prof": 221.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397150.html"
+    },
+    "GFZ": {
+     "mag": 4.2,
+     "tipo": "mb",
+     "prof": 207.4,
+     "url": null
     },
     "EMSC": {
      "mag": 4.3,
@@ -2044,6 +2056,12 @@
      "tipo": "mb",
      "prof": 192.303,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhs"
+    },
+    "GFZ": {
+     "mag": 4.6,
+     "tipo": "mb",
+     "prof": 195.7,
+     "url": null
     },
     "EMSC": {
      "mag": 4.7,
@@ -3197,6 +3215,12 @@
      "prof": 117.509,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh99"
     },
+    "GFZ": {
+     "mag": 4.2,
+     "tipo": "mb",
+     "prof": 117.2,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.5,
      "tipo": "mb",
@@ -3346,6 +3370,12 @@
      "tipo": "mwr",
      "prof": 45.295,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh76"
+    },
+    "GFZ": {
+     "mag": 4.5,
+     "tipo": "ML",
+     "prof": 10.0,
+     "url": null
     },
     "EMSC": {
      "mag": 4.2,
@@ -3682,6 +3712,12 @@
      "tipo": "Mlv",
      "prof": 260.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396786.html"
+    },
+    "GFZ": {
+     "mag": 4.1,
+     "tipo": "mb",
+     "prof": 236.9,
+     "url": null
     },
     "EMSC": {
      "mag": 4.4,
@@ -4175,6 +4211,12 @@
      "prof": 119.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396678.html"
     },
+    "GFZ": {
+     "mag": 3.5,
+     "tipo": "MLv",
+     "prof": 123.7,
+     "url": null
+    },
     "EMSC": {
      "mag": 3.5,
      "tipo": "ml",
@@ -4198,6 +4240,12 @@
      "tipo": "Mlv",
      "prof": 67.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396676.html"
+    },
+    "GFZ": {
+     "mag": 3.4,
+     "tipo": "ML",
+     "prof": 45.6,
+     "url": null
     },
     "EMSC": {
      "mag": 3.5,
@@ -4658,6 +4706,24 @@
    }
   },
   {
+   "id": "20261208000111_-18.31_-70.70",
+   "tiempo": "2026-12-08T00:01:11.210000Z",
+   "lat": -18.307,
+   "lon": -70.696,
+   "prof": 65.3,
+   "lugar": "Near Coast of Northern Chile",
+   "ref": "GFZ",
+   "mag_max": 4.2,
+   "agencias": {
+    "GFZ": {
+     "mag": 4.2,
+     "tipo": "Mw",
+     "prof": 65.3,
+     "url": null
+    }
+   }
+  },
+  {
    "id": "20261208000107_-18.19_-71.08",
    "tiempo": "2026-12-08T00:01:07.511000Z",
    "lat": -18.191,
@@ -4720,6 +4786,12 @@
      "tipo": "mb",
      "prof": 230.467,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugw8"
+    },
+    "GFZ": {
+     "mag": 4.0,
+     "tipo": "mb",
+     "prof": 203.6,
+     "url": null
     },
     "EMSC": {
      "mag": 4.2,
@@ -5159,6 +5231,12 @@
      "prof": 106.647,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9m"
     },
+    "GFZ": {
+     "mag": 5.0,
+     "tipo": "Mw",
+     "prof": 120.0,
+     "url": null
+    },
     "EMSC": {
      "mag": 5.0,
      "tipo": "mw",
@@ -5279,6 +5357,12 @@
      "prof": 114.87,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug99"
     },
+    "GFZ": {
+     "mag": 4.4,
+     "tipo": "MLv",
+     "prof": 112.4,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.5,
      "tipo": "mb",
@@ -5295,13 +5379,19 @@
    "prof": 127.0,
    "lugar": "65 km al SO de Ollagüe",
    "ref": "CSN",
-   "mag_max": 3.4,
+   "mag_max": 4.27,
    "agencias": {
     "CSN": {
      "mag": 3.4,
      "tipo": "Mlv",
      "prof": 127.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396487.html"
+    },
+    "GFZ": {
+     "mag": 4.3,
+     "tipo": "MLv",
+     "prof": 135.9,
+     "url": null
     },
     "EMSC": {
      "mag": 3.4,
@@ -6365,6 +6455,12 @@
      "prof": 49.94,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug42"
     },
+    "GFZ": {
+     "mag": 4.3,
+     "tipo": "Mw",
+     "prof": 46.0,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.2,
      "tipo": "mb",
@@ -7324,6 +7420,12 @@
      "tipo": "mb",
      "prof": 76.261,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx5"
+    },
+    "GFZ": {
+     "mag": 4.7,
+     "tipo": "mb",
+     "prof": 68.5,
+     "url": null
     },
     "EMSC": {
      "mag": 4.6,
