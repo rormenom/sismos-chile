@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T07:00:25.814169Z",
+ "actualizado": "2026-12-12T07:05:24.209990Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 310
+   "n": 309
   }
  },
  "eventos": [
@@ -7383,24 +7383,6 @@
      "mag": 4.0,
      "tipo": "ml",
      "prof": 16.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261205070517_-21.48_-66.70",
-   "tiempo": "2026-12-05T07:05:17Z",
-   "lat": -21.481,
-   "lon": -66.696,
-   "prof": 221.8,
-   "lugar": "POTOSI, BOLIVIA",
-   "ref": "EMSC",
-   "mag_max": 3.6,
-   "agencias": {
-    "EMSC": {
-     "mag": 3.6,
-     "tipo": "m",
-     "prof": 221.8,
      "url": null
     }
    }
