@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-12T19:30:30.152027Z",
+ "actualizado": "2026-12-12T19:35:26.774158Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 270
+   "n": 269
   },
   "USGS": {
    "ok": true,
-   "n": 15
+   "n": 16
   },
   "GFZ": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 315
+   "n": 314
   }
  },
  "eventos": [
@@ -123,13 +123,19 @@
    "prof": 43.0,
    "lugar": "26 km al NE de Vichuquén",
    "ref": "CSN",
-   "mag_max": 3.8,
+   "mag_max": 4.0,
    "agencias": {
     "CSN": {
      "mag": 3.8,
      "tipo": "Mlv",
      "prof": 43.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397341.html"
+    },
+    "USGS": {
+     "mag": 4.0,
+     "tipo": "mb",
+     "prof": 37.563,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vs"
     },
     "EMSC": {
      "mag": 3.8,
@@ -7491,30 +7497,6 @@
      "mag": 3.4,
      "tipo": "ml",
      "prof": 113.2,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261205193148_-32.36_-71.18",
-   "tiempo": "2026-12-05T19:31:48Z",
-   "lat": -32.364,
-   "lon": -71.184,
-   "prof": 56.0,
-   "lugar": "11 km al NE de La Ligua",
-   "ref": "CSN",
-   "mag_max": 2.9,
-   "agencias": {
-    "CSN": {
-     "mag": 2.9,
-     "tipo": "Mlv",
-     "prof": 56.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396189.html"
-    },
-    "EMSC": {
-     "mag": 2.9,
-     "tipo": "ml",
-     "prof": 55.5,
      "url": null
     }
    }
