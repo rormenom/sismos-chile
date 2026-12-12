@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-12T05:50:28.185929Z",
+ "actualizado": "2026-12-12T05:55:17.343330Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 269
+   "n": 268
   },
   "USGS": {
    "ok": true,
@@ -7474,19 +7474,13 @@
   {
    "id": "20261205055512_-23.43_-69.06",
    "tiempo": "2026-12-05T05:55:12Z",
-   "lat": -23.431,
-   "lon": -69.059,
-   "prof": 89.0,
-   "lugar": "66 km al SE de Sierra Gorda",
-   "ref": "CSN",
+   "lat": -23.43,
+   "lon": -69.06,
+   "prof": 89.1,
+   "lugar": "ANTOFAGASTA, CHILE",
+   "ref": "EMSC",
    "mag_max": 2.7,
    "agencias": {
-    "CSN": {
-     "mag": 2.7,
-     "tipo": "Mlv",
-     "prof": 89.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396094.html"
-    },
     "EMSC": {
      "mag": 2.7,
      "tipo": "ml",
