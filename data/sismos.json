@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-12T04:55:17.174926Z",
+ "actualizado": "2026-12-12T05:00:36.138834Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 268
+   "n": 269
   },
   "USGS": {
    "ok": true,
@@ -22,13 +22,19 @@
   {
    "id": "20261212044853_-24.16_-67.06",
    "tiempo": "2026-12-12T04:48:53Z",
-   "lat": -24.16,
-   "lon": -67.06,
-   "prof": 196.7,
-   "lugar": "SALTA, ARGENTINA",
-   "ref": "EMSC",
+   "lat": -24.165,
+   "lon": -67.057,
+   "prof": 197.0,
+   "lugar": "75 km al O de San Antonio de los Cobres",
+   "ref": "CSN",
    "mag_max": 3.3,
    "agencias": {
+    "CSN": {
+     "mag": 3.3,
+     "tipo": "Mlv",
+     "prof": 197.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397264.html"
+    },
     "EMSC": {
      "mag": 3.3,
      "tipo": "ml",
