@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-12T11:00:50.416195Z",
+ "actualizado": "2026-12-12T11:05:19.254388Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 268
+   "n": 267
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 311
+   "n": 310
   }
  },
  "eventos": [
@@ -7413,30 +7413,6 @@
      "mag": 3.1,
      "tipo": "m",
      "prof": 224.7,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261205110222_-30.84_-71.38",
-   "tiempo": "2026-12-05T11:02:22Z",
-   "lat": -30.838,
-   "lon": -71.383,
-   "prof": 59.0,
-   "lugar": "12 km al O de Punitaqui",
-   "ref": "CSN",
-   "mag_max": 3.6,
-   "agencias": {
-    "CSN": {
-     "mag": 3.6,
-     "tipo": "Mlv",
-     "prof": 59.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396126.html"
-    },
-    "EMSC": {
-     "mag": 3.6,
-     "tipo": "ml",
-     "prof": 58.7,
      "url": null
     }
    }
