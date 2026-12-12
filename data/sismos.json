@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T21:45:24.573264Z",
+ "actualizado": "2026-12-12T21:50:20.911824Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -20,25 +20,25 @@
  },
  "eventos": [
   {
-   "id": "20261212214057_-27.52_-71.17",
+   "id": "20261212214057_-27.52_-71.19",
    "tiempo": "2026-12-12T21:40:57Z",
-   "lat": -27.518,
-   "lon": -71.174,
-   "prof": 37.0,
+   "lat": -27.515,
+   "lon": -71.185,
+   "prof": 40.0,
    "lugar": "61 km al SO de Caldera",
    "ref": "CSN",
-   "mag_max": 4.1,
+   "mag_max": 4.2,
    "agencias": {
     "CSN": {
-     "mag": 4.1,
+     "mag": 4.2,
      "tipo": "Mlv",
-     "prof": 37.0,
+     "prof": 40.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397384.html"
     },
     "EMSC": {
-     "mag": 4.1,
+     "mag": 4.2,
      "tipo": "ml",
-     "prof": 36.7,
+     "prof": 40.1,
      "url": null
     }
    }
