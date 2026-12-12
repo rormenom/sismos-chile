@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T11:40:19.846770Z",
+ "actualizado": "2026-12-12T11:45:21.932749Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "USGS": {
    "ok": true,
-   "n": 15
+   "n": 16
   },
   "GFZ": {
    "ok": true,
@@ -75,13 +75,19 @@
    "prof": 206.0,
    "lugar": "83 km al SE de Socaire",
    "ref": "CSN",
-   "mag_max": 4.2,
+   "mag_max": 4.4,
    "agencias": {
     "CSN": {
      "mag": 4.2,
      "tipo": "Mlv",
      "prof": 206.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397299.html"
+    },
+    "USGS": {
+     "mag": 4.4,
+     "tipo": "mb",
+     "prof": 172.133,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u3"
     },
     "GFZ": {
      "mag": 4.0,
