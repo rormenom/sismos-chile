@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-12T16:40:18.516069Z",
+ "actualizado": "2026-12-12T16:45:22.481647Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 269
+   "n": 270
   },
   "USGS": {
    "ok": true,
@@ -15,22 +15,46 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 314
+   "n": 315
   }
  },
  "eventos": [
   {
-   "id": "20261212163516_-34.76_-71.76",
+   "id": "20261212163517_-21.54_-68.53",
+   "tiempo": "2026-12-12T16:35:17Z",
+   "lat": -21.535,
+   "lon": -68.532,
+   "prof": 153.0,
+   "lugar": "45 km al SO de Ollagüe",
+   "ref": "CSN",
+   "mag_max": 3.1,
+   "agencias": {
+    "CSN": {
+     "mag": 3.1,
+     "tipo": "Mlv",
+     "prof": 153.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397343.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 153.2,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261212163516_-34.75_-71.75",
    "tiempo": "2026-12-12T16:35:16Z",
-   "lat": -34.755,
-   "lon": -71.757,
+   "lat": -34.753,
+   "lon": -71.754,
    "prof": 43.0,
    "lugar": "26 km al NE de Vichuquén",
    "ref": "CSN",
    "mag_max": 3.8,
    "agencias": {
     "CSN": {
-     "mag": 3.7,
+     "mag": 3.8,
      "tipo": "Mlv",
      "prof": 43.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397341.html"
