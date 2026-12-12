@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-12T02:05:26.671989Z",
+ "actualizado": "2026-12-12T02:10:32.060246Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 259
+   "n": 258
   },
   "USGS": {
    "ok": true,
@@ -19,6 +19,24 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261212020318_-24.45_-67.25",
+   "tiempo": "2026-12-12T02:03:18Z",
+   "lat": -24.45,
+   "lon": -67.25,
+   "prof": 172.7,
+   "lugar": "SALTA, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 4.0,
+   "agencias": {
+    "EMSC": {
+     "mag": 4.0,
+     "tipo": "ml",
+     "prof": 172.7,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261212002839_-32.11_-70.47",
    "tiempo": "2026-12-12T00:28:39Z",
@@ -7221,30 +7239,6 @@
      "mag": 2.8,
      "tipo": "ml",
      "prof": 114.4,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261205020913_-27.62_-70.98",
-   "tiempo": "2026-12-05T02:09:13Z",
-   "lat": -27.617,
-   "lon": -70.977,
-   "prof": 27.0,
-   "lugar": "55 km al N de Carrizal Bajo",
-   "ref": "CSN",
-   "mag_max": 3.1,
-   "agencias": {
-    "CSN": {
-     "mag": 3.1,
-     "tipo": "Mlv",
-     "prof": 27.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396072.html"
-    },
-    "EMSC": {
-     "mag": 3.1,
-     "tipo": "ml",
-     "prof": 27.3,
      "url": null
     }
    }
