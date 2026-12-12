@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-12T15:40:22.624375Z",
+ "actualizado": "2026-12-12T15:45:25.191396Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 268
+   "n": 269
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,52 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 313
+   "n": 315
   }
  },
  "eventos": [
+  {
+   "id": "20261212153735_-24.11_-67.40",
+   "tiempo": "2026-12-12T15:37:35Z",
+   "lat": -24.105,
+   "lon": -67.399,
+   "prof": 215.0,
+   "lugar": "76 km al SE de Socaire",
+   "ref": "CSN",
+   "mag_max": 3.1,
+   "agencias": {
+    "CSN": {
+     "mag": 3.1,
+     "tipo": "Mlv",
+     "prof": 215.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397337.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 215.3,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261212153241_-38.27_-69.00",
+   "tiempo": "2026-12-12T15:32:41Z",
+   "lat": -38.27,
+   "lon": -69.0,
+   "prof": 10.0,
+   "lugar": "NEUQUEN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 3.3,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.3,
+     "tipo": "m",
+     "prof": 10.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261212153116_-21.29_-68.69",
    "tiempo": "2026-12-12T15:31:16Z",
