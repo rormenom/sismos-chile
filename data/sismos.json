@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T09:55:20.120045Z",
+ "actualizado": "2026-12-12T10:00:37.833771Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -7298,7 +7298,7 @@
     "USGS": {
      "mag": 4.6,
      "tipo": "mb",
-     "prof": 69.558,
+     "prof": 76.261,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx5"
     },
     "GFZ": {
