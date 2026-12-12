@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-12T05:30:26.045514Z",
+ "actualizado": "2026-12-12T05:35:24.396158Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 270
+   "n": 269
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 315
+   "n": 314
   }
  },
  "eventos": [
@@ -7491,30 +7491,6 @@
      "mag": 2.7,
      "tipo": "ml",
      "prof": 89.1,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261205053230_-31.52_-69.67",
-   "tiempo": "2026-12-05T05:32:30Z",
-   "lat": -31.52,
-   "lon": -69.668,
-   "prof": 137.0,
-   "lugar": "93 km al E de Mina Los Pelambres",
-   "ref": "CSN",
-   "mag_max": 3.2,
-   "agencias": {
-    "CSN": {
-     "mag": 3.2,
-     "tipo": "Mlv",
-     "prof": 137.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396091.html"
-    },
-    "EMSC": {
-     "mag": 3.2,
-     "tipo": "ml",
-     "prof": 136.5,
      "url": null
     }
    }
