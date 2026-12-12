@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-12T19:05:16.774619Z",
+ "actualizado": "2026-12-12T19:10:19.431034Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 272
+   "n": 270
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 317
+   "n": 315
   }
  },
  "eventos": [
@@ -7515,54 +7515,6 @@
      "mag": 2.9,
      "tipo": "ml",
      "prof": 55.5,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261205190850_-26.14_-69.47",
-   "tiempo": "2026-12-05T19:08:50Z",
-   "lat": -26.136,
-   "lon": -69.466,
-   "prof": 4.0,
-   "lugar": "20 km al NE de El Salvador",
-   "ref": "CSN",
-   "mag_max": 2.7,
-   "agencias": {
-    "CSN": {
-     "mag": 2.7,
-     "tipo": "Mlv",
-     "prof": 4.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396187.html"
-    },
-    "EMSC": {
-     "mag": 2.7,
-     "tipo": "ml",
-     "prof": 3.9,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261205190644_-21.21_-68.94",
-   "tiempo": "2026-12-05T19:06:44Z",
-   "lat": -21.208,
-   "lon": -68.943,
-   "prof": 112.0,
-   "lugar": "52 km al SO de Mina Collahuasi",
-   "ref": "CSN",
-   "mag_max": 3.0,
-   "agencias": {
-    "CSN": {
-     "mag": 3.0,
-     "tipo": "Mlv",
-     "prof": 112.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396186.html"
-    },
-    "EMSC": {
-     "mag": 3.0,
-     "tipo": "ml",
-     "prof": 111.5,
      "url": null
     }
    }
