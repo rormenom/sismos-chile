@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T21:40:23.087881Z",
+ "actualizado": "2026-12-12T21:45:24.573264Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261212214057_-27.52_-71.17",
+   "tiempo": "2026-12-12T21:40:57Z",
+   "lat": -27.518,
+   "lon": -71.174,
+   "prof": 37.0,
+   "lugar": "61 km al SO de Caldera",
+   "ref": "CSN",
+   "mag_max": 4.1,
+   "agencias": {
+    "CSN": {
+     "mag": 4.1,
+     "tipo": "Mlv",
+     "prof": 37.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397384.html"
+    },
+    "EMSC": {
+     "mag": 4.1,
+     "tipo": "ml",
+     "prof": 36.7,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261212182759_-24.28_-67.62",
    "tiempo": "2026-12-12T18:27:59Z",
@@ -7395,30 +7419,6 @@
      "mag": 3.2,
      "tipo": "m",
      "prof": 99.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261205214343_-19.70_-69.19",
-   "tiempo": "2026-12-05T21:43:43Z",
-   "lat": -19.7,
-   "lon": -69.185,
-   "prof": 105.0,
-   "lugar": "50 km al SE de Camiña",
-   "ref": "CSN",
-   "mag_max": 3.7,
-   "agencias": {
-    "CSN": {
-     "mag": 3.7,
-     "tipo": "Mlv",
-     "prof": 105.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396212.html"
-    },
-    "EMSC": {
-     "mag": 3.7,
-     "tipo": "ml",
-     "prof": 105.3,
      "url": null
     }
    }
