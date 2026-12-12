@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-12T22:50:24.135436Z",
+ "actualizado": "2026-12-12T22:55:22.775647Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 264
+   "n": 265
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 309
+   "n": 310
   }
  },
  "eventos": [
+  {
+   "id": "20261212224718_-19.81_-70.11",
+   "tiempo": "2026-12-12T22:47:18Z",
+   "lat": -19.81,
+   "lon": -70.112,
+   "prof": 62.0,
+   "lugar": "26 km al SE de Pisagua",
+   "ref": "CSN",
+   "mag_max": 2.5,
+   "agencias": {
+    "CSN": {
+     "mag": 2.5,
+     "tipo": "Mlv",
+     "prof": 62.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397392.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 61.5,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261212221108_-28.07_-66.64",
    "tiempo": "2026-12-12T22:11:08Z",
