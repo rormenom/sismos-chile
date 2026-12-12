@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T06:25:23.068468Z",
+ "actualizado": "2026-12-12T06:30:23.951078Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "USGS": {
    "ok": true,
-   "n": 14
+   "n": 15
   },
   "GFZ": {
    "ok": true,
@@ -477,13 +477,19 @@
    "prof": 30.0,
    "lugar": "13 km al O de Quintero",
    "ref": "CSN",
-   "mag_max": 3.6,
+   "mag_max": 3.8,
    "agencias": {
     "CSN": {
      "mag": 3.6,
      "tipo": "Mlv",
      "prof": 30.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397217.html"
+    },
+    "USGS": {
+     "mag": 3.8,
+     "tipo": "ml",
+     "prof": 30.051,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5rf"
     },
     "EMSC": {
      "mag": 3.6,
