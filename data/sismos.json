@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T10:10:25.718445Z",
+ "actualizado": "2026-12-12T10:15:22.763637Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "GFZ": {
    "ok": true,
-   "n": 14
+   "n": 15
   },
   "EMSC": {
    "ok": true,
@@ -34,6 +34,12 @@
      "tipo": "Mlv",
      "prof": 206.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397299.html"
+    },
+    "GFZ": {
+     "mag": 4.0,
+     "tipo": "mb",
+     "prof": 223.1,
+     "url": null
     },
     "EMSC": {
      "mag": 3.9,
