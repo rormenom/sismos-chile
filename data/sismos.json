@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T18:35:17.741128Z",
+ "actualizado": "2026-12-12T18:40:22.491098Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261212182759_-24.28_-67.62",
+   "tiempo": "2026-12-12T18:27:59Z",
+   "lat": -24.28,
+   "lon": -67.621,
+   "prof": 204.0,
+   "lugar": "81 km al S de Socaire",
+   "ref": "CSN",
+   "mag_max": 2.8,
+   "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 204.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397364.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 204.5,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261212172716_-18.41_-69.91",
    "tiempo": "2026-12-12T17:27:16Z",
@@ -7539,30 +7563,6 @@
      "mag": 3.0,
      "tipo": "ml",
      "prof": 111.5,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261205183700_-30.65_-71.67",
-   "tiempo": "2026-12-05T18:37:00Z",
-   "lat": -30.651,
-   "lon": -71.671,
-   "prof": 28.0,
-   "lugar": "2 km al NE de Parque Fray Jorge",
-   "ref": "CSN",
-   "mag_max": 2.7,
-   "agencias": {
-    "CSN": {
-     "mag": 2.7,
-     "tipo": "Mlv",
-     "prof": 28.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396179.html"
-    },
-    "EMSC": {
-     "mag": 2.7,
-     "tipo": "ml",
-     "prof": 28.4,
      "url": null
     }
    }
