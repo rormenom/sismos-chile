@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-12T04:20:26.837880Z",
+ "actualizado": "2026-12-12T04:25:26.374316Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 265
+   "n": 267
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,58 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 311
+   "n": 313
   }
  },
  "eventos": [
+  {
+   "id": "20261212041540_-19.12_-70.73",
+   "tiempo": "2026-12-12T04:15:40Z",
+   "lat": -19.121,
+   "lon": -70.731,
+   "prof": 31.0,
+   "lugar": "58 km al O de Cuya",
+   "ref": "CSN",
+   "mag_max": 3.0,
+   "agencias": {
+    "CSN": {
+     "mag": 3.0,
+     "tipo": "Mlv",
+     "prof": 31.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397260.html"
+    },
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "ml",
+     "prof": 31.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261212041432_-30.35_-71.49",
+   "tiempo": "2026-12-12T04:14:32Z",
+   "lat": -30.351,
+   "lon": -71.491,
+   "prof": 39.0,
+   "lugar": "11 km al S de Tongoy",
+   "ref": "CSN",
+   "mag_max": 2.9,
+   "agencias": {
+    "CSN": {
+     "mag": 2.9,
+     "tipo": "Mlv",
+     "prof": 39.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397259.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 39.4,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261212035714_-31.80_-69.83",
    "tiempo": "2026-12-12T03:57:14Z",
