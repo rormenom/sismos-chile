@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-12T12:45:21.638536Z",
+ "actualizado": "2026-12-12T12:50:21.698861Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 266
+   "n": 265
   },
   "USGS": {
    "ok": true,
-   "n": 16
+   "n": 15
   },
   "GFZ": {
    "ok": true,
-   "n": 15
+   "n": 14
   },
   "EMSC": {
    "ok": true,
-   "n": 311
+   "n": 310
   }
  },
  "eventos": [
@@ -7395,42 +7395,6 @@
      "mag": 2.7,
      "tipo": "ml",
      "prof": 103.9,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261205124654_-21.56_-70.00",
-   "tiempo": "2026-12-05T12:46:54Z",
-   "lat": -21.56,
-   "lon": -70.001,
-   "prof": 80.0,
-   "lugar": "49 km al O de Quillagua",
-   "ref": "CSN",
-   "mag_max": 4.8,
-   "agencias": {
-    "CSN": {
-     "mag": 4.8,
-     "tipo": "Mlv",
-     "prof": 80.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396142.html"
-    },
-    "USGS": {
-     "mag": 4.6,
-     "tipo": "mb",
-     "prof": 76.261,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx5"
-    },
-    "GFZ": {
-     "mag": 4.7,
-     "tipo": "mb",
-     "prof": 68.5,
-     "url": null
-    },
-    "EMSC": {
-     "mag": 4.6,
-     "tipo": "mb",
-     "prof": 69.5,
      "url": null
     }
    }
