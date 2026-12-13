@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T12:55:21.724079Z",
+ "actualizado": "2026-12-13T13:00:32.915657Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,10 +15,46 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 314
+   "n": 316
   }
  },
  "eventos": [
+  {
+   "id": "20261213125138_-24.02_-67.51",
+   "tiempo": "2026-12-13T12:51:38Z",
+   "lat": -24.02,
+   "lon": -67.51,
+   "prof": 216.9,
+   "lugar": "ANTOFAGASTA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 3.4,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.4,
+     "tipo": "ml",
+     "prof": 216.9,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261213125102_-30.28_-66.40",
+   "tiempo": "2026-12-13T12:51:02Z",
+   "lat": -30.28,
+   "lon": -66.4,
+   "prof": 10.0,
+   "lugar": "LA RIOJA, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 3.3,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.3,
+     "tipo": "m",
+     "prof": 10.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261213124111_-30.68_-71.41",
    "tiempo": "2026-12-13T12:41:11Z",
