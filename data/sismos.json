@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-13T19:25:19.095527Z",
+ "actualizado": "2026-12-13T19:30:25.621257Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 266
+   "n": 267
   },
   "USGS": {
    "ok": true,
@@ -22,13 +22,19 @@
   {
    "id": "20261213191733_-20.25_-68.85",
    "tiempo": "2026-12-13T19:17:33Z",
-   "lat": -20.25,
-   "lon": -68.85,
-   "prof": 111.1,
-   "lugar": "TARAPACA, CHILE",
-   "ref": "EMSC",
+   "lat": -20.249,
+   "lon": -68.846,
+   "prof": 111.0,
+   "lugar": "57 km al NE de Pica",
+   "ref": "CSN",
    "mag_max": 2.7,
    "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 111.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397521.html"
+    },
     "EMSC": {
      "mag": 2.7,
      "tipo": "ml",
