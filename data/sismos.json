@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-13T05:40:21.505747Z",
+ "actualizado": "2026-12-13T05:45:21.959100Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 267
+   "n": 268
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 314
+   "n": 315
   }
  },
  "eventos": [
+  {
+   "id": "20261213053356_-34.54_-71.97",
+   "tiempo": "2026-12-13T05:33:56Z",
+   "lat": -34.54,
+   "lon": -71.973,
+   "prof": 20.0,
+   "lugar": "17 km al S de Pichilemu",
+   "ref": "CSN",
+   "mag_max": 2.6,
+   "agencias": {
+    "CSN": {
+     "mag": 2.6,
+     "tipo": "Mlv",
+     "prof": 20.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397427.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 20.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261213051712_-22.36_-68.99",
    "tiempo": "2026-12-13T05:17:12Z",
