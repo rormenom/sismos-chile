@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T17:40:19.740511Z",
+ "actualizado": "2026-12-13T17:45:22.521124Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -1914,9 +1914,9 @@
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5rf"
     },
     "EMSC": {
-     "mag": 3.6,
+     "mag": 3.8,
      "tipo": "ml",
-     "prof": 29.6,
+     "prof": 30.0,
      "url": null
     }
    }
@@ -2108,7 +2108,7 @@
     "EMSC": {
      "mag": 4.3,
      "tipo": "ml",
-     "prof": 220.7,
+     "prof": 232.0,
      "url": null
     }
    }
