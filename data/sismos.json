@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T20:55:16.552854Z",
+ "actualizado": "2026-12-13T21:00:33.523197Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "USGS": {
    "ok": true,
-   "n": 16
+   "n": 17
   },
   "GFZ": {
    "ok": true,
@@ -2163,13 +2163,19 @@
    "prof": 221.0,
    "lugar": "85 km al E de Colchane",
    "ref": "CSN",
-   "mag_max": 4.3,
+   "mag_max": 4.6,
    "agencias": {
     "CSN": {
      "mag": 4.3,
      "tipo": "Mlv",
      "prof": 221.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397150.html"
+    },
+    "USGS": {
+     "mag": 4.6,
+     "tipo": "mb",
+     "prof": 208.337,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ln"
     },
     "GFZ": {
      "mag": 4.2,
