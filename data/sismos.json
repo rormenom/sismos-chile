@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-13T09:45:20.259594Z",
+ "actualizado": "2026-12-13T09:50:20.049103Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 264
+   "n": 265
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,52 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 311
+   "n": 313
   }
  },
  "eventos": [
+  {
+   "id": "20261213093559_-28.52_-70.87",
+   "tiempo": "2026-12-13T09:35:59Z",
+   "lat": -28.523,
+   "lon": -70.874,
+   "prof": 61.0,
+   "lugar": "13 km al NO de Vallenar",
+   "ref": "CSN",
+   "mag_max": 3.2,
+   "agencias": {
+    "CSN": {
+     "mag": 3.2,
+     "tipo": "Mlv",
+     "prof": 61.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397454.html"
+    },
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 61.2,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261213093556_-21.62_-68.44",
+   "tiempo": "2026-12-13T09:35:56Z",
+   "lat": -21.62,
+   "lon": -68.44,
+   "prof": 137.2,
+   "lugar": "ANTOFAGASTA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 2.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 137.2,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261213082725_-19.92_-71.03",
    "tiempo": "2026-12-13T08:27:25Z",
