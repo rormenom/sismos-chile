@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T21:00:33.523197Z",
+ "actualizado": "2026-12-13T21:05:31.283690Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "USGS": {
    "ok": true,
-   "n": 17
+   "n": 18
   },
   "GFZ": {
    "ok": true,
@@ -27,7 +27,7 @@
    "prof": 27.0,
    "lugar": "47 km al SO de Cobquecura",
    "ref": "CSN",
-   "mag_max": 4.5,
+   "mag_max": 4.4,
    "agencias": {
     "CSN": {
      "mag": 4.4,
@@ -35,9 +35,15 @@
      "prof": 27.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397526.html"
     },
+    "USGS": {
+     "mag": 4.3,
+     "tipo": "mb",
+     "prof": 35.597,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61p"
+    },
     "EMSC": {
-     "mag": 4.5,
-     "tipo": "m",
+     "mag": 4.4,
+     "tipo": "ml",
      "prof": 27.4,
      "url": null
     }
