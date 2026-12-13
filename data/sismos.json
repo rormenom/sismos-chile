@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T01:45:20.015529Z",
+ "actualizado": "2026-12-13T01:50:27.279446Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -20,25 +20,25 @@
  },
  "eventos": [
   {
-   "id": "20261213013810_-30.60_-71.72",
-   "tiempo": "2026-12-13T01:38:10Z",
-   "lat": -30.6,
-   "lon": -71.72,
-   "prof": 17.0,
-   "lugar": "8 km al NO de Parque Fray Jorge",
+   "id": "20261213013813_-30.62_-71.62",
+   "tiempo": "2026-12-13T01:38:13Z",
+   "lat": -30.624,
+   "lon": -71.625,
+   "prof": 37.0,
+   "lugar": "7 km al NE de Parque Fray Jorge",
    "ref": "CSN",
    "mag_max": 4.2,
    "agencias": {
     "CSN": {
      "mag": 4.2,
      "tipo": "Mlv",
-     "prof": 17.0,
+     "prof": 37.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397408.html"
     },
     "EMSC": {
      "mag": 4.2,
      "tipo": "ml",
-     "prof": 17.0,
+     "prof": 37.4,
      "url": null
     }
    }
