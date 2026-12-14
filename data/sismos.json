@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T08:30:25.363607Z",
+ "actualizado": "2026-12-14T08:35:19.179540Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "GFZ": {
    "ok": true,
-   "n": 14
+   "n": 15
   },
   "EMSC": {
    "ok": true,
@@ -616,6 +616,12 @@
      "tipo": "mb",
      "prof": 58.105,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u609"
+    },
+    "GFZ": {
+     "mag": 4.6,
+     "tipo": "mb",
+     "prof": 52.1,
+     "url": null
     },
     "EMSC": {
      "mag": 4.6,
