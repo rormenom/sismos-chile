@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T04:50:22.035842Z",
+ "actualizado": "2026-12-14T04:55:20.027068Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -51,7 +51,7 @@
    "prof": 32.0,
    "lugar": "18 km al N de Quintero",
    "ref": "CSN",
-   "mag_max": 2.7,
+   "mag_max": 2.9,
    "agencias": {
     "CSN": {
      "mag": 2.7,
@@ -60,9 +60,9 @@
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397561.html"
     },
     "EMSC": {
-     "mag": 2.7,
+     "mag": 2.9,
      "tipo": "ml",
-     "prof": 31.7,
+     "prof": 37.8,
      "url": null
     }
    }
