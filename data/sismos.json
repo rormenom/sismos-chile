@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-14T11:00:31.365298Z",
+ "actualizado": "2026-12-14T11:05:20.673835Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 243
+   "n": 242
   },
   "USGS": {
    "ok": true,
-   "n": 19
+   "n": 18
   },
   "GFZ": {
    "ok": true,
-   "n": 17
+   "n": 16
   },
   "EMSC": {
    "ok": true,
-   "n": 292
+   "n": 291
   }
  },
  "eventos": [
@@ -6945,42 +6945,6 @@
      "mag": 2.8,
      "tipo": "ml",
      "prof": 44.3,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261207110104_-22.09_-68.68",
-   "tiempo": "2026-12-07T11:01:04Z",
-   "lat": -22.09,
-   "lon": -68.678,
-   "prof": 115.0,
-   "lugar": "50 km al NE de Calama",
-   "ref": "CSN",
-   "mag_max": 4.44,
-   "agencias": {
-    "CSN": {
-     "mag": 4.4,
-     "tipo": "Mlv",
-     "prof": 115.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396489.html"
-    },
-    "USGS": {
-     "mag": 4.4,
-     "tipo": "mb",
-     "prof": 113.661,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug99"
-    },
-    "GFZ": {
-     "mag": 4.4,
-     "tipo": "MLv",
-     "prof": 112.4,
-     "url": null
-    },
-    "EMSC": {
-     "mag": 4.4,
-     "tipo": "mb",
-     "prof": 118.0,
      "url": null
     }
    }
