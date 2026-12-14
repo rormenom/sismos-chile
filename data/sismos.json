@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-14T19:25:27.699747Z",
+ "actualizado": "2026-12-14T19:30:27.091479Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 245
+   "n": 246
   },
   "USGS": {
    "ok": true,
@@ -22,13 +22,19 @@
   {
    "id": "20261214191542_-17.67_-69.47",
    "tiempo": "2026-12-14T19:15:42Z",
-   "lat": -17.67,
-   "lon": -69.47,
-   "prof": 151.2,
-   "lugar": "TARAPACA, CHILE",
-   "ref": "EMSC",
+   "lat": -17.666,
+   "lon": -69.474,
+   "prof": 151.0,
+   "lugar": "8 km al S de Visviri",
+   "ref": "CSN",
    "mag_max": 2.6,
    "agencias": {
+    "CSN": {
+     "mag": 2.6,
+     "tipo": "Mlv",
+     "prof": 151.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397642.html"
+    },
     "EMSC": {
      "mag": 2.6,
      "tipo": "ml",
