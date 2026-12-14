@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T07:45:25.300711Z",
+ "actualizado": "2026-12-14T07:50:30.436357Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261214074414_-32.24_-71.84",
+   "tiempo": "2026-12-14T07:44:14Z",
+   "lat": -32.236,
+   "lon": -71.837,
+   "prof": 10.0,
+   "lugar": "31 km al O de Pichidangui",
+   "ref": "CSN",
+   "mag_max": 3.8,
+   "agencias": {
+    "CSN": {
+     "mag": 3.8,
+     "tipo": "Mlv",
+     "prof": 10.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397581.html"
+    },
+    "EMSC": {
+     "mag": 3.5,
+     "tipo": "ml",
+     "prof": 10.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261214054807_-30.27_-71.91",
    "tiempo": "2026-12-14T05:48:07Z",
@@ -7119,30 +7143,6 @@
      "mag": 2.5,
      "tipo": "m",
      "prof": 98.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261207074748_-21.10_-68.71",
-   "tiempo": "2026-12-07T07:47:48Z",
-   "lat": -21.102,
-   "lon": -68.712,
-   "prof": 124.0,
-   "lugar": "31 km al S de Mina Collahuasi",
-   "ref": "CSN",
-   "mag_max": 2.6,
-   "agencias": {
-    "CSN": {
-     "mag": 2.6,
-     "tipo": "Mlv",
-     "prof": 124.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396464.html"
-    },
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "ml",
-     "prof": 124.0,
      "url": null
     }
    }
