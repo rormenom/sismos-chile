@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T23:30:26.324678Z",
+ "actualizado": "2026-12-14T23:35:27.147910Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -7,15 +7,15 @@
   },
   "USGS": {
    "ok": true,
-   "n": 17
+   "n": 16
   },
   "GFZ": {
    "ok": true,
-   "n": 15
+   "n": 14
   },
   "EMSC": {
    "ok": true,
-   "n": 294
+   "n": 293
   }
  },
  "eventos": [
@@ -6927,36 +6927,6 @@
      "mag": 2.9,
      "tipo": "ml",
      "prof": 32.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261207233200_-19.37_-67.05",
-   "tiempo": "2026-12-07T23:32:00.441000Z",
-   "lat": -19.371,
-   "lon": -67.051,
-   "prof": 230.467,
-   "lugar": "59 km SSW of Challapata, Bolivia",
-   "ref": "USGS",
-   "mag_max": 4.2,
-   "agencias": {
-    "USGS": {
-     "mag": 4.2,
-     "tipo": "mb",
-     "prof": 230.467,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugw8"
-    },
-    "GFZ": {
-     "mag": 4.0,
-     "tipo": "mb",
-     "prof": 203.6,
-     "url": null
-    },
-    "EMSC": {
-     "mag": 4.2,
-     "tipo": "mb",
-     "prof": 230.0,
      "url": null
     }
    }
