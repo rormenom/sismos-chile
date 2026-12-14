@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-14T04:55:20.027068Z",
+ "actualizado": "2026-12-14T05:00:30.961208Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 256
+   "n": 254
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,28 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 305
+   "n": 304
   }
  },
  "eventos": [
+  {
+   "id": "20261214045300_-31.68_-68.97",
+   "tiempo": "2026-12-14T04:53:00Z",
+   "lat": -31.68,
+   "lon": -68.97,
+   "prof": 110.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 3.4,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.4,
+     "tipo": "m",
+     "prof": 110.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261214044207_-21.25_-68.76",
    "tiempo": "2026-12-14T04:42:07Z",
@@ -44,19 +62,19 @@
    }
   },
   {
-   "id": "20261214044117_-32.61_-71.52",
-   "tiempo": "2026-12-14T04:41:17Z",
-   "lat": -32.609,
-   "lon": -71.522,
-   "prof": 32.0,
-   "lugar": "18 km al N de Quintero",
+   "id": "20261214044116_-32.59_-71.50",
+   "tiempo": "2026-12-14T04:41:16Z",
+   "lat": -32.594,
+   "lon": -71.502,
+   "prof": 38.0,
+   "lugar": "20 km al N de Quintero",
    "ref": "CSN",
    "mag_max": 2.9,
    "agencias": {
     "CSN": {
-     "mag": 2.7,
+     "mag": 2.9,
      "tipo": "Mlv",
-     "prof": 32.0,
+     "prof": 38.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397561.html"
     },
     "EMSC": {
@@ -7215,54 +7233,6 @@
      "mag": 2.5,
      "tipo": "ml",
      "prof": 132.1,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261207050015_-20.25_-69.19",
-   "tiempo": "2026-12-07T05:00:15Z",
-   "lat": -20.255,
-   "lon": -69.192,
-   "prof": 93.0,
-   "lugar": "30 km al NE de Pica",
-   "ref": "CSN",
-   "mag_max": 2.8,
-   "agencias": {
-    "CSN": {
-     "mag": 2.8,
-     "tipo": "Mlv",
-     "prof": 93.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396448.html"
-    },
-    "EMSC": {
-     "mag": 2.8,
-     "tipo": "ml",
-     "prof": 92.6,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261207045836_-21.11_-67.95",
-   "tiempo": "2026-12-07T04:58:36Z",
-   "lat": -21.105,
-   "lon": -67.954,
-   "prof": 246.0,
-   "lugar": "34 km al E de Ollagüe",
-   "ref": "CSN",
-   "mag_max": 3.4,
-   "agencias": {
-    "CSN": {
-     "mag": 3.4,
-     "tipo": "Mlv",
-     "prof": 246.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396445.html"
-    },
-    "EMSC": {
-     "mag": 3.4,
-     "tipo": "ml",
-     "prof": 245.9,
      "url": null
     }
    }
