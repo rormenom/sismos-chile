@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T04:25:22.721887Z",
+ "actualizado": "2026-12-14T04:30:24.781183Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 306
+   "n": 305
   }
  },
  "eventos": [
@@ -7263,24 +7263,6 @@
      "mag": 4.0,
      "tipo": "ml",
      "prof": 99.6,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261207042627_-29.25_-66.92",
-   "tiempo": "2026-12-07T04:26:27Z",
-   "lat": -29.246,
-   "lon": -66.916,
-   "prof": 23.0,
-   "lugar": "LA RIOJA, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 3.5,
-   "agencias": {
-    "EMSC": {
-     "mag": 3.5,
-     "tipo": "m",
-     "prof": 23.0,
      "url": null
     }
    }
