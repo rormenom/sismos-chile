@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T09:45:31.109344Z",
+ "actualizado": "2026-12-14T09:50:23.260086Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -27,7 +27,7 @@
    "prof": 46.4,
    "lugar": "San Juan Province, Argentina",
    "ref": "GFZ",
-   "mag_max": 5.0,
+   "mag_max": 4.73,
    "agencias": {
     "GFZ": {
      "mag": 4.7,
@@ -36,9 +36,9 @@
      "url": null
     },
     "EMSC": {
-     "mag": 5.0,
-     "tipo": "m",
-     "prof": 46.4,
+     "mag": 4.7,
+     "tipo": "mb",
+     "prof": 49.0,
      "url": null
     }
    }
@@ -6951,7 +6951,7 @@
    "prof": 115.0,
    "lugar": "50 km al NE de Calama",
    "ref": "CSN",
-   "mag_max": 4.5,
+   "mag_max": 4.44,
    "agencias": {
     "CSN": {
      "mag": 4.4,
@@ -6972,7 +6972,7 @@
      "url": null
     },
     "EMSC": {
-     "mag": 4.5,
+     "mag": 4.4,
      "tipo": "mb",
      "prof": 118.0,
      "url": null
