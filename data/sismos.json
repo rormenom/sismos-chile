@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-14T02:10:22.869378Z",
+ "actualizado": "2026-12-14T02:15:24.516065Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 256
+   "n": 255
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 305
+   "n": 303
   }
  },
  "eventos": [
@@ -7221,48 +7221,6 @@
      "mag": 2.8,
      "tipo": "ml",
      "prof": 19.8,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261207021230_-28.64_-71.30",
-   "tiempo": "2026-12-07T02:12:30Z",
-   "lat": -28.643,
-   "lon": -71.297,
-   "prof": 43.0,
-   "lugar": "21 km al SO de Huasco",
-   "ref": "CSN",
-   "mag_max": 2.9,
-   "agencias": {
-    "CSN": {
-     "mag": 2.9,
-     "tipo": "Mlv",
-     "prof": 43.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396422.html"
-    },
-    "EMSC": {
-     "mag": 2.9,
-     "tipo": "ml",
-     "prof": 43.1,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261207021115_-29.65_-67.63",
-   "tiempo": "2026-12-07T02:11:15Z",
-   "lat": -29.646,
-   "lon": -67.634,
-   "prof": 108.0,
-   "lugar": "LA RIOJA, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 2.6,
-   "agencias": {
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "m",
-     "prof": 108.0,
      "url": null
     }
    }
