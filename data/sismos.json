@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-14T23:10:21.926787Z",
+ "actualizado": "2026-12-14T23:15:21.765436Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 241
+   "n": 239
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 296
+   "n": 294
   }
  },
  "eventos": [
@@ -6957,54 +6957,6 @@
      "mag": 4.2,
      "tipo": "mb",
      "prof": 230.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261207231508_-21.33_-68.84",
-   "tiempo": "2026-12-07T23:15:08Z",
-   "lat": -21.333,
-   "lon": -68.844,
-   "prof": 126.0,
-   "lugar": "59 km al S de Mina Collahuasi",
-   "ref": "CSN",
-   "mag_max": 2.6,
-   "agencias": {
-    "CSN": {
-     "mag": 2.6,
-     "tipo": "Mlv",
-     "prof": 126.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396585.html"
-    },
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "ml",
-     "prof": 126.3,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261207231109_-23.23_-67.08",
-   "tiempo": "2026-12-07T23:11:09Z",
-   "lat": -23.229,
-   "lon": -67.075,
-   "prof": 258.0,
-   "lugar": "92 km al NE de Socaire",
-   "ref": "CSN",
-   "mag_max": 3.4,
-   "agencias": {
-    "CSN": {
-     "mag": 3.4,
-     "tipo": "Mlv",
-     "prof": 258.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396586.html"
-    },
-    "EMSC": {
-     "mag": 3.4,
-     "tipo": "ml",
-     "prof": 258.0,
      "url": null
     }
    }
