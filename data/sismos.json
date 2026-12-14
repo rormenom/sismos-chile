@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T09:10:21.437743Z",
+ "actualizado": "2026-12-14T09:15:27.618239Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -6936,9 +6936,9 @@
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396489.html"
     },
     "USGS": {
-     "mag": 4.5,
+     "mag": 4.4,
      "tipo": "mb",
-     "prof": 114.87,
+     "prof": 113.661,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug99"
     },
     "GFZ": {
