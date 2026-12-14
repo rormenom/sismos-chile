@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T16:40:28.852545Z",
+ "actualizado": "2026-12-14T16:45:21.247257Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 295
+   "n": 296
   }
  },
  "eventos": [
@@ -40,9 +40,9 @@
   {
    "id": "20261214161113_-28.36_-70.14",
    "tiempo": "2026-12-14T16:11:13Z",
-   "lat": -28.364,
-   "lon": -70.139,
-   "prof": 93.0,
+   "lat": -28.357,
+   "lon": -70.14,
+   "prof": 90.0,
    "lugar": "56 km al NE de Alto del Carmen",
    "ref": "CSN",
    "mag_max": 2.8,
@@ -50,13 +50,13 @@
     "CSN": {
      "mag": 2.8,
      "tipo": "Mlv",
-     "prof": 93.0,
+     "prof": 90.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397618.html"
     },
     "EMSC": {
      "mag": 2.8,
      "tipo": "ml",
-     "prof": 92.9,
+     "prof": 90.1,
      "url": null
     }
    }
@@ -2523,6 +2523,24 @@
      "mag": 4.3,
      "tipo": "mb",
      "prof": 176.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261212014032_-22.66_-66.20",
+   "tiempo": "2026-12-12T01:40:32Z",
+   "lat": -22.657,
+   "lon": -66.198,
+   "prof": 261.0,
+   "lugar": "JUJUY, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 3.9,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.9,
+     "tipo": "m",
+     "prof": 261.0,
      "url": null
     }
    }
