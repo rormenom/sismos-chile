@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-14T01:00:32.798772Z",
+ "actualizado": "2026-12-14T01:05:22.843802Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 258
+   "n": 257
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 307
+   "n": 306
   }
  },
  "eventos": [
@@ -7293,30 +7293,6 @@
      "mag": 3.5,
      "tipo": "ml",
      "prof": 232.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261207010219_-34.74_-72.00",
-   "tiempo": "2026-12-07T01:02:19Z",
-   "lat": -34.738,
-   "lon": -72.005,
-   "prof": 18.0,
-   "lugar": "16 km al N de Vichuquén",
-   "ref": "CSN",
-   "mag_max": 2.5,
-   "agencias": {
-    "CSN": {
-     "mag": 2.5,
-     "tipo": "Mlv",
-     "prof": 18.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396413.html"
-    },
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "ml",
-     "prof": 18.2,
      "url": null
     }
    }
