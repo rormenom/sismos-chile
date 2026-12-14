@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-14T15:25:21.491895Z",
+ "actualizado": "2026-12-14T15:30:25.746152Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 241
+   "n": 242
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 292
+   "n": 293
   }
  },
  "eventos": [
+  {
+   "id": "20261214152357_-36.18_-73.50",
+   "tiempo": "2026-12-14T15:23:57Z",
+   "lat": -36.181,
+   "lon": -73.501,
+   "prof": 19.0,
+   "lugar": "64 km al O de Cobquecura",
+   "ref": "CSN",
+   "mag_max": 3.2,
+   "agencias": {
+    "CSN": {
+     "mag": 3.2,
+     "tipo": "Mlv",
+     "prof": 19.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397609.html"
+    },
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 19.4,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261214140839_-32.00_-71.65",
    "tiempo": "2026-12-14T14:08:39Z",
@@ -2487,7 +2511,7 @@
    "prof": 30.0,
    "lugar": "13 km al O de Quintero",
    "ref": "CSN",
-   "mag_max": 3.8,
+   "mag_max": 3.6,
    "agencias": {
     "CSN": {
      "mag": 3.6,
@@ -2502,9 +2526,9 @@
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5rf"
     },
     "EMSC": {
-     "mag": 3.8,
+     "mag": 3.6,
      "tipo": "ml",
-     "prof": 30.0,
+     "prof": 26.7,
      "url": null
     }
    }
