@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T10:05:18.025831Z",
+ "actualizado": "2026-12-14T10:10:21.393610Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "USGS": {
    "ok": true,
-   "n": 18
+   "n": 19
   },
   "GFZ": {
    "ok": true,
@@ -20,15 +20,21 @@
  },
  "eventos": [
   {
-   "id": "20261214084954_-30.61_-68.18",
-   "tiempo": "2026-12-14T08:49:54.830000Z",
-   "lat": -30.614,
-   "lon": -68.178,
-   "prof": 46.4,
-   "lugar": "San Juan Province, Argentina",
-   "ref": "GFZ",
+   "id": "20261214084949_-30.63_-67.95",
+   "tiempo": "2026-12-14T08:49:49.409000Z",
+   "lat": -30.632,
+   "lon": -67.947,
+   "prof": 10,
+   "lugar": "45 km W of San Agustín de Valle Fértil, Argentina",
+   "ref": "USGS",
    "mag_max": 4.73,
    "agencias": {
+    "USGS": {
+     "mag": 4.6,
+     "tipo": "mb",
+     "prof": 10,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63p"
+    },
     "GFZ": {
      "mag": 4.7,
      "tipo": "mb",
