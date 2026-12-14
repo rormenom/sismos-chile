@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-14T03:10:25.104504Z",
+ "actualizado": "2026-12-14T03:15:20.528311Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 256
+   "n": 255
   },
   "USGS": {
    "ok": true,
@@ -19,6 +19,24 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261214030844_-31.75_-67.08",
+   "tiempo": "2026-12-14T03:08:44Z",
+   "lat": -31.75,
+   "lon": -67.08,
+   "prof": 111.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.7,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "m",
+     "prof": 111.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261214023743_-32.73_-68.56",
    "tiempo": "2026-12-14T02:37:43Z",
@@ -7239,30 +7257,6 @@
      "mag": 2.5,
      "tipo": "m",
      "prof": 128.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261207031117_-29.90_-72.19",
-   "tiempo": "2026-12-07T03:11:17Z",
-   "lat": -29.896,
-   "lon": -72.193,
-   "prof": 20.0,
-   "lugar": "78 km al NO de Tongoy",
-   "ref": "CSN",
-   "mag_max": 2.8,
-   "agencias": {
-    "CSN": {
-     "mag": 2.8,
-     "tipo": "Mlv",
-     "prof": 20.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396428.html"
-    },
-    "EMSC": {
-     "mag": 2.8,
-     "tipo": "ml",
-     "prof": 19.8,
      "url": null
     }
    }
