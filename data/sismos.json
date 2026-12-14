@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-14T02:20:23.108668Z",
+ "actualizado": "2026-12-14T02:25:17.845234Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 255
+   "n": 256
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 303
+   "n": 304
   }
  },
  "eventos": [
+  {
+   "id": "20261214021231_-19.32_-70.79",
+   "tiempo": "2026-12-14T02:12:31Z",
+   "lat": -19.324,
+   "lon": -70.786,
+   "prof": 33.0,
+   "lugar": "66 km al O de Cuya",
+   "ref": "CSN",
+   "mag_max": 3.4,
+   "agencias": {
+    "CSN": {
+     "mag": 3.4,
+     "tipo": "Mlv",
+     "prof": 33.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397546.html"
+    },
+    "EMSC": {
+     "mag": 3.4,
+     "tipo": "ml",
+     "prof": 33.4,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261214004555_-38.08_-75.16",
    "tiempo": "2026-12-14T00:45:55Z",
