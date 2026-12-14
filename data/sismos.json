@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-14T12:50:30.862532Z",
+ "actualizado": "2026-12-14T12:55:18.797732Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 239
+   "n": 240
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 290
+   "n": 291
   }
  },
  "eventos": [
+  {
+   "id": "20261214124700_-28.20_-70.72",
+   "tiempo": "2026-12-14T12:47:00Z",
+   "lat": -28.204,
+   "lon": -70.725,
+   "prof": 63.0,
+   "lugar": "41 km al N de Vallenar",
+   "ref": "CSN",
+   "mag_max": 3.2,
+   "agencias": {
+    "CSN": {
+     "mag": 3.2,
+     "tipo": "Mlv",
+     "prof": 63.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397595.html"
+    },
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 63.2,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261214084949_-30.63_-67.95",
    "tiempo": "2026-12-14T08:49:49.409000Z",
