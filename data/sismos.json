@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-14T13:10:46.148000Z",
+ "actualizado": "2026-12-14T13:15:31.592401Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 240
+   "n": 239
   },
   "USGS": {
    "ok": true,
-   "n": 18
+   "n": 17
   },
   "GFZ": {
    "ok": true,
-   "n": 16
+   "n": 15
   },
   "EMSC": {
    "ok": true,
-   "n": 291
+   "n": 290
   }
  },
  "eventos": [
@@ -6885,54 +6885,6 @@
      "mag": 3.9,
      "tipo": "ml",
      "prof": 34.6,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261207131216_-25.62_-69.11",
-   "tiempo": "2026-12-07T13:12:16Z",
-   "lat": -25.625,
-   "lon": -69.114,
-   "prof": 122.0,
-   "lugar": "86 km al NE de El Salvador",
-   "ref": "CSN",
-   "mag_max": 4.9,
-   "agencias": {
-    "CSN": {
-     "mag": 4.9,
-     "tipo": "Mw",
-     "prof": 122.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396505.html"
-    }
-   }
-  },
-  {
-   "id": "20261207131214_-25.86_-68.85",
-   "tiempo": "2026-12-07T13:12:14.683000Z",
-   "lat": -25.857,
-   "lon": -68.852,
-   "prof": 106.647,
-   "lugar": "133 km ENE of Diego de Almagro, Chile",
-   "ref": "USGS",
-   "mag_max": 5.0,
-   "agencias": {
-    "USGS": {
-     "mag": 5.0,
-     "tipo": "mww",
-     "prof": 106.647,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9m"
-    },
-    "GFZ": {
-     "mag": 5.0,
-     "tipo": "Mw",
-     "prof": 120.0,
-     "url": null
-    },
-    "EMSC": {
-     "mag": 5.0,
-     "tipo": "mw",
-     "prof": 109.7,
      "url": null
     }
    }
