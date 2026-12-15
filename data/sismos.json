@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T08:10:25.870554Z",
+ "actualizado": "2026-12-15T08:15:23.501060Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 301
+   "n": 300
   }
  },
  "eventos": [
@@ -23,12 +23,18 @@
    "id": "20261215080213_-23.02_-67.00",
    "tiempo": "2026-12-15T08:02:13Z",
    "lat": -23.02,
-   "lon": -67.0,
-   "prof": 231.5,
-   "lugar": "JUJUY, ARGENTINA",
-   "ref": "EMSC",
+   "lon": -67.001,
+   "prof": 231.0,
+   "lugar": "111 km al NE de Socaire",
+   "ref": "CSN",
    "mag_max": 3.3,
    "agencias": {
+    "CSN": {
+     "mag": 3.3,
+     "tipo": "Mlv",
+     "prof": 231.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397721.html"
+    },
     "EMSC": {
      "mag": 3.3,
      "tipo": "ml",
@@ -7071,30 +7077,6 @@
      "mag": 2.5,
      "tipo": "ml",
      "prof": 272.2,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261208081140_-22.12_-68.70",
-   "tiempo": "2026-12-08T08:11:40Z",
-   "lat": -22.125,
-   "lon": -68.697,
-   "prof": 117.0,
-   "lugar": "45 km al NE de Calama",
-   "ref": "CSN",
-   "mag_max": 2.5,
-   "agencias": {
-    "CSN": {
-     "mag": 2.5,
-     "tipo": "Mlv",
-     "prof": 117.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396635.html"
-    },
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "ml",
-     "prof": 117.4,
      "url": null
     }
    }
