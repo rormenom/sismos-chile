@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T12:00:35.081402Z",
+ "actualizado": "2026-12-15T12:05:22.257425Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 304
+   "n": 303
   }
  },
  "eventos": [
@@ -7155,24 +7155,6 @@
      "mag": 2.5,
      "tipo": "ml",
      "prof": 111.7,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261208120318_-37.45_-69.36",
-   "tiempo": "2026-12-08T12:03:18Z",
-   "lat": -37.455,
-   "lon": -69.361,
-   "prof": 9.0,
-   "lugar": "NEUQUEN, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 2.5,
-   "agencias": {
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "m",
-     "prof": 9.0,
      "url": null
     }
    }
