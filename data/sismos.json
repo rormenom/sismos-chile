@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-15T18:15:23.058718Z",
+ "actualizado": "2026-12-15T18:20:21.438057Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 248
+   "n": 249
   },
   "USGS": {
    "ok": true,
@@ -22,13 +22,19 @@
   {
    "id": "20261215180757_-29.48_-71.54",
    "tiempo": "2026-12-15T18:07:57Z",
-   "lat": -29.48,
-   "lon": -71.54,
-   "prof": 24.4,
-   "lugar": "OFFSHORE COQUIMBO, CHILE",
-   "ref": "EMSC",
+   "lat": -29.483,
+   "lon": -71.538,
+   "prof": 24.0,
+   "lugar": "27 km al S de Punta de Choros",
+   "ref": "CSN",
    "mag_max": 2.8,
    "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 24.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397807.html"
+    },
     "EMSC": {
      "mag": 2.8,
      "tipo": "ml",
