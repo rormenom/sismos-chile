@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-15T22:25:20.628913Z",
+ "actualizado": "2026-12-15T22:30:29.002526Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 249
+   "n": 248
   },
   "USGS": {
    "ok": true,
@@ -19,6 +19,24 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261215222251_-21.31_-70.43",
+   "tiempo": "2026-12-15T22:22:51Z",
+   "lat": -21.31,
+   "lon": -70.43,
+   "prof": 24.8,
+   "lugar": "OFFSHORE ANTOFAGASTA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 2.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 24.8,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261215221208_-20.36_-69.39",
    "tiempo": "2026-12-15T22:12:08Z",
@@ -7311,30 +7329,6 @@
      "mag": 2.9,
      "tipo": "ml",
      "prof": 125.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261208223003_-25.12_-71.19",
-   "tiempo": "2026-12-08T22:30:03Z",
-   "lat": -25.116,
-   "lon": -71.189,
-   "prof": 21.0,
-   "lugar": "74 km al O de Paposo",
-   "ref": "CSN",
-   "mag_max": 2.6,
-   "agencias": {
-    "CSN": {
-     "mag": 2.6,
-     "tipo": "Mlv",
-     "prof": 21.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396746.html"
-    },
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "ml",
-     "prof": 21.1,
      "url": null
     }
    }
