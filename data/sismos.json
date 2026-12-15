@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T21:30:25.282212Z",
+ "actualizado": "2026-12-15T21:35:20.760402Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -22,13 +22,19 @@
   {
    "id": "20261215212143_-22.20_-68.70",
    "tiempo": "2026-12-15T21:21:43Z",
-   "lat": -22.2,
-   "lon": -68.7,
-   "prof": 108.8,
-   "lugar": "ANTOFAGASTA, CHILE",
-   "ref": "EMSC",
+   "lat": -22.203,
+   "lon": -68.701,
+   "prof": 109.0,
+   "lugar": "38 km al NE de Calama",
+   "ref": "CSN",
    "mag_max": 3.3,
    "agencias": {
+    "CSN": {
+     "mag": 3.3,
+     "tipo": "Mlv",
+     "prof": 109.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397825.html"
+    },
     "EMSC": {
      "mag": 3.3,
      "tipo": "ml",
@@ -2495,18 +2501,12 @@
    "id": "20261213032806_-33.58_-69.36",
    "tiempo": "2026-12-13T03:28:06Z",
    "lat": -33.58,
-   "lon": -69.362,
-   "prof": 34.0,
-   "lugar": "92 km al E de Farellones",
-   "ref": "CSN",
+   "lon": -69.36,
+   "prof": 33.5,
+   "lugar": "MENDOZA, ARGENTINA",
+   "ref": "EMSC",
    "mag_max": 2.8,
    "agencias": {
-    "CSN": {
-     "mag": 2.7,
-     "tipo": "Mlv",
-     "prof": 34.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397416.html"
-    },
     "EMSC": {
      "mag": 2.8,
      "tipo": "m",
