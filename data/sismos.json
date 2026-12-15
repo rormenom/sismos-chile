@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-15T15:05:18.682171Z",
+ "actualizado": "2026-12-15T15:10:24.601325Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 247
+   "n": 246
   },
   "USGS": {
    "ok": true,
@@ -11,11 +11,11 @@
   },
   "GFZ": {
    "ok": true,
-   "n": 14
+   "n": 13
   },
   "EMSC": {
    "ok": true,
-   "n": 307
+   "n": 306
   }
  },
  "eventos": [
@@ -7197,36 +7197,6 @@
      "mag": 3.5,
      "tipo": "ml",
      "prof": 130.4,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261208150610_-33.05_-71.10",
-   "tiempo": "2026-12-08T15:06:10Z",
-   "lat": -33.045,
-   "lon": -71.098,
-   "prof": 67.0,
-   "lugar": "23 km al SE de Quillota",
-   "ref": "CSN",
-   "mag_max": 3.5,
-   "agencias": {
-    "CSN": {
-     "mag": 3.5,
-     "tipo": "Mlv",
-     "prof": 67.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396676.html"
-    },
-    "GFZ": {
-     "mag": 3.4,
-     "tipo": "ML",
-     "prof": 45.6,
-     "url": null
-    },
-    "EMSC": {
-     "mag": 3.5,
-     "tipo": "ml",
-     "prof": 45.6,
      "url": null
     }
    }
