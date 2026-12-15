@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-15T14:20:21.848659Z",
+ "actualizado": "2026-12-15T14:25:18.412023Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 246
+   "n": 247
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 306
+   "n": 307
   }
  },
  "eventos": [
+  {
+   "id": "20261215142039_-21.73_-68.67",
+   "tiempo": "2026-12-15T14:20:39Z",
+   "lat": -21.732,
+   "lon": -68.668,
+   "prof": 118.0,
+   "lugar": "71 km al SO de Ollagüe",
+   "ref": "CSN",
+   "mag_max": 2.6,
+   "agencias": {
+    "CSN": {
+     "mag": 2.6,
+     "tipo": "Mlv",
+     "prof": 118.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397761.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 118.1,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261215135723_-31.43_-68.63",
    "tiempo": "2026-12-15T13:57:23Z",
