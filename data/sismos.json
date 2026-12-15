@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-15T01:30:25.307035Z",
+ "actualizado": "2026-12-15T01:35:23.306015Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 238
+   "n": 237
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 293
+   "n": 292
   }
  },
  "eventos": [
@@ -6873,30 +6873,6 @@
      "mag": 2.5,
      "tipo": "ml",
      "prof": 47.7,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261208013517_-18.45_-71.37",
-   "tiempo": "2026-12-08T01:35:17Z",
-   "lat": -18.453,
-   "lon": -71.374,
-   "prof": 20.0,
-   "lugar": "90 km al S de Ilo",
-   "ref": "CSN",
-   "mag_max": 2.7,
-   "agencias": {
-    "CSN": {
-     "mag": 2.7,
-     "tipo": "Mlv",
-     "prof": 20.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396602.html"
-    },
-    "EMSC": {
-     "mag": 2.7,
-     "tipo": "ml",
-     "prof": 19.7,
      "url": null
     }
    }
