@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T21:55:21.048403Z",
+ "actualizado": "2026-12-15T22:00:35.471658Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,10 +15,46 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 312
+   "n": 314
   }
  },
  "eventos": [
+  {
+   "id": "20261215215618_-24.35_-67.24",
+   "tiempo": "2026-12-15T21:56:18Z",
+   "lat": -24.35,
+   "lon": -67.24,
+   "prof": 182.0,
+   "lugar": "SALTA, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 3.7,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.7,
+     "tipo": "ml",
+     "prof": 182.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261215214837_-31.73_-69.23",
+   "tiempo": "2026-12-15T21:48:37Z",
+   "lat": -31.73,
+   "lon": -69.23,
+   "prof": 174.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "m",
+     "prof": 174.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261215212244_-31.33_-68.03",
    "tiempo": "2026-12-15T21:22:44Z",
