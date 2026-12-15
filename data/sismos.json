@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-15T11:35:20.936417Z",
+ "actualizado": "2026-12-15T11:45:27.947983Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 245
+   "n": 246
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,52 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 301
+   "n": 303
   }
  },
  "eventos": [
+  {
+   "id": "20261215112848_-31.40_-68.81",
+   "tiempo": "2026-12-15T11:28:48Z",
+   "lat": -31.4,
+   "lon": -68.81,
+   "prof": 10.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "m",
+     "prof": 10.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261215111802_-22.65_-67.21",
+   "tiempo": "2026-12-15T11:18:02Z",
+   "lat": -22.653,
+   "lon": -67.21,
+   "prof": 219.0,
+   "lugar": "106 km al E de San Pedro de Atacama",
+   "ref": "CSN",
+   "mag_max": 2.9,
+   "agencias": {
+    "CSN": {
+     "mag": 2.9,
+     "tipo": "Mlv",
+     "prof": 219.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397744.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 218.5,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261215111326_-30.30_-71.36",
    "tiempo": "2026-12-15T11:13:26Z",
@@ -204,9 +246,9 @@
      "url": null
     },
     "EMSC": {
-     "mag": 4.0,
-     "tipo": "ml",
-     "prof": 235.3,
+     "mag": 4.6,
+     "tipo": "mb",
+     "prof": 223.0,
      "url": null
     }
    }
