@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T10:25:25.140924Z",
+ "actualizado": "2026-12-15T10:30:33.890776Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -48,7 +48,7 @@
    "tiempo": "2026-12-15T09:33:31Z",
    "lat": -19.918,
    "lon": -69.208,
-   "prof": 95.0,
+   "prof": 96.0,
    "lugar": "65 km al N de Pica",
    "ref": "CSN",
    "mag_max": 3.0,
@@ -56,13 +56,13 @@
     "CSN": {
      "mag": 3.0,
      "tipo": "Mlv",
-     "prof": 95.0,
+     "prof": 96.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397731.html"
     },
     "EMSC": {
      "mag": 3.0,
      "tipo": "ml",
-     "prof": 95.2,
+     "prof": 95.8,
      "url": null
     }
    }
