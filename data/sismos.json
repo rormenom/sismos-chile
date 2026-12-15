@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T07:40:24.925361Z",
+ "actualizado": "2026-12-15T07:45:30.134303Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -1028,7 +1028,7 @@
     "EMSC": {
      "mag": 4.1,
      "tipo": "ml",
-     "prof": 119.2,
+     "prof": 126.6,
      "url": null
     }
    }
