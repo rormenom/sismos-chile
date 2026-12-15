@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-15T11:10:25.166050Z",
+ "actualizado": "2026-12-15T11:15:24.691130Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 246
+   "n": 245
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 302
+   "n": 301
   }
  },
  "eventos": [
@@ -7107,30 +7107,6 @@
      "mag": 2.5,
      "tipo": "ml",
      "prof": 132.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261208111327_-21.10_-70.22",
-   "tiempo": "2026-12-08T11:13:27Z",
-   "lat": -21.101,
-   "lon": -70.222,
-   "prof": 34.0,
-   "lugar": "32 km al S de Patache",
-   "ref": "CSN",
-   "mag_max": 2.5,
-   "agencias": {
-    "CSN": {
-     "mag": 2.5,
-     "tipo": "Mlv",
-     "prof": 34.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396652.html"
-    },
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "ml",
-     "prof": 34.2,
      "url": null
     }
    }
