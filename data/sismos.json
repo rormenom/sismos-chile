@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T10:10:22.636968Z",
+ "actualizado": "2026-12-16T10:15:27.950395Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261216100736_-22.21_-67.78",
+   "tiempo": "2026-12-16T10:07:36Z",
+   "lat": -22.212,
+   "lon": -67.783,
+   "prof": 207.0,
+   "lugar": "90 km al NE de San Pedro de Atacama",
+   "ref": "CSN",
+   "mag_max": 2.5,
+   "agencias": {
+    "CSN": {
+     "mag": 2.5,
+     "tipo": "Mlv",
+     "prof": 207.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397904.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 206.9,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261216090615_-24.03_-67.32",
    "tiempo": "2026-12-16T09:06:15Z",
@@ -7149,30 +7173,6 @@
      "mag": 2.7,
      "tipo": "ml",
      "prof": 105.3,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261209101136_-20.15_-69.17",
-   "tiempo": "2026-12-09T10:11:36Z",
-   "lat": -20.152,
-   "lon": -69.171,
-   "prof": 98.0,
-   "lugar": "41 km al NE de Pica",
-   "ref": "CSN",
-   "mag_max": 2.5,
-   "agencias": {
-    "CSN": {
-     "mag": 2.5,
-     "tipo": "Mlv",
-     "prof": 98.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396820.html"
-    },
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "ml",
-     "prof": 98.4,
      "url": null
     }
    }
