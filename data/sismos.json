@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-16T13:20:23.076284Z",
+ "actualizado": "2026-12-16T13:25:25.045759Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 244
+   "n": 245
   },
   "USGS": {
    "ok": true,
@@ -15,20 +15,26 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 309
+   "n": 310
   }
  },
  "eventos": [
   {
    "id": "20261216131138_-30.64_-71.65",
    "tiempo": "2026-12-16T13:11:38Z",
-   "lat": -30.64,
-   "lon": -71.65,
-   "prof": 37.1,
-   "lugar": "COQUIMBO, CHILE",
-   "ref": "EMSC",
+   "lat": -30.645,
+   "lon": -71.654,
+   "prof": 37.0,
+   "lugar": "3 km al NE de Parque Fray Jorge",
+   "ref": "CSN",
    "mag_max": 3.2,
    "agencias": {
+    "CSN": {
+     "mag": 3.2,
+     "tipo": "Mlv",
+     "prof": 37.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397924.html"
+    },
     "EMSC": {
      "mag": 3.2,
      "tipo": "ml",
@@ -2205,6 +2211,24 @@
      "mag": 3.2,
      "tipo": "ml",
      "prof": 63.2,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261214092507_-31.53_-69.26",
+   "tiempo": "2026-12-14T09:25:07Z",
+   "lat": -31.534,
+   "lon": -69.262,
+   "prof": 115.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "m",
+     "prof": 115.0,
      "url": null
     }
    }
