@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-15T23:55:20.628255Z",
+ "actualizado": "2026-12-16T00:01:00.011518Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 247
+   "n": 246
   },
   "USGS": {
    "ok": true,
    "n": 16
   },
   "GFZ": {
-   "ok": true,
-   "n": 12
+   "ok": false,
+   "error": "<urlopen error timed out>"
   },
   "EMSC": {
    "ok": true,
-   "n": 310
+   "n": 309
   }
  },
  "eventos": [
@@ -790,12 +790,6 @@
      "tipo": "mb",
      "prof": 235.282,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a6"
-    },
-    "GFZ": {
-     "mag": 4.3,
-     "tipo": "mb",
-     "prof": 225.3,
-     "url": null
     },
     "EMSC": {
      "mag": 4.6,
@@ -1641,19 +1635,13 @@
    "prof": 10,
    "lugar": "45 km W of San Agustín de Valle Fértil, Argentina",
    "ref": "USGS",
-   "mag_max": 4.73,
+   "mag_max": 4.6,
    "agencias": {
     "USGS": {
      "mag": 4.6,
      "tipo": "mb",
      "prof": 10,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63p"
-    },
-    "GFZ": {
-     "mag": 4.7,
-     "tipo": "mb",
-     "prof": 46.4,
-     "url": null
     },
     "EMSC": {
      "mag": 4.6,
@@ -1768,12 +1756,6 @@
      "tipo": "Mlv",
      "prof": 119.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397563.html"
-    },
-    "GFZ": {
-     "mag": 4.1,
-     "tipo": "MLv",
-     "prof": 117.2,
-     "url": null
     },
     "EMSC": {
      "mag": 4.1,
@@ -2279,12 +2261,6 @@
      "prof": 58.105,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u609"
     },
-    "GFZ": {
-     "mag": 4.6,
-     "tipo": "mb",
-     "prof": 52.1,
-     "url": null
-    },
     "EMSC": {
      "mag": 4.6,
      "tipo": "mb",
@@ -2729,12 +2705,6 @@
      "prof": 24.368,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xl"
     },
-    "GFZ": {
-     "mag": 4.1,
-     "tipo": "ML",
-     "prof": 10.0,
-     "url": null
-    },
     "EMSC": {
      "mag": 4.4,
      "tipo": "mb",
@@ -2848,12 +2818,6 @@
      "tipo": "mb",
      "prof": 138.385,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5x9"
-    },
-    "GFZ": {
-     "mag": 4.2,
-     "tipo": "Mw",
-     "prof": 132.8,
-     "url": null
     },
     "EMSC": {
      "mag": 4.5,
@@ -3436,12 +3400,6 @@
      "tipo": "mb",
      "prof": 172.133,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u3"
-    },
-    "GFZ": {
-     "mag": 4.0,
-     "tipo": "mb",
-     "prof": 223.1,
-     "url": null
     },
     "EMSC": {
      "mag": 4.4,
@@ -4288,12 +4246,6 @@
      "tipo": "mb",
      "prof": 208.337,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ln"
-    },
-    "GFZ": {
-     "mag": 4.2,
-     "tipo": "mb",
-     "prof": 207.4,
-     "url": null
     },
     "EMSC": {
      "mag": 4.6,
@@ -5404,12 +5356,6 @@
      "tipo": "mb",
      "prof": 192.303,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhs"
-    },
-    "GFZ": {
-     "mag": 4.6,
-     "tipo": "mb",
-     "prof": 195.7,
-     "url": null
     },
     "EMSC": {
      "mag": 4.7,
@@ -6563,12 +6509,6 @@
      "prof": 117.509,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh99"
     },
-    "GFZ": {
-     "mag": 4.2,
-     "tipo": "mb",
-     "prof": 117.2,
-     "url": null
-    },
     "EMSC": {
      "mag": 4.5,
      "tipo": "mb",
@@ -6718,12 +6658,6 @@
      "tipo": "mwr",
      "prof": 45.295,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh76"
-    },
-    "GFZ": {
-     "mag": 4.5,
-     "tipo": "ML",
-     "prof": 10.0,
-     "url": null
     },
     "EMSC": {
      "mag": 4.2,
@@ -7061,12 +6995,6 @@
      "prof": 260.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396786.html"
     },
-    "GFZ": {
-     "mag": 4.1,
-     "tipo": "mb",
-     "prof": 236.9,
-     "url": null
-    },
     "EMSC": {
      "mag": 4.4,
      "tipo": "ml",
@@ -7245,30 +7173,6 @@
      "mag": 2.6,
      "tipo": "ml",
      "prof": 95.2,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261208235918_-23.43_-69.03",
-   "tiempo": "2026-12-08T23:59:18Z",
-   "lat": -23.435,
-   "lon": -69.032,
-   "prof": 86.0,
-   "lugar": "67 km al SE de Sierra Gorda",
-   "ref": "CSN",
-   "mag_max": 2.8,
-   "agencias": {
-    "CSN": {
-     "mag": 2.8,
-     "tipo": "Mlv",
-     "prof": 86.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396755.html"
-    },
-    "EMSC": {
-     "mag": 2.8,
-     "tipo": "ml",
-     "prof": 86.0,
      "url": null
     }
    }
