@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T01:20:25.050269Z",
+ "actualizado": "2026-12-16T01:25:22.711843Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,10 +15,28 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 310
+   "n": 311
   }
  },
  "eventos": [
+  {
+   "id": "20261216012129_-30.62_-71.23",
+   "tiempo": "2026-12-16T01:21:29Z",
+   "lat": -30.62,
+   "lon": -71.23,
+   "prof": 61.2,
+   "lugar": "COQUIMBO, CHILE",
+   "ref": "EMSC",
+   "mag_max": 2.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 61.2,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261216010109_-23.79_-67.25",
    "tiempo": "2026-12-16T01:01:09Z",
