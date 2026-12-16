@@ -1,17 +1,17 @@
 {
- "actualizado": "2026-12-16T12:15:58.874970Z",
+ "actualizado": "2026-12-16T12:20:27.786741Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 244
+   "n": 245
   },
   "USGS": {
    "ok": true,
    "n": 15
   },
   "GFZ": {
-   "ok": false,
-   "error": "<urlopen error timed out>"
+   "ok": true,
+   "n": 10
   },
   "EMSC": {
    "ok": true,
@@ -22,13 +22,19 @@
   {
    "id": "20261216120726_-23.87_-67.08",
    "tiempo": "2026-12-16T12:07:26Z",
-   "lat": -23.87,
-   "lon": -67.08,
-   "prof": 237.8,
-   "lugar": "SALTA, ARGENTINA",
-   "ref": "EMSC",
+   "lat": -23.866,
+   "lon": -67.076,
+   "prof": 238.0,
+   "lugar": "87 km al NO de San Antonio de los Cobres",
+   "ref": "CSN",
    "mag_max": 3.4,
    "agencias": {
+    "CSN": {
+     "mag": 3.4,
+     "tipo": "Mlv",
+     "prof": 238.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397915.html"
+    },
     "EMSC": {
      "mag": 3.4,
      "tipo": "ml",
@@ -1319,6 +1325,12 @@
      "prof": 235.282,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a6"
     },
+    "GFZ": {
+     "mag": 4.3,
+     "tipo": "mb",
+     "prof": 225.3,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.6,
      "tipo": "mb",
@@ -2163,13 +2175,19 @@
    "prof": 10,
    "lugar": "45 km W of San Agustín de Valle Fértil, Argentina",
    "ref": "USGS",
-   "mag_max": 4.6,
+   "mag_max": 4.73,
    "agencias": {
     "USGS": {
      "mag": 4.6,
      "tipo": "mb",
      "prof": 10,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63p"
+    },
+    "GFZ": {
+     "mag": 4.7,
+     "tipo": "mb",
+     "prof": 46.4,
+     "url": null
     },
     "EMSC": {
      "mag": 4.6,
@@ -2284,6 +2302,12 @@
      "tipo": "Mlv",
      "prof": 119.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397563.html"
+    },
+    "GFZ": {
+     "mag": 4.1,
+     "tipo": "MLv",
+     "prof": 117.2,
+     "url": null
     },
     "EMSC": {
      "mag": 4.1,
@@ -2789,6 +2813,12 @@
      "prof": 58.105,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u609"
     },
+    "GFZ": {
+     "mag": 4.6,
+     "tipo": "mb",
+     "prof": 52.1,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.6,
      "tipo": "mb",
@@ -3233,6 +3263,12 @@
      "prof": 24.368,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xl"
     },
+    "GFZ": {
+     "mag": 4.1,
+     "tipo": "ML",
+     "prof": 10.0,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.4,
      "tipo": "mb",
@@ -3346,6 +3382,12 @@
      "tipo": "mb",
      "prof": 138.385,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5x9"
+    },
+    "GFZ": {
+     "mag": 4.2,
+     "tipo": "Mw",
+     "prof": 132.8,
+     "url": null
     },
     "EMSC": {
      "mag": 4.5,
@@ -3928,6 +3970,12 @@
      "tipo": "mb",
      "prof": 172.133,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u3"
+    },
+    "GFZ": {
+     "mag": 4.0,
+     "tipo": "mb",
+     "prof": 223.1,
+     "url": null
     },
     "EMSC": {
      "mag": 4.4,
@@ -4774,6 +4822,12 @@
      "tipo": "mb",
      "prof": 208.337,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ln"
+    },
+    "GFZ": {
+     "mag": 4.2,
+     "tipo": "mb",
+     "prof": 207.4,
+     "url": null
     },
     "EMSC": {
      "mag": 4.6,
@@ -5884,6 +5938,12 @@
      "tipo": "mb",
      "prof": 192.303,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhs"
+    },
+    "GFZ": {
+     "mag": 4.6,
+     "tipo": "mb",
+     "prof": 195.7,
+     "url": null
     },
     "EMSC": {
      "mag": 4.7,
@@ -7036,6 +7096,12 @@
      "tipo": "mb",
      "prof": 117.509,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh99"
+    },
+    "GFZ": {
+     "mag": 4.2,
+     "tipo": "mb",
+     "prof": 117.2,
+     "url": null
     },
     "EMSC": {
      "mag": 4.5,
