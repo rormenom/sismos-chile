@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-16T09:35:27.580226Z",
+ "actualizado": "2026-12-16T09:40:23.172361Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 246
+   "n": 245
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 308
+   "n": 307
   }
  },
  "eventos": [
@@ -7197,30 +7197,6 @@
      "mag": 2.9,
      "tipo": "ml",
      "prof": 41.3,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261209094004_-25.17_-68.68",
-   "tiempo": "2026-12-09T09:40:04Z",
-   "lat": -25.172,
-   "lon": -68.684,
-   "prof": 99.0,
-   "lugar": "107 km al S de Mina La Escondida",
-   "ref": "CSN",
-   "mag_max": 2.9,
-   "agencias": {
-    "CSN": {
-     "mag": 2.9,
-     "tipo": "Mlv",
-     "prof": 99.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396816.html"
-    },
-    "EMSC": {
-     "mag": 2.9,
-     "tipo": "ml",
-     "prof": 99.4,
      "url": null
     }
    }
