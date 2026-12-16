@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T04:25:16.528705Z",
+ "actualizado": "2026-12-16T04:30:26.365721Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,10 +15,28 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 312
+   "n": 313
   }
  },
  "eventos": [
+  {
+   "id": "20261216042448_-27.21_-71.06",
+   "tiempo": "2026-12-16T04:24:48Z",
+   "lat": -27.21,
+   "lon": -71.06,
+   "prof": 37.4,
+   "lugar": "OFFSHORE ATACAMA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 2.7,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 37.4,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261216041053_-21.19_-69.89",
    "tiempo": "2026-12-16T04:10:53Z",
