@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-16T01:05:20.031259Z",
+ "actualizado": "2026-12-16T01:10:25.586538Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 245
+   "n": 247
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,58 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 308
+   "n": 310
   }
  },
  "eventos": [
+  {
+   "id": "20261216010109_-23.79_-67.25",
+   "tiempo": "2026-12-16T01:01:09Z",
+   "lat": -23.791,
+   "lon": -67.246,
+   "prof": 242.0,
+   "lugar": "69 km al E de Socaire",
+   "ref": "CSN",
+   "mag_max": 3.6,
+   "agencias": {
+    "CSN": {
+     "mag": 3.6,
+     "tipo": "Mlv",
+     "prof": 242.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397848.html"
+    },
+    "EMSC": {
+     "mag": 3.6,
+     "tipo": "ml",
+     "prof": 242.2,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261216003652_-25.52_-70.81",
+   "tiempo": "2026-12-16T00:36:52Z",
+   "lat": -25.518,
+   "lon": -70.813,
+   "prof": 28.0,
+   "lugar": "35 km al O de Taltal",
+   "ref": "CSN",
+   "mag_max": 2.8,
+   "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 28.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397847.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 27.7,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261216002241_-22.01_-68.67",
    "tiempo": "2026-12-16T00:22:41Z",
