@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-16T09:00:31.916898Z",
+ "actualizado": "2026-12-16T09:05:20.720289Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 247
+   "n": 245
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 309
+   "n": 307
   }
  },
  "eventos": [
@@ -7197,54 +7197,6 @@
      "mag": 2.9,
      "tipo": "ml",
      "prof": 99.4,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261209090415_-38.31_-71.98",
-   "tiempo": "2026-12-09T09:04:15Z",
-   "lat": -38.308,
-   "lon": -71.982,
-   "prof": 101.0,
-   "lugar": "32 km al E de Victoria",
-   "ref": "CSN",
-   "mag_max": 3.6,
-   "agencias": {
-    "CSN": {
-     "mag": 3.6,
-     "tipo": "Mlv",
-     "prof": 101.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396813.html"
-    },
-    "EMSC": {
-     "mag": 3.6,
-     "tipo": "ml",
-     "prof": 100.6,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261209090357_-23.66_-68.63",
-   "tiempo": "2026-12-09T09:03:57Z",
-   "lat": -23.661,
-   "lon": -68.629,
-   "prof": 102.0,
-   "lugar": "76 km al O de Socaire",
-   "ref": "CSN",
-   "mag_max": 2.6,
-   "agencias": {
-    "CSN": {
-     "mag": 2.6,
-     "tipo": "Mlv",
-     "prof": 102.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396812.html"
-    },
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "ml",
-     "prof": 101.7,
      "url": null
     }
    }
