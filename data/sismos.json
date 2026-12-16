@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-16T14:00:34.272468Z",
+ "actualizado": "2026-12-16T14:05:22.952460Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 245
+   "n": 244
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 310
+   "n": 309
   }
  },
  "eventos": [
@@ -7215,30 +7215,6 @@
      "mag": 2.5,
      "tipo": "ml",
      "prof": 30.2,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261209140409_-18.48_-69.56",
-   "tiempo": "2026-12-09T14:04:09Z",
-   "lat": -18.483,
-   "lon": -69.562,
-   "prof": 4.0,
-   "lugar": "32 km al S de Putre",
-   "ref": "CSN",
-   "mag_max": 2.7,
-   "agencias": {
-    "CSN": {
-     "mag": 2.7,
-     "tipo": "Mlv",
-     "prof": 4.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396845.html"
-    },
-    "EMSC": {
-     "mag": 2.7,
-     "tipo": "ml",
-     "prof": 4.1,
      "url": null
     }
    }
