@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T13:50:23.320521Z",
+ "actualizado": "2026-12-17T13:55:24.621125Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -140,25 +140,25 @@
    }
   },
   {
-   "id": "20261217120645_-29.69_-71.42",
+   "id": "20261217120645_-29.66_-71.54",
    "tiempo": "2026-12-17T12:06:45Z",
-   "lat": -29.687,
-   "lon": -71.424,
-   "prof": 62.0,
-   "lugar": "29 km al SO de La Higuera",
+   "lat": -29.66,
+   "lon": -71.544,
+   "prof": 37.0,
+   "lugar": "37 km al SO de La Higuera",
    "ref": "CSN",
    "mag_max": 3.5,
    "agencias": {
     "CSN": {
      "mag": 3.5,
      "tipo": "Mlv",
-     "prof": 62.0,
+     "prof": 37.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398078.html"
     },
     "EMSC": {
      "mag": 3.5,
      "tipo": "ml",
-     "prof": 62.2,
+     "prof": 37.2,
      "url": null
     }
    }
