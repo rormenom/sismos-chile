@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-17T06:55:19.337103Z",
+ "actualizado": "2026-12-17T07:00:31.122747Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 251
+   "n": 252
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 324
+   "n": 325
   }
  },
  "eventos": [
+  {
+   "id": "20261217065533_-20.52_-69.29",
+   "tiempo": "2026-12-17T06:55:33Z",
+   "lat": -20.521,
+   "lon": -69.289,
+   "prof": 116.0,
+   "lugar": "5 km al SE de Pica",
+   "ref": "CSN",
+   "mag_max": 2.7,
+   "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 116.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398043.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 115.9,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261217063020_-42.46_-74.53",
    "tiempo": "2026-12-17T06:30:20Z",
@@ -44,19 +68,19 @@
    }
   },
   {
-   "id": "20261217062610_-18.70_-70.14",
+   "id": "20261217062610_-18.71_-70.13",
    "tiempo": "2026-12-17T06:26:10Z",
-   "lat": -18.703,
-   "lon": -70.144,
-   "prof": 58.0,
-   "lugar": "31 km al SE de Arica",
+   "lat": -18.709,
+   "lon": -70.132,
+   "prof": 59.0,
+   "lugar": "33 km al SE de Arica",
    "ref": "CSN",
    "mag_max": 3.6,
    "agencias": {
     "CSN": {
-     "mag": 3.5,
+     "mag": 3.6,
      "tipo": "Mlv",
-     "prof": 58.0,
+     "prof": 59.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398039.html"
     },
     "EMSC": {
