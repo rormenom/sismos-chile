@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-17T06:20:22.761221Z",
+ "actualizado": "2026-12-17T06:25:22.111951Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 248
+   "n": 249
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 321
+   "n": 322
   }
  },
  "eventos": [
+  {
+   "id": "20261217061700_-34.51_-70.75",
+   "tiempo": "2026-12-17T06:17:00Z",
+   "lat": -34.513,
+   "lon": -70.75,
+   "prof": 98.0,
+   "lugar": "23 km al E de San Fernando",
+   "ref": "CSN",
+   "mag_max": 3.1,
+   "agencias": {
+    "CSN": {
+     "mag": 3.1,
+     "tipo": "Mlv",
+     "prof": 98.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398036.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 97.6,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261217054946_-31.35_-68.78",
    "tiempo": "2026-12-17T05:49:46Z",
