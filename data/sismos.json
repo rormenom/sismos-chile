@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T07:45:28.426479Z",
+ "actualizado": "2026-12-17T07:50:23.931305Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -174,9 +174,9 @@
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6r1"
     },
     "EMSC": {
-     "mag": 4.1,
-     "tipo": "ml",
-     "prof": 117.4,
+     "mag": 4.3,
+     "tipo": "mb",
+     "prof": 116.1,
      "url": null
     }
    }
@@ -264,9 +264,9 @@
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6qr"
     },
     "EMSC": {
-     "mag": 4.0,
-     "tipo": "m",
-     "prof": 141.7,
+     "mag": 4.3,
+     "tipo": "mb",
+     "prof": 130.0,
      "url": null
     }
    }
