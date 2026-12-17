@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-17T01:40:21.591610Z",
+ "actualizado": "2026-12-17T01:45:26.034162Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 255
+   "n": 254
   },
   "USGS": {
    "ok": true,
@@ -19,6 +19,24 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261217013840_-28.63_-70.40",
+   "tiempo": "2026-12-17T01:38:40Z",
+   "lat": -28.63,
+   "lon": -70.4,
+   "prof": 85.1,
+   "lugar": "ATACAMA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 3.1,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 85.1,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261217012004_-24.00_-67.25",
    "tiempo": "2026-12-17T01:20:04Z",
@@ -7533,30 +7551,6 @@
      "mag": 3.7,
      "tipo": "ml",
      "prof": 147.5,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261210014308_-22.16_-68.75",
-   "tiempo": "2026-12-10T01:43:08Z",
-   "lat": -22.163,
-   "lon": -68.754,
-   "prof": 110.0,
-   "lugar": "39 km al NE de Calama",
-   "ref": "CSN",
-   "mag_max": 2.5,
-   "agencias": {
-    "CSN": {
-     "mag": 2.5,
-     "tipo": "Mlv",
-     "prof": 110.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396915.html"
-    },
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "ml",
-     "prof": 109.8,
      "url": null
     }
    }
