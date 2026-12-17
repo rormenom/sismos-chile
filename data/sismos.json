@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-17T13:55:24.621125Z",
+ "actualizado": "2026-12-17T14:00:43.868746Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 251
+   "n": 252
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 318
+   "n": 319
   }
  },
  "eventos": [
+  {
+   "id": "20261217135152_-20.86_-68.88",
+   "tiempo": "2026-12-17T13:51:52Z",
+   "lat": -20.857,
+   "lon": -68.877,
+   "prof": 103.0,
+   "lugar": "23 km al O de Mina Collahuasi",
+   "ref": "CSN",
+   "mag_max": 3.3,
+   "agencias": {
+    "CSN": {
+     "mag": 3.3,
+     "tipo": "Mlv",
+     "prof": 103.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398094.html"
+    },
+    "EMSC": {
+     "mag": 3.3,
+     "tipo": "ml",
+     "prof": 103.1,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261217133425_-19.19_-69.35",
    "tiempo": "2026-12-17T13:34:25Z",
