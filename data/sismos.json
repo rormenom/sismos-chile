@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-17T12:05:18.972136Z",
+ "actualizado": "2026-12-17T12:10:24.688531Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 245
+   "n": 246
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 314
+   "n": 315
   }
  },
  "eventos": [
+  {
+   "id": "20261217120145_-33.30_-71.94",
+   "tiempo": "2026-12-17T12:01:45Z",
+   "lat": -33.296,
+   "lon": -71.945,
+   "prof": 26.0,
+   "lugar": "31 km al NO de El Tabo",
+   "ref": "CSN",
+   "mag_max": 3.5,
+   "agencias": {
+    "CSN": {
+     "mag": 3.5,
+     "tipo": "Mlv",
+     "prof": 26.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398075.html"
+    },
+    "EMSC": {
+     "mag": 3.5,
+     "tipo": "ml",
+     "prof": 26.3,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261217113343_-23.25_-69.75",
    "tiempo": "2026-12-17T11:33:43Z",
