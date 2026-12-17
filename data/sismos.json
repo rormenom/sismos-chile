@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T19:21:13.515018Z",
+ "actualizado": "2026-12-17T19:25:19.798420Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -11,11 +11,11 @@
   },
   "GFZ": {
    "ok": false,
-   "error": "<urlopen error timed out>"
+   "error": "HTTP Error 502: Bad Gateway"
   },
   "EMSC": {
    "ok": true,
-   "n": 325
+   "n": 326
   }
  },
  "eventos": [
@@ -285,6 +285,24 @@
      "mag": 2.5,
      "tipo": "ml",
      "prof": 81.4,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261217141536_-31.62_-68.96",
+   "tiempo": "2026-12-17T14:15:36Z",
+   "lat": -31.621,
+   "lon": -68.962,
+   "prof": 112.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "m",
+     "prof": 112.0,
      "url": null
     }
    }
