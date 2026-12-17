@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-17T09:40:22.161523Z",
+ "actualizado": "2026-12-17T09:45:24.521392Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 247
+   "n": 246
   },
   "USGS": {
    "ok": true,
@@ -19,6 +19,24 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261217094110_-19.80_-69.09",
+   "tiempo": "2026-12-17T09:41:10Z",
+   "lat": -19.8,
+   "lon": -69.09,
+   "prof": 106.3,
+   "lugar": "TARAPACA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 2.9,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 106.3,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261217091159_-30.63_-71.36",
    "tiempo": "2026-12-17T09:11:59Z",
@@ -7371,30 +7389,6 @@
      "mag": 2.7,
      "tipo": "m",
      "prof": 0.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261210094157_-22.86_-69.53",
-   "tiempo": "2026-12-10T09:41:57Z",
-   "lat": -22.855,
-   "lon": -69.527,
-   "prof": 76.0,
-   "lugar": "22 km al O de Sierra Gorda",
-   "ref": "CSN",
-   "mag_max": 2.6,
-   "agencias": {
-    "CSN": {
-     "mag": 2.6,
-     "tipo": "Mlv",
-     "prof": 76.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396965.html"
-    },
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "ml",
-     "prof": 75.6,
      "url": null
     }
    }
