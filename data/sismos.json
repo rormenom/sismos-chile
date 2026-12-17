@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-17T05:45:24.702293Z",
+ "actualizado": "2026-12-17T05:50:29.243947Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 248
+   "n": 249
   },
   "USGS": {
    "ok": true,
@@ -20,11 +20,11 @@
  },
  "eventos": [
   {
-   "id": "20261217052732_-19.17_-69.12",
+   "id": "20261217052732_-19.16_-69.12",
    "tiempo": "2026-12-17T05:27:32Z",
-   "lat": -19.171,
-   "lon": -69.116,
-   "prof": 121.0,
+   "lat": -19.163,
+   "lon": -69.124,
+   "prof": 117.0,
    "lugar": "36 km al NE de Camiña",
    "ref": "CSN",
    "mag_max": 4.1,
@@ -32,7 +32,7 @@
     "CSN": {
      "mag": 4.1,
      "tipo": "Mlv",
-     "prof": 121.0,
+     "prof": 117.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398032.html"
     },
     "EMSC": {
@@ -44,19 +44,25 @@
    }
   },
   {
-   "id": "20261217051439_-23.41_-66.80",
-   "tiempo": "2026-12-17T05:14:39Z",
-   "lat": -23.41,
-   "lon": -66.8,
-   "prof": 229.0,
-   "lugar": "JUJUY, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 2.6,
+   "id": "20261217051438_-23.24_-67.03",
+   "tiempo": "2026-12-17T05:14:38Z",
+   "lat": -23.241,
+   "lon": -67.025,
+   "prof": 239.0,
+   "lugar": "96 km al E de Socaire",
+   "ref": "CSN",
+   "mag_max": 3.3,
    "agencias": {
+    "CSN": {
+     "mag": 3.3,
+     "tipo": "Mlv",
+     "prof": 239.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398026.html"
+    },
     "EMSC": {
-     "mag": 2.6,
-     "tipo": "m",
-     "prof": 229.0,
+     "mag": 3.0,
+     "tipo": "ml",
+     "prof": 239.3,
      "url": null
     }
    }
