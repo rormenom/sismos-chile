@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-17T19:00:40.782955Z",
+ "actualizado": "2026-12-17T19:05:27.053426Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 251
+   "n": 253
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 324
+   "n": 326
   }
  },
  "eventos": [
+  {
+   "id": "20261217185126_-22.92_-67.04",
+   "tiempo": "2026-12-17T18:51:26Z",
+   "lat": -22.917,
+   "lon": -67.039,
+   "prof": 211.0,
+   "lugar": "115 km al NE de Socaire",
+   "ref": "CSN",
+   "mag_max": 2.9,
+   "agencias": {
+    "CSN": {
+     "mag": 2.9,
+     "tipo": "Mlv",
+     "prof": 211.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398133.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 211.1,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261217184909_-20.04_-70.31",
    "tiempo": "2026-12-17T18:49:09Z",
@@ -46,13 +70,19 @@
   {
    "id": "20261217184815_-32.22_-71.17",
    "tiempo": "2026-12-17T18:48:15Z",
-   "lat": -32.22,
-   "lon": -71.17,
-   "prof": 65.8,
-   "lugar": "VALPARAISO, CHILE",
-   "ref": "EMSC",
+   "lat": -32.219,
+   "lon": -71.166,
+   "prof": 66.0,
+   "lugar": "22 km al O de Petorca",
+   "ref": "CSN",
    "mag_max": 2.7,
    "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 66.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398132.html"
+    },
     "EMSC": {
      "mag": 2.7,
      "tipo": "ml",
@@ -441,6 +471,24 @@
      "mag": 2.8,
      "tipo": "ml",
      "prof": 237.3,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261217123941_-31.46_-69.22",
+   "tiempo": "2026-12-17T12:39:41Z",
+   "lat": -31.463,
+   "lon": -69.216,
+   "prof": 108.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "m",
+     "prof": 108.0,
      "url": null
     }
    }
