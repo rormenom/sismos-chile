@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-17T22:10:28.552051Z",
+ "actualizado": "2026-12-17T22:15:25.721429Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 252
+   "n": 253
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 323
+   "n": 324
   }
  },
  "eventos": [
+  {
+   "id": "20261217215935_-24.06_-66.99",
+   "tiempo": "2026-12-17T21:59:35Z",
+   "lat": -24.064,
+   "lon": -66.987,
+   "prof": 192.0,
+   "lugar": "70 km al O de San Antonio de los Cobres",
+   "ref": "CSN",
+   "mag_max": 3.2,
+   "agencias": {
+    "CSN": {
+     "mag": 3.2,
+     "tipo": "Mlv",
+     "prof": 192.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398153.html"
+    },
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 192.5,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261217202633_-23.99_-67.12",
    "tiempo": "2026-12-17T20:26:33Z",
