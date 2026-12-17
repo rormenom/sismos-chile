@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-17T14:55:18.999847Z",
+ "actualizado": "2026-12-17T15:00:30.352480Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 251
+   "n": 252
   },
   "USGS": {
    "ok": true,
@@ -22,13 +22,19 @@
   {
    "id": "20261217144558_-23.61_-69.04",
    "tiempo": "2026-12-17T14:45:58Z",
-   "lat": -23.61,
-   "lon": -69.04,
-   "prof": 81.4,
-   "lugar": "ANTOFAGASTA, CHILE",
-   "ref": "EMSC",
+   "lat": -23.613,
+   "lon": -69.036,
+   "prof": 81.0,
+   "lugar": "73 km al N de Mina La Escondida",
+   "ref": "CSN",
    "mag_max": 2.5,
    "agencias": {
+    "CSN": {
+     "mag": 2.5,
+     "tipo": "Mlv",
+     "prof": 81.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398100.html"
+    },
     "EMSC": {
      "mag": 2.5,
      "tipo": "ml",
