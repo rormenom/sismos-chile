@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T06:50:23.381573Z",
+ "actualizado": "2026-12-17T06:55:19.337103Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -51,7 +51,7 @@
    "prof": 58.0,
    "lugar": "31 km al SE de Arica",
    "ref": "CSN",
-   "mag_max": 3.5,
+   "mag_max": 3.6,
    "agencias": {
     "CSN": {
      "mag": 3.5,
@@ -60,7 +60,7 @@
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398039.html"
     },
     "EMSC": {
-     "mag": 3.5,
+     "mag": 3.6,
      "tipo": "ml",
      "prof": 94.0,
      "url": null
