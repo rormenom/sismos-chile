@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-17T06:34:13.551656Z",
+ "actualizado": "2026-12-17T06:35:19.696707Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 250
+   "n": 251
   },
   "USGS": {
    "ok": true,
@@ -22,17 +22,23 @@
   {
    "id": "20261217063020_-42.45_-74.53",
    "tiempo": "2026-12-17T06:30:20Z",
-   "lat": -42.45,
-   "lon": -74.53,
-   "prof": 18.8,
-   "lugar": "OFFSHORE LOS LAGOS, CHILE",
-   "ref": "EMSC",
+   "lat": -42.455,
+   "lon": -74.532,
+   "prof": 19.0,
+   "lugar": "63 km al O de Castro",
+   "ref": "CSN",
    "mag_max": 3.6,
    "agencias": {
+    "CSN": {
+     "mag": 3.6,
+     "tipo": "Mlv",
+     "prof": 19.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398041.html"
+    },
     "EMSC": {
      "mag": 3.6,
      "tipo": "ml",
-     "prof": 18.8,
+     "prof": 20.4,
      "url": null
     }
    }
