@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-17T13:40:22.757741Z",
+ "actualizado": "2026-12-17T13:44:39.299370Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 250
+   "n": 251
   },
   "USGS": {
    "ok": true,
@@ -15,20 +15,26 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 317
+   "n": 318
   }
  },
  "eventos": [
   {
    "id": "20261217133425_-19.19_-69.35",
    "tiempo": "2026-12-17T13:34:25Z",
-   "lat": -19.19,
-   "lon": -69.35,
-   "prof": 103.5,
-   "lugar": "TARAPACA, CHILE",
-   "ref": "EMSC",
+   "lat": -19.187,
+   "lon": -69.347,
+   "prof": 104.0,
+   "lugar": "16 km al NE de Camiña",
+   "ref": "CSN",
    "mag_max": 2.5,
    "agencias": {
+    "CSN": {
+     "mag": 2.5,
+     "tipo": "Mlv",
+     "prof": 104.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398089.html"
+    },
     "EMSC": {
      "mag": 2.5,
      "tipo": "ml",
@@ -1629,6 +1635,24 @@
      "mag": 3.6,
      "tipo": "ml",
      "prof": 49.3,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261216030408_-19.90_-66.77",
+   "tiempo": "2026-12-16T03:04:08Z",
+   "lat": -19.9,
+   "lon": -66.77,
+   "prof": 227.4,
+   "lugar": "POTOSI, BOLIVIA",
+   "ref": "EMSC",
+   "mag_max": 3.0,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "m",
+     "prof": 227.4,
      "url": null
     }
    }
