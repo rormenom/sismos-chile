@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-17T13:35:19.479000Z",
+ "actualizado": "2026-12-17T13:40:22.757741Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 249
+   "n": 250
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,52 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 315
+   "n": 317
   }
  },
  "eventos": [
+  {
+   "id": "20261217133425_-19.19_-69.35",
+   "tiempo": "2026-12-17T13:34:25Z",
+   "lat": -19.19,
+   "lon": -69.35,
+   "prof": 103.5,
+   "lugar": "TARAPACA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 2.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 103.5,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261217132907_-24.19_-67.06",
+   "tiempo": "2026-12-17T13:29:07Z",
+   "lat": -24.186,
+   "lon": -67.062,
+   "prof": 182.0,
+   "lugar": "75 km al O de San Antonio de los Cobres",
+   "ref": "CSN",
+   "mag_max": 3.2,
+   "agencias": {
+    "CSN": {
+     "mag": 3.2,
+     "tipo": "Mlv",
+     "prof": 182.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398087.html"
+    },
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 182.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261217131951_-25.90_-70.72",
    "tiempo": "2026-12-17T13:19:51Z",
