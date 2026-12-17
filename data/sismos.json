@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-17T14:10:22.238443Z",
+ "actualizado": "2026-12-17T14:15:39.825719Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 252
+   "n": 251
   },
   "USGS": {
    "ok": true,
@@ -19,6 +19,24 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261217140948_-31.23_-68.06",
+   "tiempo": "2026-12-17T14:09:48Z",
+   "lat": -31.23,
+   "lon": -68.06,
+   "prof": 54.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "m",
+     "prof": 54.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261217135152_-20.86_-68.88",
    "tiempo": "2026-12-17T13:51:52Z",
@@ -7419,30 +7437,6 @@
      "mag": 3.3,
      "tipo": "ml",
      "prof": 300.1,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261210141238_-33.16_-72.31",
-   "tiempo": "2026-12-10T14:12:38Z",
-   "lat": -33.159,
-   "lon": -72.306,
-   "prof": 16.0,
-   "lugar": "66 km al O de Valparaíso",
-   "ref": "CSN",
-   "mag_max": 2.6,
-   "agencias": {
-    "CSN": {
-     "mag": 2.6,
-     "tipo": "Mlv",
-     "prof": 16.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/396997.html"
-    },
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "ml",
-     "prof": 16.1,
      "url": null
     }
    }
