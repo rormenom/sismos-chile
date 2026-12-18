@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T19:36:05.156036Z",
+ "actualizado": "2026-12-18T19:40:25.630283Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -10,12 +10,12 @@
    "n": 13
   },
   "GFZ": {
-   "ok": false,
-   "error": "<urlopen error timed out>"
+   "ok": true,
+   "n": 9
   },
   "EMSC": {
    "ok": true,
-   "n": 325
+   "n": 324
   }
  },
  "eventos": [
@@ -467,6 +467,12 @@
      "prof": 119.581,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71v"
     },
+    "GFZ": {
+     "mag": 4.3,
+     "tipo": "Mw",
+     "prof": 125.9,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.5,
      "tipo": "mb",
@@ -885,6 +891,24 @@
      "mag": 4.4,
      "tipo": "ml",
      "prof": 219.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261217232003_-22.87_-67.06",
+   "tiempo": "2026-12-17T23:20:03.430000Z",
+   "lat": -22.874,
+   "lon": -67.059,
+   "prof": 238.2,
+   "lugar": "Chile-Bolivia Border Region",
+   "ref": "GFZ",
+   "mag_max": 4.22,
+   "agencias": {
+    "GFZ": {
+     "mag": 4.2,
+     "tipo": "MLv",
+     "prof": 238.2,
      "url": null
     }
    }
@@ -4103,6 +4127,12 @@
      "prof": 235.282,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a6"
     },
+    "GFZ": {
+     "mag": 4.3,
+     "tipo": "mb",
+     "prof": 225.3,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.6,
      "tipo": "mb",
@@ -4965,13 +4995,19 @@
    "prof": 10,
    "lugar": "45 km W of San Agustín de Valle Fértil, Argentina",
    "ref": "USGS",
-   "mag_max": 4.6,
+   "mag_max": 4.73,
    "agencias": {
     "USGS": {
      "mag": 4.6,
      "tipo": "mb",
      "prof": 10,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63p"
+    },
+    "GFZ": {
+     "mag": 4.7,
+     "tipo": "mb",
+     "prof": 46.4,
+     "url": null
     },
     "EMSC": {
      "mag": 4.6,
@@ -5104,6 +5140,12 @@
      "tipo": "Mlv",
      "prof": 119.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397563.html"
+    },
+    "GFZ": {
+     "mag": 4.1,
+     "tipo": "MLv",
+     "prof": 117.2,
+     "url": null
     },
     "EMSC": {
      "mag": 4.1,
@@ -5609,6 +5651,12 @@
      "prof": 58.105,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u609"
     },
+    "GFZ": {
+     "mag": 4.6,
+     "tipo": "mb",
+     "prof": 52.1,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.6,
      "tipo": "mb",
@@ -6053,6 +6101,12 @@
      "prof": 24.368,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xl"
     },
+    "GFZ": {
+     "mag": 4.1,
+     "tipo": "ML",
+     "prof": 10.0,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.4,
      "tipo": "mb",
@@ -6166,6 +6220,12 @@
      "tipo": "mb",
      "prof": 138.385,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5x9"
+    },
+    "GFZ": {
+     "mag": 4.2,
+     "tipo": "Mw",
+     "prof": 132.8,
+     "url": null
     },
     "EMSC": {
      "mag": 4.5,
@@ -6748,6 +6808,12 @@
      "tipo": "mb",
      "prof": 172.133,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u3"
+    },
+    "GFZ": {
+     "mag": 4.0,
+     "tipo": "mb",
+     "prof": 223.1,
+     "url": null
     },
     "EMSC": {
      "mag": 4.4,
@@ -7437,24 +7503,6 @@
      "mag": 2.5,
      "tipo": "ml",
      "prof": 110.1,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261211193605_-28.58_-67.34",
-   "tiempo": "2026-12-11T19:36:05Z",
-   "lat": -28.58,
-   "lon": -67.345,
-   "prof": 121.0,
-   "lugar": "LA RIOJA, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 2.5,
-   "agencias": {
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "m",
-     "prof": 121.0,
      "url": null
     }
    }
