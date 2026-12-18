@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T22:50:31.116517Z",
+ "actualizado": "2026-12-18T22:55:25.062809Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "USGS": {
    "ok": true,
-   "n": 14
+   "n": 15
   },
   "GFZ": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 326
+   "n": 327
   }
  },
  "eventos": [
@@ -38,19 +38,31 @@
    }
   },
   {
-   "id": "20261218223818_-23.15_-66.65",
-   "tiempo": "2026-12-18T22:38:18.630000Z",
-   "lat": -23.149,
-   "lon": -66.651,
-   "prof": 203.4,
-   "lugar": "Jujuy Province, Argentina",
-   "ref": "GFZ",
-   "mag_max": 4.6,
+   "id": "20261218223817_-23.19_-66.67",
+   "tiempo": "2026-12-18T22:38:17.823000Z",
+   "lat": -23.193,
+   "lon": -66.665,
+   "prof": 202.816,
+   "lugar": "100 km W of El Aguilar, Argentina",
+   "ref": "USGS",
+   "mag_max": 5.1,
    "agencias": {
+    "USGS": {
+     "mag": 5.1,
+     "tipo": "mb",
+     "prof": 202.816,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76t"
+    },
     "GFZ": {
      "mag": 4.6,
      "tipo": "mb",
      "prof": 203.4,
+     "url": null
+    },
+    "EMSC": {
+     "mag": 5.1,
+     "tipo": "mb",
+     "prof": 202.8,
      "url": null
     }
    }
