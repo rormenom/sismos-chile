@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-18T14:35:27.197219Z",
+ "actualizado": "2026-12-18T14:40:25.913553Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 250
+   "n": 249
   },
   "USGS": {
    "ok": true,
-   "n": 14
+   "n": 13
   },
   "GFZ": {
    "ok": true,
-   "n": 10
+   "n": 9
   },
   "EMSC": {
    "ok": true,
-   "n": 322
+   "n": 321
   }
  },
  "eventos": [
@@ -7443,42 +7443,6 @@
      "mag": 2.6,
      "tipo": "ml",
      "prof": 107.6,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261211143955_-19.22_-67.83",
-   "tiempo": "2026-12-11T14:39:55Z",
-   "lat": -19.216,
-   "lon": -67.829,
-   "prof": 221.0,
-   "lugar": "85 km al E de Colchane",
-   "ref": "CSN",
-   "mag_max": 4.6,
-   "agencias": {
-    "CSN": {
-     "mag": 4.3,
-     "tipo": "Mlv",
-     "prof": 221.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397150.html"
-    },
-    "USGS": {
-     "mag": 4.6,
-     "tipo": "mb",
-     "prof": 208.337,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ln"
-    },
-    "GFZ": {
-     "mag": 4.2,
-     "tipo": "mb",
-     "prof": 207.4,
-     "url": null
-    },
-    "EMSC": {
-     "mag": 4.6,
-     "tipo": "mb",
-     "prof": 210.0,
      "url": null
     }
    }
