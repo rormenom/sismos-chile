@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-18T22:40:49.926147Z",
+ "actualizado": "2026-12-18T22:45:48.137064Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 251
+   "n": 252
   },
   "USGS": {
    "ok": true,
@@ -11,14 +11,38 @@
   },
   "GFZ": {
    "ok": true,
-   "n": 10
+   "n": 11
   },
   "EMSC": {
    "ok": true,
-   "n": 325
+   "n": 326
   }
  },
  "eventos": [
+  {
+   "id": "20261218223819_-23.21_-66.83",
+   "tiempo": "2026-12-18T22:38:19Z",
+   "lat": -23.206,
+   "lon": -66.834,
+   "prof": 209.0,
+   "lugar": "116 km al E de Socaire",
+   "ref": "CSN",
+   "mag_max": 4.8,
+   "agencias": {
+    "CSN": {
+     "mag": 4.8,
+     "tipo": "Mwp",
+     "prof": 209.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398331.html"
+    },
+    "GFZ": {
+     "mag": 4.6,
+     "tipo": "mb",
+     "prof": 203.4,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261218210757_-23.94_-67.34",
    "tiempo": "2026-12-18T21:07:57Z",
@@ -981,6 +1005,24 @@
      "mag": 4.0,
      "tipo": "m",
      "prof": 227.9,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261217233000_-32.67_-66.85",
+   "tiempo": "2026-12-17T23:30:00Z",
+   "lat": -32.666,
+   "lon": -66.85,
+   "prof": 29.0,
+   "lugar": "SAN LUIS, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "m",
+     "prof": 29.0,
      "url": null
     }
    }
