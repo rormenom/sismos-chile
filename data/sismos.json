@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T08:35:25.492578Z",
+ "actualizado": "2026-12-18T08:40:34.422025Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,10 +15,28 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 317
+   "n": 318
   }
  },
  "eventos": [
+  {
+   "id": "20261218083244_-37.90_-73.59",
+   "tiempo": "2026-12-18T08:32:44Z",
+   "lat": -37.9,
+   "lon": -73.59,
+   "prof": 30.0,
+   "lugar": "OFFSHORE BIO-BIO, CHILE",
+   "ref": "EMSC",
+   "mag_max": 3.2,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 30.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261218064631_-25.21_-69.45",
    "tiempo": "2026-12-18T06:46:31Z",
@@ -340,6 +358,12 @@
      "tipo": "Mlv",
      "prof": 221.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398163.html"
+    },
+    "EMSC": {
+     "mag": 4.4,
+     "tipo": "ml",
+     "prof": 219.0,
+     "url": null
     }
    }
   },
@@ -356,12 +380,6 @@
     "GFZ": {
      "mag": 4.2,
      "tipo": "MLv",
-     "prof": 238.2,
-     "url": null
-    },
-    "EMSC": {
-     "mag": 3.9,
-     "tipo": "ml",
      "prof": 238.2,
      "url": null
     }
