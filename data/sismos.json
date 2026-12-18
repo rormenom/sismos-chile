@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-18T00:30:31.932251Z",
+ "actualizado": "2026-12-18T00:35:26.106010Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 253
+   "n": 252
   },
   "USGS": {
    "ok": true,
-   "n": 15
+   "n": 14
   },
   "GFZ": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 324
+   "n": 323
   }
  },
  "eventos": [
@@ -7485,36 +7485,6 @@
      "mag": 3.3,
      "tipo": "ml",
      "prof": 120.1,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261211003342_-37.06_-74.00",
-   "tiempo": "2026-12-11T00:33:42Z",
-   "lat": -37.061,
-   "lon": -73.998,
-   "prof": 10.0,
-   "lugar": "64 km al O de Arauco",
-   "ref": "CSN",
-   "mag_max": 4.3,
-   "agencias": {
-    "CSN": {
-     "mag": 4.3,
-     "tipo": "Mw",
-     "prof": 10.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397066.html"
-    },
-    "USGS": {
-     "mag": 4.3,
-     "tipo": "mb",
-     "prof": 15.977,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5hr"
-    },
-    "EMSC": {
-     "mag": 4.3,
-     "tipo": "mb",
-     "prof": 21.0,
      "url": null
     }
    }
