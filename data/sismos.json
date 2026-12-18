@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T07:55:22.569752Z",
+ "actualizado": "2026-12-18T08:00:27.472520Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "GFZ": {
    "ok": true,
-   "n": 8
+   "n": 9
   },
   "EMSC": {
    "ok": true,
@@ -340,11 +340,29 @@
      "tipo": "Mlv",
      "prof": 221.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398163.html"
+    }
+   }
+  },
+  {
+   "id": "20261217232003_-22.87_-67.06",
+   "tiempo": "2026-12-17T23:20:03.430000Z",
+   "lat": -22.874,
+   "lon": -67.059,
+   "prof": 238.2,
+   "lugar": "Chile-Bolivia Border Region",
+   "ref": "GFZ",
+   "mag_max": 4.22,
+   "agencias": {
+    "GFZ": {
+     "mag": 4.2,
+     "tipo": "MLv",
+     "prof": 238.2,
+     "url": null
     },
     "EMSC": {
      "mag": 3.9,
      "tipo": "ml",
-     "prof": 233.0,
+     "prof": 238.2,
      "url": null
     }
    }
