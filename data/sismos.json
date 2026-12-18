@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T12:05:52.565635Z",
+ "actualizado": "2026-12-18T12:11:16.281907Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "USGS": {
    "ok": true,
-   "n": 13
+   "n": 14
   },
   "GFZ": {
    "ok": false,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 312
+   "n": 313
   }
  },
  "eventos": [
@@ -58,6 +58,12 @@
      "tipo": "Mw",
      "prof": 131.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398240.html"
+    },
+    "USGS": {
+     "mag": 4.5,
+     "tipo": "mb",
+     "prof": 119.581,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71v"
     },
     "EMSC": {
      "mag": 4.5,
@@ -321,6 +327,24 @@
      "mag": 3.7,
      "tipo": "ml",
      "prof": 32.1,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261218035019_-38.07_-68.48",
+   "tiempo": "2026-12-18T03:50:19Z",
+   "lat": -38.072,
+   "lon": -68.479,
+   "prof": 5.0,
+   "lugar": "NEUQUEN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "m",
+     "prof": 5.0,
      "url": null
     }
    }
