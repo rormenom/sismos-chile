@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T11:20:26.418932Z",
+ "actualizado": "2026-12-18T11:25:24.180830Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -27,7 +27,7 @@
    "prof": 131.0,
    "lugar": "25 km al SE de San Pedro de Atacama",
    "ref": "CSN",
-   "mag_max": 4.56,
+   "mag_max": 4.63,
    "agencias": {
     "CSN": {
      "mag": 4.5,
@@ -38,13 +38,13 @@
     "GFZ": {
      "mag": 4.6,
      "tipo": "mb",
-     "prof": 125.8,
+     "prof": 125.9,
      "url": null
     },
     "EMSC": {
      "mag": 4.5,
      "tipo": "m",
-     "prof": 128.0,
+     "prof": 125.9,
      "url": null
     }
    }
@@ -308,25 +308,25 @@
    }
   },
   {
-   "id": "20261218032949_-18.73_-69.67",
+   "id": "20261218032949_-18.76_-69.67",
    "tiempo": "2026-12-18T03:29:49Z",
-   "lat": -18.731,
-   "lon": -69.675,
-   "prof": 110.0,
-   "lugar": "61 km al S de Putre",
+   "lat": -18.762,
+   "lon": -69.67,
+   "prof": 111.0,
+   "lugar": "64 km al S de Putre",
    "ref": "CSN",
-   "mag_max": 2.6,
+   "mag_max": 2.7,
    "agencias": {
     "CSN": {
-     "mag": 2.6,
+     "mag": 2.7,
      "tipo": "Mlv",
-     "prof": 110.0,
+     "prof": 111.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398192.html"
     },
     "EMSC": {
-     "mag": 2.6,
+     "mag": 2.7,
      "tipo": "ml",
-     "prof": 109.9,
+     "prof": 111.3,
      "url": null
     }
    }
