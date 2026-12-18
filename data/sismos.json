@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-18T06:50:26.408994Z",
+ "actualizado": "2026-12-18T06:55:20.745704Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 248
+   "n": 249
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 320
+   "n": 321
   }
  },
  "eventos": [
+  {
+   "id": "20261218064631_-25.21_-69.45",
+   "tiempo": "2026-12-18T06:46:31Z",
+   "lat": -25.211,
+   "lon": -69.447,
+   "prof": 83.0,
+   "lugar": "105 km al E de Paposo",
+   "ref": "CSN",
+   "mag_max": 2.7,
+   "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 83.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398214.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 82.9,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261218061233_-22.69_-66.84",
    "tiempo": "2026-12-18T06:12:33Z",
