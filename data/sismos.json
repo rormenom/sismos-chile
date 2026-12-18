@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T21:15:33.114282Z",
+ "actualizado": "2026-12-18T21:20:33.824332Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,24 +15,30 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 328
+   "n": 327
   }
  },
  "eventos": [
   {
-   "id": "20261218210756_-24.26_-67.07",
-   "tiempo": "2026-12-18T21:07:56Z",
-   "lat": -24.26,
-   "lon": -67.07,
-   "prof": 203.0,
-   "lugar": "SALTA, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 2.8,
+   "id": "20261218210757_-23.94_-67.34",
+   "tiempo": "2026-12-18T21:07:57Z",
+   "lat": -23.941,
+   "lon": -67.344,
+   "prof": 231.0,
+   "lugar": "68 km al SE de Socaire",
+   "ref": "CSN",
+   "mag_max": 3.7,
    "agencias": {
+    "CSN": {
+     "mag": 3.7,
+     "tipo": "Mlv",
+     "prof": 231.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398317.html"
+    },
     "EMSC": {
-     "mag": 2.8,
-     "tipo": "m",
-     "prof": 203.0,
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 230.7,
      "url": null
     }
    }
@@ -7581,30 +7587,6 @@
      "mag": 2.6,
      "tipo": "ml",
      "prof": 148.2,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261211211915_-22.36_-68.74",
-   "tiempo": "2026-12-11T21:19:15Z",
-   "lat": -22.362,
-   "lon": -68.738,
-   "prof": 110.0,
-   "lugar": "23 km al NE de Calama",
-   "ref": "CSN",
-   "mag_max": 2.5,
-   "agencias": {
-    "CSN": {
-     "mag": 2.5,
-     "tipo": "Mlv",
-     "prof": 110.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397203.html"
-    },
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "ml",
-     "prof": 110.1,
      "url": null
     }
    }
