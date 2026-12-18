@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T20:55:22.128124Z",
+ "actualizado": "2026-12-18T21:00:35.520115Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "USGS": {
    "ok": true,
-   "n": 13
+   "n": 14
   },
   "GFZ": {
    "ok": true,
@@ -280,6 +280,24 @@
      "tipo": "ml",
      "prof": 217.9,
      "url": null
+    }
+   }
+  },
+  {
+   "id": "20261218142418_-23.84_-67.10",
+   "tiempo": "2026-12-18T14:24:18.411000Z",
+   "lat": -23.837,
+   "lon": -67.104,
+   "prof": 179.254,
+   "lugar": "90 km WNW of San Antonio de los Cobres, Argentina",
+   "ref": "USGS",
+   "mag_max": 4.5,
+   "agencias": {
+    "USGS": {
+     "mag": 4.5,
+     "tipo": "mb",
+     "prof": 179.254,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72r"
     }
    }
   },
