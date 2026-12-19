@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-19T07:35:40.086438Z",
+ "actualizado": "2026-12-19T07:40:29.512440Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 247
+   "n": 248
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 322
+   "n": 323
   }
  },
  "eventos": [
+  {
+   "id": "20261219073147_-24.29_-70.47",
+   "tiempo": "2026-12-19T07:31:47Z",
+   "lat": -24.288,
+   "lon": -70.474,
+   "prof": 56.0,
+   "lugar": "7 km al SE de Caleta El Cobre",
+   "ref": "CSN",
+   "mag_max": 2.8,
+   "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 56.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398396.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 56.4,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261219071021_-22.68_-68.50",
    "tiempo": "2026-12-19T07:10:21Z",
