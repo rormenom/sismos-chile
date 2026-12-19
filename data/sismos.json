@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-19T03:05:29.277093Z",
+ "actualizado": "2026-12-19T03:10:46.527637Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 251
+   "n": 250
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 324
+   "n": 323
   }
  },
  "eventos": [
+  {
+   "id": "20261219025919_-34.80_-71.74",
+   "tiempo": "2026-12-19T02:59:19Z",
+   "lat": -34.804,
+   "lon": -71.738,
+   "prof": 47.0,
+   "lugar": "25 km al E de Vichuquén",
+   "ref": "CSN",
+   "mag_max": 2.8,
+   "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 47.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398360.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 47.4,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261219020801_-23.17_-67.10",
    "tiempo": "2026-12-19T02:08:01Z",
@@ -7503,54 +7527,6 @@
      "mag": 3.1,
      "tipo": "ml",
      "prof": 96.1,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261212031025_-31.75_-71.79",
-   "tiempo": "2026-12-12T03:10:25Z",
-   "lat": -31.754,
-   "lon": -71.792,
-   "prof": 34.0,
-   "lugar": "32 km al NO de Los Vilos",
-   "ref": "CSN",
-   "mag_max": 2.8,
-   "agencias": {
-    "CSN": {
-     "mag": 2.8,
-     "tipo": "Mlv",
-     "prof": 34.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397248.html"
-    },
-    "EMSC": {
-     "mag": 2.8,
-     "tipo": "ml",
-     "prof": 34.2,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261212030754_-23.17_-68.57",
-   "tiempo": "2026-12-12T03:07:54Z",
-   "lat": -23.173,
-   "lon": -68.569,
-   "prof": 101.0,
-   "lugar": "47 km al SO de San Pedro de Atacama",
-   "ref": "CSN",
-   "mag_max": 2.7,
-   "agencias": {
-    "CSN": {
-     "mag": 2.7,
-     "tipo": "Mlv",
-     "prof": 101.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397247.html"
-    },
-    "EMSC": {
-     "mag": 2.7,
-     "tipo": "ml",
-     "prof": 100.6,
      "url": null
     }
    }
