@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-19T12:05:24.451695Z",
+ "actualizado": "2026-12-19T12:10:37.518268Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 243
+   "n": 242
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 318
+   "n": 316
   }
  },
  "eventos": [
@@ -7341,48 +7341,6 @@
      "mag": 3.0,
      "tipo": "m",
      "prof": 10.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261212120644_-21.16_-68.92",
-   "tiempo": "2026-12-12T12:06:44Z",
-   "lat": -21.159,
-   "lon": -68.916,
-   "prof": 125.0,
-   "lugar": "46 km al SO de Mina Collahuasi",
-   "ref": "CSN",
-   "mag_max": 3.1,
-   "agencias": {
-    "CSN": {
-     "mag": 3.1,
-     "tipo": "Mlv",
-     "prof": 125.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397321.html"
-    },
-    "EMSC": {
-     "mag": 3.1,
-     "tipo": "ml",
-     "prof": 124.8,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261212120533_-31.22_-68.30",
-   "tiempo": "2026-12-12T12:05:33Z",
-   "lat": -31.219,
-   "lon": -68.304,
-   "prof": 107.0,
-   "lugar": "SAN JUAN, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 2.6,
-   "agencias": {
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "m",
-     "prof": 107.0,
      "url": null
     }
    }
