@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T03:20:25.035650Z",
+ "actualizado": "2026-12-19T03:25:44.410042Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,10 +15,28 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 323
+   "n": 324
   }
  },
  "eventos": [
+  {
+   "id": "20261219031133_-35.10_-73.86",
+   "tiempo": "2026-12-19T03:11:33Z",
+   "lat": -35.1,
+   "lon": -73.86,
+   "prof": 10.0,
+   "lugar": "OFF COAST OF MAULE, CHILE",
+   "ref": "EMSC",
+   "mag_max": 3.1,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 10.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261219025919_-34.80_-71.74",
    "tiempo": "2026-12-19T02:59:19Z",
