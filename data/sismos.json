@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T01:35:37.721119Z",
+ "actualizado": "2026-12-19T01:40:25.618491Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,10 +15,28 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 329
+   "n": 330
   }
  },
  "eventos": [
+  {
+   "id": "20261219012729_-33.51_-70.96",
+   "tiempo": "2026-12-19T01:27:29Z",
+   "lat": -33.51,
+   "lon": -70.96,
+   "prof": 56.6,
+   "lugar": "REGION METROPOLITANA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 2.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 56.6,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261219001752_-23.88_-67.14",
    "tiempo": "2026-12-19T00:17:52Z",
