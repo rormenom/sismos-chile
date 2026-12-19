@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-19T19:00:38.061157Z",
+ "actualizado": "2026-12-19T19:05:26.466203Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 243
+   "n": 244
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 317
+   "n": 318
   }
  },
  "eventos": [
+  {
+   "id": "20261219185515_-31.59_-71.66",
+   "tiempo": "2026-12-19T18:55:15Z",
+   "lat": -31.587,
+   "lon": -71.663,
+   "prof": 30.0,
+   "lugar": "29 km al SO de Canela Baja",
+   "ref": "CSN",
+   "mag_max": 3.2,
+   "agencias": {
+    "CSN": {
+     "mag": 3.2,
+     "tipo": "Mlv",
+     "prof": 30.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398475.html"
+    },
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 30.3,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261219181820_-20.59_-68.90",
    "tiempo": "2026-12-19T18:18:20Z",
