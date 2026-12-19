@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T16:35:20.945446Z",
+ "actualizado": "2026-12-19T16:40:24.687646Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "USGS": {
    "ok": true,
-   "n": 13
+   "n": 12
   },
   "GFZ": {
    "ok": true,
@@ -15,10 +15,28 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 317
+   "n": 316
   }
  },
  "eventos": [
+  {
+   "id": "20261219163415_-26.12_-69.36",
+   "tiempo": "2026-12-19T16:34:15Z",
+   "lat": -26.12,
+   "lon": -69.36,
+   "prof": 112.1,
+   "lugar": "ATACAMA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 2.9,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 112.1,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261219161545_-25.55_-68.17",
    "tiempo": "2026-12-19T16:15:45Z",
@@ -7311,48 +7329,6 @@
      "mag": 3.0,
      "tipo": "ml",
      "prof": 191.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261212163517_-21.53_-68.53",
-   "tiempo": "2026-12-12T16:35:17Z",
-   "lat": -21.53,
-   "lon": -68.53,
-   "prof": 153.2,
-   "lugar": "ANTOFAGASTA, CHILE",
-   "ref": "EMSC",
-   "mag_max": 3.1,
-   "agencias": {
-    "EMSC": {
-     "mag": 3.1,
-     "tipo": "ml",
-     "prof": 153.2,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261212163517_-34.78_-71.85",
-   "tiempo": "2026-12-12T16:35:17.264000Z",
-   "lat": -34.779,
-   "lon": -71.845,
-   "prof": 37.563,
-   "lugar": "46 km WSW of Santa Cruz, Chile",
-   "ref": "USGS",
-   "mag_max": 4.0,
-   "agencias": {
-    "USGS": {
-     "mag": 4.0,
-     "tipo": "mb",
-     "prof": 37.563,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vs"
-    },
-    "EMSC": {
-     "mag": 4.0,
-     "tipo": "mb",
-     "prof": 40.0,
      "url": null
     }
    }
