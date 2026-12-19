@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-19T16:30:28.209711Z",
+ "actualizado": "2026-12-19T16:35:20.945446Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 243
+   "n": 241
   },
   "USGS": {
    "ok": true,
@@ -7316,21 +7316,15 @@
    }
   },
   {
-   "id": "20261212163517_-21.54_-68.53",
+   "id": "20261212163517_-21.53_-68.53",
    "tiempo": "2026-12-12T16:35:17Z",
-   "lat": -21.535,
-   "lon": -68.532,
-   "prof": 153.0,
-   "lugar": "45 km al SO de Ollagüe",
-   "ref": "CSN",
+   "lat": -21.53,
+   "lon": -68.53,
+   "prof": 153.2,
+   "lugar": "ANTOFAGASTA, CHILE",
+   "ref": "EMSC",
    "mag_max": 3.1,
    "agencias": {
-    "CSN": {
-     "mag": 3.1,
-     "tipo": "Mlv",
-     "prof": 153.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397343.html"
-    },
     "EMSC": {
      "mag": 3.1,
      "tipo": "ml",
@@ -7340,21 +7334,15 @@
    }
   },
   {
-   "id": "20261212163516_-34.75_-71.75",
-   "tiempo": "2026-12-12T16:35:16Z",
-   "lat": -34.753,
-   "lon": -71.754,
-   "prof": 43.0,
-   "lugar": "26 km al NE de Vichuquén",
-   "ref": "CSN",
+   "id": "20261212163517_-34.78_-71.85",
+   "tiempo": "2026-12-12T16:35:17.264000Z",
+   "lat": -34.779,
+   "lon": -71.845,
+   "prof": 37.563,
+   "lugar": "46 km WSW of Santa Cruz, Chile",
+   "ref": "USGS",
    "mag_max": 4.0,
    "agencias": {
-    "CSN": {
-     "mag": 3.8,
-     "tipo": "Mlv",
-     "prof": 43.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397341.html"
-    },
     "USGS": {
      "mag": 4.0,
      "tipo": "mb",
