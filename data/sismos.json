@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-19T03:25:44.410042Z",
+ "actualizado": "2026-12-19T03:30:31.672230Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 250
+   "n": 251
   },
   "USGS": {
    "ok": true,
@@ -22,13 +22,19 @@
   {
    "id": "20261219031133_-35.10_-73.86",
    "tiempo": "2026-12-19T03:11:33Z",
-   "lat": -35.1,
+   "lat": -35.101,
    "lon": -73.86,
    "prof": 10.0,
-   "lugar": "OFF COAST OF MAULE, CHILE",
-   "ref": "EMSC",
+   "lugar": "134 km al O de Constitución",
+   "ref": "CSN",
    "mag_max": 3.1,
    "agencias": {
+    "CSN": {
+     "mag": 3.1,
+     "tipo": "Mlv",
+     "prof": 10.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398364.html"
+    },
     "EMSC": {
      "mag": 3.1,
      "tipo": "ml",
