@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-19T20:20:43.002456Z",
+ "actualizado": "2026-12-19T20:25:25.781391Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 246
+   "n": 248
   },
   "USGS": {
    "ok": true,
@@ -15,20 +15,26 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 321
+   "n": 322
   }
  },
  "eventos": [
   {
    "id": "20261219201409_-23.74_-67.30",
    "tiempo": "2026-12-19T20:14:09Z",
-   "lat": -23.74,
+   "lat": -23.743,
    "lon": -67.3,
-   "prof": 238.5,
-   "lugar": "ANTOFAGASTA, CHILE",
-   "ref": "EMSC",
+   "prof": 239.0,
+   "lugar": "62 km al E de Socaire",
+   "ref": "CSN",
    "mag_max": 2.7,
    "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 239.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398490.html"
+    },
     "EMSC": {
      "mag": 2.7,
      "tipo": "ml",
@@ -57,6 +63,30 @@
      "mag": 2.5,
      "tipo": "ml",
      "prof": 103.4,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261219200131_-21.79_-68.75",
+   "tiempo": "2026-12-19T20:01:31Z",
+   "lat": -21.786,
+   "lon": -68.75,
+   "prof": 107.0,
+   "lugar": "78 km al N de Calama",
+   "ref": "CSN",
+   "mag_max": 2.6,
+   "agencias": {
+    "CSN": {
+     "mag": 2.6,
+     "tipo": "Mlv",
+     "prof": 107.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398488.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 107.0,
      "url": null
     }
    }
