@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-19T20:15:36.489685Z",
+ "actualizado": "2026-12-19T20:20:43.002456Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 245
+   "n": 246
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,52 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 319
+   "n": 321
   }
  },
  "eventos": [
+  {
+   "id": "20261219201409_-23.74_-67.30",
+   "tiempo": "2026-12-19T20:14:09Z",
+   "lat": -23.74,
+   "lon": -67.3,
+   "prof": 238.5,
+   "lugar": "ANTOFAGASTA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 2.7,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 238.5,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261219200608_-28.43_-69.97",
+   "tiempo": "2026-12-19T20:06:08Z",
+   "lat": -28.432,
+   "lon": -69.973,
+   "prof": 103.0,
+   "lugar": "62 km al NE de Alto del Carmen",
+   "ref": "CSN",
+   "mag_max": 2.5,
+   "agencias": {
+    "CSN": {
+     "mag": 2.5,
+     "tipo": "Mlv",
+     "prof": 103.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398489.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 103.4,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261219193019_-22.02_-67.69",
    "tiempo": "2026-12-19T19:30:19Z",
