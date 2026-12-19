@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T21:15:28.358619Z",
+ "actualizado": "2026-12-19T21:21:07.684762Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -10,8 +10,8 @@
    "n": 13
   },
   "GFZ": {
-   "ok": true,
-   "n": 10
+   "ok": false,
+   "error": "<urlopen error timed out>"
   },
   "EMSC": {
    "ok": true,
@@ -1037,12 +1037,6 @@
      "prof": 202.816,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76t"
     },
-    "GFZ": {
-     "mag": 4.7,
-     "tipo": "Mw",
-     "prof": 199.5,
-     "url": null
-    },
     "EMSC": {
      "mag": 5.1,
      "tipo": "mb",
@@ -1348,12 +1342,6 @@
      "tipo": "Mlv",
      "prof": 218.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398263.html"
-    },
-    "GFZ": {
-     "mag": 4.0,
-     "tipo": "mb",
-     "prof": 203.9,
-     "url": null
     }
    }
   },
@@ -1630,12 +1618,6 @@
      "tipo": "mb",
      "prof": 119.581,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71v"
-    },
-    "GFZ": {
-     "mag": 4.3,
-     "tipo": "Mw",
-     "prof": 125.9,
-     "url": null
     },
     "EMSC": {
      "mag": 4.5,
@@ -2079,24 +2061,6 @@
      "mag": 4.4,
      "tipo": "ml",
      "prof": 219.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261217232003_-22.87_-67.06",
-   "tiempo": "2026-12-17T23:20:03.430000Z",
-   "lat": -22.874,
-   "lon": -67.059,
-   "prof": 238.2,
-   "lugar": "Chile-Bolivia Border Region",
-   "ref": "GFZ",
-   "mag_max": 4.22,
-   "agencias": {
-    "GFZ": {
-     "mag": 4.2,
-     "tipo": "MLv",
-     "prof": 238.2,
      "url": null
     }
    }
@@ -5315,12 +5279,6 @@
      "prof": 235.282,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a6"
     },
-    "GFZ": {
-     "mag": 4.3,
-     "tipo": "mb",
-     "prof": 225.3,
-     "url": null
-    },
     "EMSC": {
      "mag": 4.6,
      "tipo": "mb",
@@ -6183,19 +6141,13 @@
    "prof": 10,
    "lugar": "45 km W of San Agustín de Valle Fértil, Argentina",
    "ref": "USGS",
-   "mag_max": 4.73,
+   "mag_max": 4.6,
    "agencias": {
     "USGS": {
      "mag": 4.6,
      "tipo": "mb",
      "prof": 10,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63p"
-    },
-    "GFZ": {
-     "mag": 4.7,
-     "tipo": "mb",
-     "prof": 46.4,
-     "url": null
     },
     "EMSC": {
      "mag": 4.6,
@@ -6328,12 +6280,6 @@
      "tipo": "Mlv",
      "prof": 119.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397563.html"
-    },
-    "GFZ": {
-     "mag": 4.1,
-     "tipo": "MLv",
-     "prof": 117.2,
-     "url": null
     },
     "EMSC": {
      "mag": 4.1,
@@ -6839,12 +6785,6 @@
      "prof": 58.105,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u609"
     },
-    "GFZ": {
-     "mag": 4.6,
-     "tipo": "mb",
-     "prof": 52.1,
-     "url": null
-    },
     "EMSC": {
      "mag": 4.6,
      "tipo": "mb",
@@ -7289,12 +7229,6 @@
      "prof": 24.368,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xl"
     },
-    "GFZ": {
-     "mag": 4.1,
-     "tipo": "ML",
-     "prof": 10.0,
-     "url": null
-    },
     "EMSC": {
      "mag": 4.4,
      "tipo": "mb",
@@ -7408,12 +7342,6 @@
      "tipo": "mb",
      "prof": 138.385,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5x9"
-    },
-    "GFZ": {
-     "mag": 4.2,
-     "tipo": "Mw",
-     "prof": 132.8,
-     "url": null
     },
     "EMSC": {
      "mag": 4.5,
