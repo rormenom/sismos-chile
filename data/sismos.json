@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T08:55:32.908198Z",
+ "actualizado": "2026-12-19T09:00:55.596777Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -766,12 +766,6 @@
      "tipo": "mb",
      "prof": 203.9,
      "url": null
-    },
-    "EMSC": {
-     "mag": 4.2,
-     "tipo": "ml",
-     "prof": 217.9,
-     "url": null
     }
    }
   },
@@ -790,6 +784,12 @@
      "tipo": "mb",
      "prof": 179.254,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72r"
+    },
+    "EMSC": {
+     "mag": 4.5,
+     "tipo": "mb",
+     "prof": 192.0,
+     "url": null
     }
    }
   },
