@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-19T22:15:26.798355Z",
+ "actualizado": "2026-12-19T22:20:35.920391Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 248
+   "n": 249
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 321
+   "n": 322
   }
  },
  "eventos": [
+  {
+   "id": "20261219220951_-37.29_-71.71",
+   "tiempo": "2026-12-19T22:09:51Z",
+   "lat": -37.286,
+   "lon": -71.712,
+   "prof": 129.0,
+   "lugar": "6 km al NO de Antuco",
+   "ref": "CSN",
+   "mag_max": 3.6,
+   "agencias": {
+    "CSN": {
+     "mag": 3.6,
+     "tipo": "Mlv",
+     "prof": 129.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398508.html"
+    },
+    "EMSC": {
+     "mag": 3.6,
+     "tipo": "ml",
+     "prof": 128.6,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261219201409_-23.74_-67.30",
    "tiempo": "2026-12-19T20:14:09Z",
