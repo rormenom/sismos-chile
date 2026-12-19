@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-19T01:40:25.618491Z",
+ "actualizado": "2026-12-19T01:41:25.556926Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 254
+   "n": 255
   },
   "USGS": {
    "ok": true,
@@ -15,20 +15,26 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 330
+   "n": 329
   }
  },
  "eventos": [
   {
    "id": "20261219012729_-33.51_-70.96",
    "tiempo": "2026-12-19T01:27:29Z",
-   "lat": -33.51,
-   "lon": -70.96,
-   "prof": 56.6,
-   "lugar": "REGION METROPOLITANA, CHILE",
-   "ref": "EMSC",
+   "lat": -33.512,
+   "lon": -70.956,
+   "prof": 57.0,
+   "lugar": "29 km al O de Santiago",
+   "ref": "CSN",
    "mag_max": 2.6,
    "agencias": {
+    "CSN": {
+     "mag": 2.6,
+     "tipo": "Mlv",
+     "prof": 57.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398349.html"
+    },
     "EMSC": {
      "mag": 2.6,
      "tipo": "ml",
@@ -7659,24 +7665,6 @@
      "mag": 4.3,
      "tipo": "mb",
      "prof": 176.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261212014032_-22.66_-66.20",
-   "tiempo": "2026-12-12T01:40:32Z",
-   "lat": -22.657,
-   "lon": -66.198,
-   "prof": 261.0,
-   "lugar": "JUJUY, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 3.9,
-   "agencias": {
-    "EMSC": {
-     "mag": 3.9,
-     "tipo": "m",
-     "prof": 261.0,
      "url": null
     }
    }
