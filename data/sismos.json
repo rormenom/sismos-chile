@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-19T15:30:32.610020Z",
+ "actualizado": "2026-12-19T15:35:24.769824Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 244
+   "n": 243
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 319
+   "n": 317
   }
  },
  "eventos": [
@@ -7365,48 +7365,6 @@
      "mag": 3.1,
      "tipo": "ml",
      "prof": 215.3,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261212153241_-38.27_-69.00",
-   "tiempo": "2026-12-12T15:32:41Z",
-   "lat": -38.27,
-   "lon": -69.0,
-   "prof": 10.0,
-   "lugar": "NEUQUEN, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 3.3,
-   "agencias": {
-    "EMSC": {
-     "mag": 3.3,
-     "tipo": "m",
-     "prof": 10.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261212153116_-21.29_-68.69",
-   "tiempo": "2026-12-12T15:31:16Z",
-   "lat": -21.294,
-   "lon": -68.693,
-   "prof": 138.0,
-   "lugar": "46 km al O de Ollagüe",
-   "ref": "CSN",
-   "mag_max": 2.7,
-   "agencias": {
-    "CSN": {
-     "mag": 2.7,
-     "tipo": "Mlv",
-     "prof": 138.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397335.html"
-    },
-    "EMSC": {
-     "mag": 2.7,
-     "tipo": "ml",
-     "prof": 137.9,
      "url": null
     }
    }
