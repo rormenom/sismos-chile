@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-20T12:50:36.790167Z",
+ "actualizado": "2026-12-20T12:55:29.952212Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 244
+   "n": 243
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 314
+   "n": 312
   }
  },
  "eventos": [
@@ -7275,48 +7275,6 @@
      "mag": 2.8,
      "tipo": "ml",
      "prof": 107.9,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261213125138_-24.02_-67.51",
-   "tiempo": "2026-12-13T12:51:38Z",
-   "lat": -24.017,
-   "lon": -67.514,
-   "prof": 217.0,
-   "lugar": "61 km al SE de Socaire",
-   "ref": "CSN",
-   "mag_max": 3.4,
-   "agencias": {
-    "CSN": {
-     "mag": 3.4,
-     "tipo": "Mlv",
-     "prof": 217.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397478.html"
-    },
-    "EMSC": {
-     "mag": 3.4,
-     "tipo": "ml",
-     "prof": 216.9,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261213125102_-30.28_-66.40",
-   "tiempo": "2026-12-13T12:51:02Z",
-   "lat": -30.28,
-   "lon": -66.4,
-   "prof": 10.0,
-   "lugar": "LA RIOJA, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 3.3,
-   "agencias": {
-    "EMSC": {
-     "mag": 3.3,
-     "tipo": "m",
-     "prof": 10.0,
      "url": null
     }
    }
