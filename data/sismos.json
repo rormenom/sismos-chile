@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-20T18:25:23.627387Z",
+ "actualizado": "2026-12-20T18:30:30.490909Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 250
+   "n": 251
   },
   "USGS": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261220182145_-22.08_-68.76",
+   "tiempo": "2026-12-20T18:21:45Z",
+   "lat": -22.08,
+   "lon": -68.757,
+   "prof": 102.0,
+   "lugar": "47 km al NE de Calama",
+   "ref": "CSN",
+   "mag_max": 3.3,
+   "agencias": {
+    "CSN": {
+     "mag": 3.3,
+     "tipo": "Mlv",
+     "prof": 102.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398659.html"
+    },
+    "EMSC": {
+     "mag": 3.3,
+     "tipo": "ml",
+     "prof": 102.2,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261220172539_-21.03_-68.28",
    "tiempo": "2026-12-20T17:25:39Z",
@@ -7419,24 +7443,6 @@
      "mag": 2.7,
      "tipo": "ml",
      "prof": 111.1,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261213182656_-32.08_-69.37",
-   "tiempo": "2026-12-13T18:26:56Z",
-   "lat": -32.077,
-   "lon": -69.372,
-   "prof": 108.0,
-   "lugar": "MENDOZA, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 2.6,
-   "agencias": {
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "m",
-     "prof": 108.0,
      "url": null
     }
    }
