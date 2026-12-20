@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T21:40:32.051209Z",
+ "actualizado": "2026-12-20T21:45:26.974289Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "USGS": {
    "ok": true,
-   "n": 10
+   "n": 11
   },
   "GFZ": {
    "ok": true,
@@ -428,19 +428,25 @@
    }
   },
   {
-   "id": "20261220144102_-23.01_-66.66",
-   "tiempo": "2026-12-20T14:41:02Z",
-   "lat": -23.01,
-   "lon": -66.66,
-   "prof": 241.0,
-   "lugar": "JUJUY, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 4.7,
+   "id": "20261220144103_-23.26_-66.67",
+   "tiempo": "2026-12-20T14:41:03.591000Z",
+   "lat": -23.265,
+   "lon": -66.669,
+   "prof": 203.268,
+   "lugar": "101 km W of El Aguilar, Argentina",
+   "ref": "USGS",
+   "mag_max": 4.5,
    "agencias": {
+    "USGS": {
+     "mag": 4.5,
+     "tipo": "mb",
+     "prof": 203.268,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7fm"
+    },
     "EMSC": {
-     "mag": 4.7,
-     "tipo": "m",
-     "prof": 241.0,
+     "mag": 4.5,
+     "tipo": "mb",
+     "prof": 203.3,
      "url": null
     }
    }
