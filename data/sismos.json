@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-20T16:40:28.605826Z",
+ "actualizado": "2026-12-20T16:45:31.166277Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 241
+   "n": 249
   },
   "USGS": {
    "ok": true,
@@ -15,20 +15,50 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 316
+   "n": 317
   }
  },
  "eventos": [
   {
+   "id": "20261220163603_-24.09_-67.25",
+   "tiempo": "2026-12-20T16:36:03Z",
+   "lat": -24.086,
+   "lon": -67.254,
+   "prof": 214.0,
+   "lugar": "85 km al SE de Socaire",
+   "ref": "CSN",
+   "mag_max": 3.2,
+   "agencias": {
+    "CSN": {
+     "mag": 3.2,
+     "tipo": "Mlv",
+     "prof": 214.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398639.html"
+    },
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 214.2,
+     "url": null
+    }
+   }
+  },
+  {
    "id": "20261220160435_-21.21_-68.68",
    "tiempo": "2026-12-20T16:04:35Z",
    "lat": -21.21,
-   "lon": -68.68,
-   "prof": 115.9,
-   "lugar": "ANTOFAGASTA, CHILE",
-   "ref": "EMSC",
+   "lon": -68.683,
+   "prof": 116.0,
+   "lugar": "43 km al S de Mina Collahuasi",
+   "ref": "CSN",
    "mag_max": 2.8,
    "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 116.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398635.html"
+    },
     "EMSC": {
      "mag": 2.8,
      "tipo": "ml",
@@ -41,12 +71,18 @@
    "id": "20261220152843_-33.53_-71.88",
    "tiempo": "2026-12-20T15:28:43Z",
    "lat": -33.53,
-   "lon": -71.88,
-   "prof": 20.6,
-   "lugar": "OFFSHORE VALPARAISO, CHILE",
-   "ref": "EMSC",
+   "lon": -71.879,
+   "prof": 21.0,
+   "lugar": "21 km al O de El Tabo",
+   "ref": "CSN",
    "mag_max": 2.6,
    "agencias": {
+    "CSN": {
+     "mag": 2.6,
+     "tipo": "Mlv",
+     "prof": 21.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398631.html"
+    },
     "EMSC": {
      "mag": 2.6,
      "tipo": "ml",
@@ -58,13 +94,19 @@
   {
    "id": "20261220152505_-24.61_-69.61",
    "tiempo": "2026-12-20T15:25:05Z",
-   "lat": -24.61,
-   "lon": -69.61,
-   "prof": 107.2,
-   "lugar": "ANTOFAGASTA, CHILE",
-   "ref": "EMSC",
+   "lat": -24.608,
+   "lon": -69.605,
+   "prof": 107.0,
+   "lugar": "67 km al SO de Mina La Escondida",
+   "ref": "CSN",
    "mag_max": 2.8,
    "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 107.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398629.html"
+    },
     "EMSC": {
      "mag": 2.8,
      "tipo": "ml",
@@ -76,13 +118,19 @@
   {
    "id": "20261220151755_-24.04_-67.52",
    "tiempo": "2026-12-20T15:17:55Z",
-   "lat": -24.04,
-   "lon": -67.52,
-   "prof": 202.9,
-   "lugar": "ANTOFAGASTA, CHILE",
-   "ref": "EMSC",
+   "lat": -24.043,
+   "lon": -67.516,
+   "prof": 203.0,
+   "lugar": "63 km al SE de Socaire",
+   "ref": "CSN",
    "mag_max": 3.0,
    "agencias": {
+    "CSN": {
+     "mag": 3.0,
+     "tipo": "Mlv",
+     "prof": 203.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398628.html"
+    },
     "EMSC": {
      "mag": 3.0,
      "tipo": "ml",
@@ -94,13 +142,19 @@
   {
    "id": "20261220151220_-33.51_-71.85",
    "tiempo": "2026-12-20T15:12:20Z",
-   "lat": -33.51,
-   "lon": -71.85,
-   "prof": 22.7,
-   "lugar": "OFFSHORE VALPARAISO, CHILE",
-   "ref": "EMSC",
+   "lat": -33.505,
+   "lon": -71.848,
+   "prof": 23.0,
+   "lugar": "18 km al O de El Tabo",
+   "ref": "CSN",
    "mag_max": 2.8,
    "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 23.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398626.html"
+    },
     "EMSC": {
      "mag": 2.8,
      "tipo": "ml",
@@ -112,18 +166,42 @@
   {
    "id": "20261220145508_-22.74_-67.97",
    "tiempo": "2026-12-20T14:55:08Z",
-   "lat": -22.74,
-   "lon": -67.97,
-   "prof": 185.6,
-   "lugar": "ANTOFAGASTA, CHILE",
-   "ref": "EMSC",
+   "lat": -22.743,
+   "lon": -67.974,
+   "prof": 186.0,
+   "lugar": "30 km al NE de San Pedro de Atacama",
+   "ref": "CSN",
    "mag_max": 3.7,
    "agencias": {
+    "CSN": {
+     "mag": 3.6,
+     "tipo": "Mlv",
+     "prof": 186.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398624.html"
+    },
     "EMSC": {
      "mag": 3.7,
      "tipo": "m",
      "prof": 185.6,
      "url": null
+    }
+   }
+  },
+  {
+   "id": "20261220144106_-23.03_-67.27",
+   "tiempo": "2026-12-20T14:41:06Z",
+   "lat": -23.03,
+   "lon": -67.27,
+   "prof": 248.0,
+   "lugar": "89 km al NE de Socaire",
+   "ref": "CSN",
+   "mag_max": 4.6,
+   "agencias": {
+    "CSN": {
+     "mag": 4.6,
+     "tipo": "Mlv",
+     "prof": 248.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398622.html"
     }
    }
   },
