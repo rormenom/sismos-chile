@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T23:25:23.597880Z",
+ "actualizado": "2026-12-20T23:30:50.755699Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "USGS": {
    "ok": true,
-   "n": 11
+   "n": 12
   },
   "GFZ": {
    "ok": true,
@@ -122,19 +122,25 @@
    }
   },
   {
-   "id": "20261220204228_-21.21_-67.36",
-   "tiempo": "2026-12-20T20:42:28Z",
-   "lat": -21.21,
-   "lon": -67.36,
-   "prof": 167.5,
-   "lugar": "POTOSI, BOLIVIA",
-   "ref": "EMSC",
-   "mag_max": 4.0,
+   "id": "20261220204227_-21.25_-67.34",
+   "tiempo": "2026-12-20T20:42:27.499000Z",
+   "lat": -21.246,
+   "lon": -67.341,
+   "prof": 188.006,
+   "lugar": "94 km E of Ollagüe, Chile",
+   "ref": "USGS",
+   "mag_max": 4.3,
    "agencias": {
+    "USGS": {
+     "mag": 4.3,
+     "tipo": "mb",
+     "prof": 188.006,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7h9"
+    },
     "EMSC": {
      "mag": 4.0,
      "tipo": "m",
-     "prof": 167.5,
+     "prof": 188.0,
      "url": null
     }
    }
