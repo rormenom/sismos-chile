@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-20T02:20:46.445181Z",
+ "actualizado": "2026-12-20T02:25:21.752364Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 248
+   "n": 249
   },
   "USGS": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261220021719_-18.19_-70.42",
+   "tiempo": "2026-12-20T02:17:19Z",
+   "lat": -18.189,
+   "lon": -70.415,
+   "prof": 70.0,
+   "lugar": "25 km al SO de Tacna",
+   "ref": "CSN",
+   "mag_max": 2.8,
+   "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 70.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398540.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 70.3,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261220021301_-23.67_-68.14",
    "tiempo": "2026-12-20T02:13:01Z",
@@ -7407,24 +7431,6 @@
      "mag": 3.1,
      "tipo": "ml",
      "prof": 212.6,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261213022419_-31.84_-69.81",
-   "tiempo": "2026-12-13T02:24:19Z",
-   "lat": -31.845,
-   "lon": -69.806,
-   "prof": 104.0,
-   "lugar": "SAN JUAN, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 2.5,
-   "agencias": {
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "m",
-     "prof": 104.0,
      "url": null
     }
    }
