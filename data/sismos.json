@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-20T19:50:34.905838Z",
+ "actualizado": "2026-12-20T19:55:23.341132Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 250
+   "n": 254
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 320
+   "n": 321
   }
  },
  "eventos": [
@@ -38,15 +38,45 @@
    }
   },
   {
-   "id": "20261220191443_-33.84_-71.02",
-   "tiempo": "2026-12-20T19:14:43Z",
-   "lat": -33.84,
-   "lon": -71.02,
-   "prof": 78.3,
-   "lugar": "REGION METROPOLITANA, CHILE",
-   "ref": "EMSC",
+   "id": "20261220193955_-24.68_-68.77",
+   "tiempo": "2026-12-20T19:39:55Z",
+   "lat": -24.684,
+   "lon": -68.771,
+   "prof": 103.0,
+   "lugar": "54 km al SE de Mina La Escondida",
+   "ref": "CSN",
    "mag_max": 2.7,
    "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 103.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398671.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 103.5,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261220191443_-33.84_-71.02",
+   "tiempo": "2026-12-20T19:14:43Z",
+   "lat": -33.841,
+   "lon": -71.017,
+   "prof": 78.0,
+   "lugar": "25 km al SE de Melipilla",
+   "ref": "CSN",
+   "mag_max": 2.7,
+   "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 78.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398669.html"
+    },
     "EMSC": {
      "mag": 2.7,
      "tipo": "ml",
@@ -56,15 +86,39 @@
    }
   },
   {
+   "id": "20261220191349_-37.18_-71.42",
+   "tiempo": "2026-12-20T19:13:49Z",
+   "lat": -37.18,
+   "lon": -71.415,
+   "prof": 120.0,
+   "lugar": "28 km al NE de Antuco",
+   "ref": "CSN",
+   "mag_max": 3.3,
+   "agencias": {
+    "CSN": {
+     "mag": 3.3,
+     "tipo": "Mlv",
+     "prof": 120.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398668.html"
+    }
+   }
+  },
+  {
    "id": "20261220184414_-31.17_-71.29",
    "tiempo": "2026-12-20T18:44:14Z",
-   "lat": -31.17,
-   "lon": -71.29,
-   "prof": 63.8,
-   "lugar": "COQUIMBO, CHILE",
-   "ref": "EMSC",
+   "lat": -31.167,
+   "lon": -71.287,
+   "prof": 64.0,
+   "lugar": "27 km al O de Combarbalá",
+   "ref": "CSN",
    "mag_max": 3.1,
    "agencias": {
+    "CSN": {
+     "mag": 3.1,
+     "tipo": "Mlv",
+     "prof": 64.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398664.html"
+    },
     "EMSC": {
      "mag": 3.1,
      "tipo": "ml",
