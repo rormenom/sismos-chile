@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T01:25:25.079657Z",
+ "actualizado": "2026-12-20T01:30:36.123677Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -19,6 +19,24 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261220011952_-28.71_-67.11",
+   "tiempo": "2026-12-20T01:19:52Z",
+   "lat": -28.71,
+   "lon": -67.11,
+   "prof": 10.0,
+   "lugar": "LA RIOJA, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.9,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "m",
+     "prof": 10.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261220004743_-32.99_-70.31",
    "tiempo": "2026-12-20T00:47:43Z",
@@ -7419,24 +7437,6 @@
      "mag": 2.9,
      "tipo": "ml",
      "prof": 30.8,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261213012632_-31.49_-69.45",
-   "tiempo": "2026-12-13T01:26:32Z",
-   "lat": -31.49,
-   "lon": -69.45,
-   "prof": 105.0,
-   "lugar": "SAN JUAN, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 2.5,
-   "agencias": {
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "m",
-     "prof": 105.0,
      "url": null
     }
    }
