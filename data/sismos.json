@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-20T09:40:29.244327Z",
+ "actualizado": "2026-12-20T09:45:23.810393Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 244
+   "n": 245
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 314
+   "n": 315
   }
  },
  "eventos": [
+  {
+   "id": "20261220093849_-28.20_-71.34",
+   "tiempo": "2026-12-20T09:38:49Z",
+   "lat": -28.204,
+   "lon": -71.34,
+   "prof": 20.0,
+   "lugar": "23 km al SO de Carrizal Bajo",
+   "ref": "CSN",
+   "mag_max": 3.8,
+   "agencias": {
+    "CSN": {
+     "mag": 3.8,
+     "tipo": "Mlv",
+     "prof": 20.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398594.html"
+    },
+    "EMSC": {
+     "mag": 3.8,
+     "tipo": "ml",
+     "prof": 19.6,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261220065210_-21.13_-69.01",
    "tiempo": "2026-12-20T06:52:10Z",
