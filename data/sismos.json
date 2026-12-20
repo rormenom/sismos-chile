@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T10:00:51.997269Z",
+ "actualizado": "2026-12-20T10:06:07.619778Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "GFZ": {
    "ok": false,
-   "error": "HTTP Error 502: Bad Gateway"
+   "error": "<urlopen error timed out>"
   },
   "EMSC": {
    "ok": true,
