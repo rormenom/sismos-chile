@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T17:05:33.099986Z",
+ "actualizado": "2026-12-21T17:11:11.714547Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -10,8 +10,8 @@
    "n": 13
   },
   "GFZ": {
-   "ok": true,
-   "n": 11
+   "ok": false,
+   "error": "<urlopen error timed out>"
   },
   "EMSC": {
    "ok": true,
@@ -20,25 +20,25 @@
  },
  "eventos": [
   {
-   "id": "20261221170050_-20.89_-69.25",
-   "tiempo": "2026-12-21T17:00:50Z",
-   "lat": -20.89,
-   "lon": -69.25,
-   "prof": 107.0,
-   "lugar": "45 km al S de Pica",
+   "id": "20261221170049_-20.90_-69.25",
+   "tiempo": "2026-12-21T17:00:49Z",
+   "lat": -20.903,
+   "lon": -69.253,
+   "prof": 112.0,
+   "lugar": "47 km al S de Pica",
    "ref": "CSN",
    "mag_max": 3.4,
    "agencias": {
     "CSN": {
      "mag": 3.4,
      "tipo": "Mlv",
-     "prof": 107.0,
+     "prof": 112.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398839.html"
     },
     "EMSC": {
      "mag": 3.4,
      "tipo": "ml",
-     "prof": 106.5,
+     "prof": 112.4,
      "url": null
     }
    }
@@ -809,12 +809,6 @@
      "prof": 10.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398744.html"
     },
-    "GFZ": {
-     "mag": 3.9,
-     "tipo": "MLv",
-     "prof": 10.0,
-     "url": null
-    },
     "EMSC": {
      "mag": 4.0,
      "tipo": "ml",
@@ -1162,12 +1156,6 @@
      "tipo": "mb",
      "prof": 188.006,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7h9"
-    },
-    "GFZ": {
-     "mag": 4.2,
-     "tipo": "mb",
-     "prof": 192.6,
-     "url": null
     },
     "EMSC": {
      "mag": 4.3,
@@ -1559,12 +1547,6 @@
      "prof": 203.268,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7fm"
     },
-    "GFZ": {
-     "mag": 4.5,
-     "tipo": "mb",
-     "prof": 194.5,
-     "url": null
-    },
     "EMSC": {
      "mag": 4.5,
      "tipo": "mb",
@@ -1846,12 +1828,6 @@
      "tipo": "mb",
      "prof": 207.296,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7d6"
-    },
-    "GFZ": {
-     "mag": 3.8,
-     "tipo": "MLv",
-     "prof": 206.7,
-     "url": null
     },
     "EMSC": {
      "mag": 3.8,
@@ -2481,19 +2457,13 @@
    "prof": 37.0,
    "lugar": "14 km al SO de Pichidangui",
    "ref": "CSN",
-   "mag_max": 3.8,
+   "mag_max": 3.7,
    "agencias": {
     "CSN": {
      "mag": 3.7,
      "tipo": "Mlv",
      "prof": 37.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398437.html"
-    },
-    "GFZ": {
-     "mag": 3.8,
-     "tipo": "ML",
-     "prof": 10.0,
-     "url": null
     },
     "EMSC": {
      "mag": 3.7,
@@ -2572,12 +2542,6 @@
      "tipo": "mb",
      "prof": 35.453,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ad"
-    },
-    "GFZ": {
-     "mag": 4.2,
-     "tipo": "ML",
-     "prof": 10.0,
-     "url": null
     },
     "EMSC": {
      "mag": 4.2,
@@ -3185,12 +3149,6 @@
      "prof": 202.816,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76t"
     },
-    "GFZ": {
-     "mag": 4.7,
-     "tipo": "Mw",
-     "prof": 199.5,
-     "url": null
-    },
     "EMSC": {
      "mag": 5.1,
      "tipo": "mb",
@@ -3496,12 +3454,6 @@
      "tipo": "Mlv",
      "prof": 218.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398263.html"
-    },
-    "GFZ": {
-     "mag": 4.0,
-     "tipo": "mb",
-     "prof": 203.9,
-     "url": null
     }
    }
   },
@@ -3778,12 +3730,6 @@
      "tipo": "mb",
      "prof": 119.581,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71v"
-    },
-    "GFZ": {
-     "mag": 4.3,
-     "tipo": "Mw",
-     "prof": 125.9,
-     "url": null
     },
     "EMSC": {
      "mag": 4.5,
@@ -4227,24 +4173,6 @@
      "mag": 4.2,
      "tipo": "mb",
      "prof": 219.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261217232003_-22.87_-67.06",
-   "tiempo": "2026-12-17T23:20:03.430000Z",
-   "lat": -22.874,
-   "lon": -67.059,
-   "prof": 238.2,
-   "lugar": "Chile-Bolivia Border Region",
-   "ref": "GFZ",
-   "mag_max": 4.22,
-   "agencias": {
-    "GFZ": {
-     "mag": 4.2,
-     "tipo": "MLv",
-     "prof": 238.2,
      "url": null
     }
    }
@@ -7462,12 +7390,6 @@
      "tipo": "mb",
      "prof": 235.282,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a6"
-    },
-    "GFZ": {
-     "mag": 4.3,
-     "tipo": "mb",
-     "prof": 225.3,
-     "url": null
     },
     "EMSC": {
      "mag": 4.6,
