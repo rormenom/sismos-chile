@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-21T00:45:26.371443Z",
+ "actualizado": "2026-12-21T00:50:25.478144Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 253
+   "n": 252
   },
   "USGS": {
    "ok": true,
@@ -19,6 +19,24 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261221004255_-22.34_-69.26",
+   "tiempo": "2026-12-21T00:42:55Z",
+   "lat": -22.34,
+   "lon": -69.26,
+   "prof": 88.9,
+   "lugar": "ANTOFAGASTA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 2.9,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 88.9,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261221002308_-21.56_-68.53",
    "tiempo": "2026-12-21T00:23:08Z",
@@ -7575,30 +7593,6 @@
      "mag": 3.4,
      "tipo": "ml",
      "prof": 33.4,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261214004555_-38.08_-75.16",
-   "tiempo": "2026-12-14T00:45:55Z",
-   "lat": -38.081,
-   "lon": -75.159,
-   "prof": 24.0,
-   "lugar": "142 km al O de Lebu",
-   "ref": "CSN",
-   "mag_max": 3.3,
-   "agencias": {
-    "CSN": {
-     "mag": 3.3,
-     "tipo": "Mlv",
-     "prof": 24.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397543.html"
-    },
-    "EMSC": {
-     "mag": 3.3,
-     "tipo": "ml",
-     "prof": 23.6,
      "url": null
     }
    }
