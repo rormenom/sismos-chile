@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-21T05:45:26.451431Z",
+ "actualizado": "2026-12-21T05:50:25.900708Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 251
+   "n": 250
   },
   "USGS": {
    "ok": true,
@@ -33,6 +33,24 @@
      "mag": 2.5,
      "tipo": "m",
      "prof": 76.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261221045114_-23.59_-67.20",
+   "tiempo": "2026-12-21T04:51:14Z",
+   "lat": -23.59,
+   "lon": -67.2,
+   "prof": 219.3,
+   "lugar": "JUJUY, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.8,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 219.3,
      "url": null
     }
    }
@@ -7485,30 +7503,6 @@
      "mag": 3.5,
      "tipo": "ml",
      "prof": 32.3,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261214054807_-30.27_-71.91",
-   "tiempo": "2026-12-14T05:48:07Z",
-   "lat": -30.267,
-   "lon": -71.906,
-   "prof": 17.0,
-   "lugar": "39 km al O de Tongoy",
-   "ref": "CSN",
-   "mag_max": 2.8,
-   "agencias": {
-    "CSN": {
-     "mag": 2.8,
-     "tipo": "Mlv",
-     "prof": 17.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397568.html"
-    },
-    "EMSC": {
-     "mag": 2.8,
-     "tipo": "ml",
-     "prof": 16.6,
      "url": null
     }
    }
