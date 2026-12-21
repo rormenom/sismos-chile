@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-21T10:05:34.136296Z",
+ "actualizado": "2026-12-21T10:10:30.940497Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 262
+   "n": 263
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 329
+   "n": 330
   }
  },
  "eventos": [
+  {
+   "id": "20261221095436_-28.32_-71.24",
+   "tiempo": "2026-12-21T09:54:36Z",
+   "lat": -28.316,
+   "lon": -71.236,
+   "prof": 30.0,
+   "lugar": "17 km al N de Huasco",
+   "ref": "CSN",
+   "mag_max": 2.5,
+   "agencias": {
+    "CSN": {
+     "mag": 2.5,
+     "tipo": "Mlv",
+     "prof": 30.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398769.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 30.1,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261221093912_-19.96_-69.06",
    "tiempo": "2026-12-21T09:39:12Z",
