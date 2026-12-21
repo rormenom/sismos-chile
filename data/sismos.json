@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-21T09:50:38.500573Z",
+ "actualizado": "2026-12-21T09:55:26.060453Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 260
+   "n": 262
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,58 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 327
+   "n": 329
   }
  },
  "eventos": [
+  {
+   "id": "20261221093912_-19.96_-69.06",
+   "tiempo": "2026-12-21T09:39:12Z",
+   "lat": -19.961,
+   "lon": -69.057,
+   "prof": 104.0,
+   "lugar": "65 km al NE de Pica",
+   "ref": "CSN",
+   "mag_max": 3.0,
+   "agencias": {
+    "CSN": {
+     "mag": 3.0,
+     "tipo": "Mlv",
+     "prof": 104.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398768.html"
+    },
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "ml",
+     "prof": 104.3,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261221093646_-21.04_-67.58",
+   "tiempo": "2026-12-21T09:36:46Z",
+   "lat": -21.043,
+   "lon": -67.581,
+   "prof": 208.0,
+   "lugar": "73 km al E de Ollagüe",
+   "ref": "CSN",
+   "mag_max": 2.9,
+   "agencias": {
+    "CSN": {
+     "mag": 2.9,
+     "tipo": "Mlv",
+     "prof": 208.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398767.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 207.7,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261221085816_-24.01_-67.35",
    "tiempo": "2026-12-21T08:58:16Z",
