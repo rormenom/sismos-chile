@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-21T22:10:36.549611Z",
+ "actualizado": "2026-12-21T22:15:43.621816Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 273
+   "n": 274
   },
   "USGS": {
    "ok": true,
@@ -20,19 +20,25 @@
  },
  "eventos": [
   {
-   "id": "20261221220702_-38.29_-73.82",
-   "tiempo": "2026-12-21T22:07:02Z",
-   "lat": -38.29,
-   "lon": -73.82,
-   "prof": 33.4,
-   "lugar": "OFFSHORE BIO-BIO, CHILE",
-   "ref": "EMSC",
-   "mag_max": 3.6,
+   "id": "20261221220700_-38.20_-73.81",
+   "tiempo": "2026-12-21T22:07:00Z",
+   "lat": -38.197,
+   "lon": -73.815,
+   "prof": 30.0,
+   "lugar": "32 km al NO de Tirúa",
+   "ref": "CSN",
+   "mag_max": 3.5,
    "agencias": {
+    "CSN": {
+     "mag": 3.5,
+     "tipo": "Mlv",
+     "prof": 30.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398880.html"
+    },
     "EMSC": {
-     "mag": 3.6,
+     "mag": 3.5,
      "tipo": "ml",
-     "prof": 33.4,
+     "prof": 29.8,
      "url": null
     }
    }
