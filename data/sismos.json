@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-21T11:25:26.999825Z",
+ "actualizado": "2026-12-21T11:30:30.865193Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 267
+   "n": 268
   },
   "USGS": {
    "ok": true,
@@ -22,13 +22,19 @@
   {
    "id": "20261221110932_-31.15_-72.55",
    "tiempo": "2026-12-21T11:09:32Z",
-   "lat": -31.15,
-   "lon": -72.55,
-   "prof": 27.4,
-   "lugar": "OFFSHORE COQUIMBO, CHILE",
-   "ref": "EMSC",
+   "lat": -31.152,
+   "lon": -72.551,
+   "prof": 27.0,
+   "lugar": "99 km al SO de Parque Fray Jorge",
+   "ref": "CSN",
    "mag_max": 2.9,
    "agencias": {
+    "CSN": {
+     "mag": 2.9,
+     "tipo": "Mlv",
+     "prof": 27.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398780.html"
+    },
     "EMSC": {
      "mag": 2.9,
      "tipo": "ml",
