@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T16:35:26.831115Z",
+ "actualizado": "2026-12-21T16:40:30.663583Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 341
+   "n": 340
   }
  },
  "eventos": [
@@ -36,7 +36,7 @@
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398831.html"
     },
     "EMSC": {
-     "mag": 3.2,
+     "mag": 2.9,
      "tipo": "ml",
      "prof": 227.5,
      "url": null
@@ -8007,24 +8007,6 @@
      "mag": 2.9,
      "tipo": "ml",
      "prof": 118.5,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261214163657_-31.74_-69.05",
-   "tiempo": "2026-12-14T16:36:57Z",
-   "lat": -31.74,
-   "lon": -69.05,
-   "prof": 95.0,
-   "lugar": "SAN JUAN, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 2.6,
-   "agencias": {
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "m",
-     "prof": 95.0,
      "url": null
     }
    }
