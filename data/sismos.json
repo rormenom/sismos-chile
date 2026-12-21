@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-21T12:35:28.448820Z",
+ "actualizado": "2026-12-21T12:40:25.740302Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 270
+   "n": 273
   },
   "USGS": {
    "ok": true,
@@ -15,24 +15,54 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 340
+   "n": 341
   }
  },
  "eventos": [
   {
-   "id": "20261221123057_-39.01_-73.47",
-   "tiempo": "2026-12-21T12:30:57Z",
-   "lat": -39.01,
-   "lon": -73.47,
-   "prof": 23.7,
-   "lugar": "OFFSHORE ARAUCANIA, CHILE",
-   "ref": "EMSC",
-   "mag_max": 4.0,
+   "id": "20261221123457_-38.91_-73.61",
+   "tiempo": "2026-12-21T12:34:57Z",
+   "lat": -38.912,
+   "lon": -73.612,
+   "prof": 24.0,
+   "lugar": "49 km al NO de Toltén",
+   "ref": "CSN",
+   "mag_max": 4.1,
    "agencias": {
+    "CSN": {
+     "mag": 4.1,
+     "tipo": "Mlv",
+     "prof": 24.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398796.html"
+    },
     "EMSC": {
-     "mag": 4.0,
+     "mag": 4.1,
      "tipo": "ml",
-     "prof": 23.7,
+     "prof": 24.1,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261221123057_-38.99_-73.47",
+   "tiempo": "2026-12-21T12:30:57Z",
+   "lat": -38.993,
+   "lon": -73.474,
+   "prof": 26.0,
+   "lugar": "34 km al NO de Toltén",
+   "ref": "CSN",
+   "mag_max": 3.9,
+   "agencias": {
+    "CSN": {
+     "mag": 3.9,
+     "tipo": "Mlv",
+     "prof": 26.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398794.html"
+    },
+    "EMSC": {
+     "mag": 3.9,
+     "tipo": "ml",
+     "prof": 26.4,
      "url": null
     }
    }
@@ -40,13 +70,19 @@
   {
    "id": "20261221122812_-23.08_-67.29",
    "tiempo": "2026-12-21T12:28:12Z",
-   "lat": -23.08,
-   "lon": -67.29,
-   "prof": 267.9,
-   "lugar": "ANTOFAGASTA, CHILE",
-   "ref": "EMSC",
+   "lat": -23.082,
+   "lon": -67.286,
+   "prof": 268.0,
+   "lugar": "84 km al NE de Socaire",
+   "ref": "CSN",
    "mag_max": 3.6,
    "agencias": {
+    "CSN": {
+     "mag": 3.6,
+     "tipo": "Mlv",
+     "prof": 268.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398791.html"
+    },
     "EMSC": {
      "mag": 3.6,
      "tipo": "ml",
