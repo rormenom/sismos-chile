@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T15:35:29.805654Z",
+ "actualizado": "2026-12-21T15:40:46.573132Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "USGS": {
    "ok": true,
-   "n": 11
+   "n": 12
   },
   "GFZ": {
    "ok": true,
@@ -51,7 +51,7 @@
    "prof": 29.0,
    "lugar": "44 km al O de Lebu",
    "ref": "CSN",
-   "mag_max": 4.6,
+   "mag_max": 4.5,
    "agencias": {
     "CSN": {
      "mag": 4.5,
@@ -59,9 +59,15 @@
      "prof": 29.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398805.html"
     },
+    "USGS": {
+     "mag": 4.2,
+     "tipo": "mb",
+     "prof": 10,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lu"
+    },
     "EMSC": {
-     "mag": 4.6,
-     "tipo": "ml",
+     "mag": 4.2,
+     "tipo": "mb",
      "prof": 10.0,
      "url": null
     }
