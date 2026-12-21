@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-21T07:40:43.077876Z",
+ "actualizado": "2026-12-21T07:45:35.218463Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 256
+   "n": 255
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 326
+   "n": 325
   }
  },
  "eventos": [
@@ -7611,30 +7611,6 @@
      "mag": 2.5,
      "tipo": "m",
      "prof": 6.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261214074415_-32.24_-71.70",
-   "tiempo": "2026-12-14T07:44:15Z",
-   "lat": -32.242,
-   "lon": -71.705,
-   "prof": 32.0,
-   "lugar": "20 km al SO de Pichidangui",
-   "ref": "CSN",
-   "mag_max": 3.9,
-   "agencias": {
-    "CSN": {
-     "mag": 3.9,
-     "tipo": "Mlv",
-     "prof": 32.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397581.html"
-    },
-    "EMSC": {
-     "mag": 3.5,
-     "tipo": "ml",
-     "prof": 32.3,
      "url": null
     }
    }
