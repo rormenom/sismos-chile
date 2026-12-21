@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-21T20:50:28.684525Z",
+ "actualizado": "2026-12-21T20:55:24.643707Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 276
+   "n": 275
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 341
+   "n": 340
   }
  },
  "eventos": [
@@ -8019,30 +8019,6 @@
      "mag": 2.8,
      "tipo": "ml",
      "prof": 41.9,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261214205502_-30.23_-71.58",
-   "tiempo": "2026-12-14T20:55:02Z",
-   "lat": -30.232,
-   "lon": -71.582,
-   "prof": 37.0,
-   "lugar": "9 km al O de Tongoy",
-   "ref": "CSN",
-   "mag_max": 3.6,
-   "agencias": {
-    "CSN": {
-     "mag": 3.6,
-     "tipo": "Mlv",
-     "prof": 37.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397653.html"
-    },
-    "EMSC": {
-     "mag": 3.6,
-     "tipo": "ml",
-     "prof": 37.0,
      "url": null
     }
    }
