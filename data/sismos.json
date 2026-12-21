@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-21T10:20:29.683820Z",
+ "actualizado": "2026-12-21T10:25:28.635431Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 263
+   "n": 264
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 330
+   "n": 331
   }
  },
  "eventos": [
+  {
+   "id": "20261221101651_-36.71_-72.50",
+   "tiempo": "2026-12-21T10:16:51Z",
+   "lat": -36.711,
+   "lon": -72.505,
+   "prof": 58.0,
+   "lugar": "37 km al N de Cabrero",
+   "ref": "CSN",
+   "mag_max": 3.6,
+   "agencias": {
+    "CSN": {
+     "mag": 3.6,
+     "tipo": "Mlv",
+     "prof": 58.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398774.html"
+    },
+    "EMSC": {
+     "mag": 3.6,
+     "tipo": "ml",
+     "prof": 57.7,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261221095436_-28.32_-71.24",
    "tiempo": "2026-12-21T09:54:36Z",
