@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T12:45:28.869139Z",
+ "actualizado": "2026-12-21T12:50:23.784266Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -111,6 +111,30 @@
      "mag": 3.6,
      "tipo": "ml",
      "prof": 267.9,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261221122628_-22.96_-68.55",
+   "tiempo": "2026-12-21T12:26:28Z",
+   "lat": -22.956,
+   "lon": -68.545,
+   "prof": 103.0,
+   "lugar": "36 km al O de San Pedro de Atacama",
+   "ref": "CSN",
+   "mag_max": 2.7,
+   "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 103.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398789.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 102.9,
      "url": null
     }
    }
@@ -8007,30 +8031,6 @@
      "mag": 2.5,
      "tipo": "m",
      "prof": 104.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261214124700_-28.20_-70.72",
-   "tiempo": "2026-12-14T12:47:00Z",
-   "lat": -28.204,
-   "lon": -70.725,
-   "prof": 63.0,
-   "lugar": "41 km al N de Vallenar",
-   "ref": "CSN",
-   "mag_max": 3.2,
-   "agencias": {
-    "CSN": {
-     "mag": 3.2,
-     "tipo": "Mlv",
-     "prof": 63.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397595.html"
-    },
-    "EMSC": {
-     "mag": 3.2,
-     "tipo": "ml",
-     "prof": 63.2,
      "url": null
     }
    }
