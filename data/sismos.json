@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-22T05:40:30.117527Z",
+ "actualizado": "2026-12-22T05:45:27.728287Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 280
+   "n": 278
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 346
+   "n": 345
   }
  },
  "eventos": [
@@ -8122,47 +8122,17 @@
   {
    "id": "20261215054522_-32.86_-71.71",
    "tiempo": "2026-12-15T05:45:22Z",
-   "lat": -32.857,
-   "lon": -71.713,
-   "prof": 28.0,
-   "lugar": "20 km al SO de Quintero",
-   "ref": "CSN",
+   "lat": -32.86,
+   "lon": -71.71,
+   "prof": 28.4,
+   "lugar": "OFFSHORE VALPARAISO, CHILE",
+   "ref": "EMSC",
    "mag_max": 2.5,
    "agencias": {
-    "CSN": {
-     "mag": 2.5,
-     "tipo": "Mlv",
-     "prof": 28.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397708.html"
-    },
     "EMSC": {
      "mag": 2.5,
      "tipo": "ml",
      "prof": 28.4,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261215054145_-21.59_-69.55",
-   "tiempo": "2026-12-15T05:41:45Z",
-   "lat": -21.592,
-   "lon": -69.546,
-   "prof": 18.0,
-   "lugar": "7 km al N de Quillagua",
-   "ref": "CSN",
-   "mag_max": 3.1,
-   "agencias": {
-    "CSN": {
-     "mag": 3.1,
-     "tipo": "Mlv",
-     "prof": 18.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397707.html"
-    },
-    "EMSC": {
-     "mag": 3.1,
-     "tipo": "ml",
-     "prof": 17.8,
      "url": null
     }
    }
