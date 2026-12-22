@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-22T04:10:55.819885Z",
+ "actualizado": "2026-12-22T04:15:34.827012Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 281
+   "n": 282
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 347
+   "n": 348
   }
  },
  "eventos": [
+  {
+   "id": "20261222040608_-32.97_-70.37",
+   "tiempo": "2026-12-22T04:06:08Z",
+   "lat": -32.967,
+   "lon": -70.372,
+   "prof": 97.0,
+   "lugar": "26 km al SE de Los Andes",
+   "ref": "CSN",
+   "mag_max": 2.9,
+   "agencias": {
+    "CSN": {
+     "mag": 2.9,
+     "tipo": "Mlv",
+     "prof": 97.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398920.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 97.3,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261222034027_-30.88_-71.61",
    "tiempo": "2026-12-22T03:40:27Z",
