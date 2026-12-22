@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T08:35:25.550618Z",
+ "actualizado": "2026-12-22T08:40:25.517143Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -93,7 +93,7 @@
    "prof": 34.0,
    "lugar": "42 km al NO de Toltén",
    "ref": "CSN",
-   "mag_max": 4.97,
+   "mag_max": 4.9,
    "agencias": {
     "CSN": {
      "mag": 4.8,
@@ -108,9 +108,9 @@
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7uc"
     },
     "GFZ": {
-     "mag": 5.0,
-     "tipo": "M",
-     "prof": 10.0,
+     "mag": 4.7,
+     "tipo": "Mw",
+     "prof": 40.2,
      "url": null
     },
     "EMSC": {
