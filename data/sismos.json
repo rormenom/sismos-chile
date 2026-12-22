@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-22T06:00:32.763169Z",
+ "actualizado": "2026-12-22T06:05:29.359630Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 279
+   "n": 278
   },
   "USGS": {
    "ok": true,
@@ -15,36 +15,48 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 345
+   "n": 344
   }
  },
  "eventos": [
   {
-   "id": "20261222054249_-38.99_-73.48",
-   "tiempo": "2026-12-22T05:42:49Z",
-   "lat": -38.989,
-   "lon": -73.48,
-   "prof": 25.0,
-   "lugar": "34 km al NO de Toltén",
-   "ref": "CSN",
+   "id": "20261222054251_-38.96_-73.16",
+   "tiempo": "2026-12-22T05:42:51.690000Z",
+   "lat": -38.961,
+   "lon": -73.156,
+   "prof": 35.0,
+   "lugar": "ARAUCANIA, CHILE",
+   "ref": "EMSC",
    "mag_max": 5.0,
    "agencias": {
+    "EMSC": {
+     "mag": 5.0,
+     "tipo": "m",
+     "prof": 35.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261222054247_-38.95_-73.56",
+   "tiempo": "2026-12-22T05:42:47Z",
+   "lat": -38.952,
+   "lon": -73.559,
+   "prof": 34.0,
+   "lugar": "42 km al NO de Toltén",
+   "ref": "CSN",
+   "mag_max": 4.97,
+   "agencias": {
     "CSN": {
-     "mag": 4.7,
+     "mag": 4.8,
      "tipo": "Mw",
-     "prof": 25.0,
+     "prof": 34.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398928.html"
     },
     "GFZ": {
      "mag": 5.0,
      "tipo": "M",
      "prof": 10.0,
-     "url": null
-    },
-    "EMSC": {
-     "mag": 5.0,
-     "tipo": "m",
-     "prof": 35.0,
      "url": null
     }
    }
@@ -8121,30 +8133,6 @@
      "mag": 2.9,
      "tipo": "ml",
      "prof": 110.1,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261215060342_-30.08_-71.58",
-   "tiempo": "2026-12-15T06:03:42Z",
-   "lat": -30.079,
-   "lon": -71.578,
-   "prof": 20.0,
-   "lugar": "21 km al NO de Tongoy",
-   "ref": "CSN",
-   "mag_max": 2.6,
-   "agencias": {
-    "CSN": {
-     "mag": 2.6,
-     "tipo": "Mlv",
-     "prof": 20.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397711.html"
-    },
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "ml",
-     "prof": 20.4,
      "url": null
     }
    }
