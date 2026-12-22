@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-22T22:20:30.766159Z",
+ "actualizado": "2026-12-22T22:25:30.611461Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 266
+   "n": 267
   },
   "USGS": {
    "ok": true,
@@ -20,15 +20,45 @@
  },
  "eventos": [
   {
-   "id": "20261222221404_-20.87_-69.20",
+   "id": "20261222222013_-24.86_-70.12",
+   "tiempo": "2026-12-22T22:20:13Z",
+   "lat": -24.857,
+   "lon": -70.125,
+   "prof": 48.0,
+   "lugar": "38 km al NE de Paposo",
+   "ref": "CSN",
+   "mag_max": 2.8,
+   "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 48.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399038.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 48.2,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261222221404_-20.86_-69.20",
    "tiempo": "2026-12-22T22:14:04Z",
-   "lat": -20.87,
-   "lon": -69.2,
-   "prof": 109.6,
-   "lugar": "TARAPACA, CHILE",
-   "ref": "EMSC",
+   "lat": -20.865,
+   "lon": -69.197,
+   "prof": 110.0,
+   "lugar": "44 km al S de Pica",
+   "ref": "CSN",
    "mag_max": 2.9,
    "agencias": {
+    "CSN": {
+     "mag": 2.9,
+     "tipo": "Mlv",
+     "prof": 110.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399036.html"
+    },
     "EMSC": {
      "mag": 2.9,
      "tipo": "ml",
@@ -7815,30 +7845,6 @@
      "mag": 2.5,
      "tipo": "m",
      "prof": 8.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261215222251_-21.31_-70.43",
-   "tiempo": "2026-12-15T22:22:51Z",
-   "lat": -21.307,
-   "lon": -70.431,
-   "prof": 25.0,
-   "lugar": "60 km al SO de Patache",
-   "ref": "CSN",
-   "mag_max": 2.6,
-   "agencias": {
-    "CSN": {
-     "mag": 2.6,
-     "tipo": "Mlv",
-     "prof": 25.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397836.html"
-    },
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "ml",
-     "prof": 24.8,
      "url": null
     }
    }
