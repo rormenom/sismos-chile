@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-22T23:45:41.576296Z",
+ "actualizado": "2026-12-22T23:50:36.916843Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 269
+   "n": 270
   },
   "USGS": {
    "ok": true,
@@ -116,15 +116,21 @@
    }
   },
   {
-   "id": "20261222220955_-22.79_-70.37",
+   "id": "20261222220955_-22.79_-70.36",
    "tiempo": "2026-12-22T22:09:55Z",
-   "lat": -22.79,
-   "lon": -70.37,
+   "lat": -22.786,
+   "lon": -70.365,
    "prof": 20.0,
-   "lugar": "OFFSHORE ANTOFAGASTA, CHILE",
-   "ref": "EMSC",
+   "lugar": "36 km al N de Mejillones",
+   "ref": "CSN",
    "mag_max": 2.5,
    "agencias": {
+    "CSN": {
+     "mag": 2.5,
+     "tipo": "Mlv",
+     "prof": 20.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399034.html"
+    },
     "EMSC": {
      "mag": 2.5,
      "tipo": "ml",
