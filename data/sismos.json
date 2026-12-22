@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-22T06:40:29.986766Z",
+ "actualizado": "2026-12-22T06:45:31.406726Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 278
+   "n": 276
   },
   "USGS": {
    "ok": true,
-   "n": 15
+   "n": 14
   },
   "GFZ": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 344
+   "n": 342
   }
  },
  "eventos": [
@@ -39,6 +39,24 @@
      "mag": 4.0,
      "tipo": "ml",
      "prof": 247.3,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261222062406_-23.84_-66.86",
+   "tiempo": "2026-12-22T06:24:06.370000Z",
+   "lat": -23.84,
+   "lon": -66.86,
+   "prof": 206.0,
+   "lugar": "Jujuy Province, Argentina",
+   "ref": "GFZ",
+   "mag_max": 4.14,
+   "agencias": {
+    "GFZ": {
+     "mag": 4.1,
+     "tipo": "mb",
+     "prof": 206.0,
      "url": null
     }
    }
@@ -8055,78 +8073,6 @@
      "mag": 3.3,
      "tipo": "ml",
      "prof": 231.5,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261215064349_-22.90_-67.03",
-   "tiempo": "2026-12-15T06:43:49Z",
-   "lat": -22.899,
-   "lon": -67.025,
-   "prof": 256.0,
-   "lugar": "117 km al NE de Socaire",
-   "ref": "CSN",
-   "mag_max": 4.5,
-   "agencias": {
-    "CSN": {
-     "mag": 4.5,
-     "tipo": "Mlv",
-     "prof": 256.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397716.html"
-    }
-   }
-  },
-  {
-   "id": "20261215064348_-22.98_-66.61",
-   "tiempo": "2026-12-15T06:43:48.868000Z",
-   "lat": -22.982,
-   "lon": -66.608,
-   "prof": 235.282,
-   "lugar": "97 km WSW of Abra Pampa, Argentina",
-   "ref": "USGS",
-   "mag_max": 4.6,
-   "agencias": {
-    "USGS": {
-     "mag": 4.6,
-     "tipo": "mb",
-     "prof": 235.282,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a6"
-    },
-    "GFZ": {
-     "mag": 4.3,
-     "tipo": "mb",
-     "prof": 225.3,
-     "url": null
-    },
-    "EMSC": {
-     "mag": 4.6,
-     "tipo": "mb",
-     "prof": 223.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261215064147_-22.73_-68.70",
-   "tiempo": "2026-12-15T06:41:47Z",
-   "lat": -22.729,
-   "lon": -68.705,
-   "prof": 99.0,
-   "lugar": "37 km al SE de Calama",
-   "ref": "CSN",
-   "mag_max": 3.0,
-   "agencias": {
-    "CSN": {
-     "mag": 3.0,
-     "tipo": "Mlv",
-     "prof": 99.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397715.html"
-    },
-    "EMSC": {
-     "mag": 3.0,
-     "tipo": "ml",
-     "prof": 99.2,
      "url": null
     }
    }
