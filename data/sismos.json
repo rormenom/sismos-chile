@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T10:45:29.660976Z",
+ "actualizado": "2026-12-22T10:50:30.386508Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,10 +15,28 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 337
+   "n": 338
   }
  },
  "eventos": [
+  {
+   "id": "20261222070938_-34.18_-70.88",
+   "tiempo": "2026-12-22T07:09:38Z",
+   "lat": -34.18,
+   "lon": -70.88,
+   "prof": 84.8,
+   "lugar": "LIBERTADOR O'HIGGINS, CHILE",
+   "ref": "EMSC",
+   "mag_max": 2.8,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 84.8,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261222062407_-23.62_-67.21",
    "tiempo": "2026-12-22T06:24:07Z",
