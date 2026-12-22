@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-22T23:15:34.079215Z",
+ "actualizado": "2026-12-22T23:20:29.452091Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 267
+   "n": 268
   },
   "USGS": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261222231110_-21.86_-70.23",
+   "tiempo": "2026-12-22T23:11:10Z",
+   "lat": -21.858,
+   "lon": -70.231,
+   "prof": 35.0,
+   "lugar": "26 km al N de Tocopilla",
+   "ref": "CSN",
+   "mag_max": 2.5,
+   "agencias": {
+    "CSN": {
+     "mag": 2.5,
+     "tipo": "Mlv",
+     "prof": 35.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399039.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 34.6,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261222222013_-24.86_-70.12",
    "tiempo": "2026-12-22T22:20:13Z",
@@ -7827,24 +7851,6 @@
      "mag": 2.5,
      "tipo": "ml",
      "prof": 121.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261215231852_-37.50_-69.38",
-   "tiempo": "2026-12-15T23:18:52Z",
-   "lat": -37.498,
-   "lon": -69.38,
-   "prof": 8.0,
-   "lugar": "NEUQUEN, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 2.5,
-   "agencias": {
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "m",
-     "prof": 8.0,
      "url": null
     }
    }
