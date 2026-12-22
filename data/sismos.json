@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T21:10:25.120095Z",
+ "actualizado": "2026-12-22T21:15:26.079562Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -36,8 +36,8 @@
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399026.html"
     },
     "EMSC": {
-     "mag": 4.3,
-     "tipo": "ml",
+     "mag": 4.4,
+     "tipo": "mw",
      "prof": 30.0,
      "url": null
     }
