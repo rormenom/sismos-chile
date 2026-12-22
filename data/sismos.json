@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T16:30:33.902334Z",
+ "actualizado": "2026-12-22T16:35:30.255578Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 336
+   "n": 335
   }
  },
  "eventos": [
@@ -34,11 +34,29 @@
      "tipo": "Mlv",
      "prof": 226.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398981.html"
+    }
+   }
+  },
+  {
+   "id": "20261222160704_-24.18_-67.22",
+   "tiempo": "2026-12-22T16:07:04Z",
+   "lat": -24.177,
+   "lon": -67.217,
+   "prof": 239.0,
+   "lugar": "91 km al O de San Antonio de los Cobres",
+   "ref": "CSN",
+   "mag_max": 3.3,
+   "agencias": {
+    "CSN": {
+     "mag": 3.3,
+     "tipo": "Mlv",
+     "prof": 239.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398982.html"
     },
     "EMSC": {
-     "mag": 3.5,
+     "mag": 3.3,
      "tipo": "ml",
-     "prof": 225.6,
+     "prof": 239.3,
      "url": null
     }
    }
@@ -7905,30 +7923,6 @@
      "mag": 3.0,
      "tipo": "m",
      "prof": 202.8,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261215163208_-20.11_-69.20",
-   "tiempo": "2026-12-15T16:32:08Z",
-   "lat": -20.115,
-   "lon": -69.205,
-   "prof": 98.0,
-   "lugar": "44 km al N de Pica",
-   "ref": "CSN",
-   "mag_max": 2.6,
-   "agencias": {
-    "CSN": {
-     "mag": 2.6,
-     "tipo": "Mlv",
-     "prof": 98.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397785.html"
-    },
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "ml",
-     "prof": 98.4,
      "url": null
     }
    }
