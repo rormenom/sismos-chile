@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-22T05:45:27.728287Z",
+ "actualizado": "2026-12-22T05:50:29.904305Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 278
+   "n": 279
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,28 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 345
+   "n": 344
   }
  },
  "eventos": [
+  {
+   "id": "20261222054249_-38.91_-73.50",
+   "tiempo": "2026-12-22T05:42:49Z",
+   "lat": -38.911,
+   "lon": -73.502,
+   "prof": 25.0,
+   "lugar": "42 km al NO de Toltén",
+   "ref": "CSN",
+   "mag_max": 4.9,
+   "agencias": {
+    "CSN": {
+     "mag": 4.9,
+     "tipo": "Mlv",
+     "prof": 25.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398928.html"
+    }
+   }
+  },
   {
    "id": "20261222043941_-20.65_-69.50",
    "tiempo": "2026-12-22T04:39:41Z",
@@ -8115,24 +8133,6 @@
      "mag": 2.6,
      "tipo": "ml",
      "prof": 20.4,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261215054522_-32.86_-71.71",
-   "tiempo": "2026-12-15T05:45:22Z",
-   "lat": -32.86,
-   "lon": -71.71,
-   "prof": 28.4,
-   "lugar": "OFFSHORE VALPARAISO, CHILE",
-   "ref": "EMSC",
-   "mag_max": 2.5,
-   "agencias": {
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "ml",
-     "prof": 28.4,
      "url": null
     }
    }
