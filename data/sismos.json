@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-23T11:40:31.625066Z",
+ "actualizado": "2026-12-23T11:45:26.601305Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 268
+   "n": 267
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 330
+   "n": 329
   }
  },
  "eventos": [
@@ -7815,30 +7815,6 @@
      "mag": 3.4,
      "tipo": "ml",
      "prof": 237.8,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261216114123_-42.65_-74.22",
-   "tiempo": "2026-12-16T11:41:23Z",
-   "lat": -42.648,
-   "lon": -74.215,
-   "prof": 4.0,
-   "lugar": "41 km al O de Castro",
-   "ref": "CSN",
-   "mag_max": 3.3,
-   "agencias": {
-    "CSN": {
-     "mag": 3.3,
-     "tipo": "Mlv",
-     "prof": 4.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397912.html"
-    },
-    "EMSC": {
-     "mag": 3.3,
-     "tipo": "ml",
-     "prof": 4.1,
      "url": null
     }
    }
