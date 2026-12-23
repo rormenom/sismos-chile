@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-23T15:35:26.931801Z",
+ "actualizado": "2026-12-23T15:40:26.251898Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 273
+   "n": 274
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 332
+   "n": 333
   }
  },
  "eventos": [
+  {
+   "id": "20261223153246_-21.17_-69.05",
+   "tiempo": "2026-12-23T15:32:46Z",
+   "lat": -21.172,
+   "lon": -69.052,
+   "prof": 102.0,
+   "lugar": "56 km al SO de Mina Collahuasi",
+   "ref": "CSN",
+   "mag_max": 3.4,
+   "agencias": {
+    "CSN": {
+     "mag": 3.4,
+     "tipo": "Mlv",
+     "prof": 102.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399145.html"
+    },
+    "EMSC": {
+     "mag": 3.4,
+     "tipo": "ml",
+     "prof": 102.2,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261223151642_-23.89_-67.27",
    "tiempo": "2026-12-23T15:16:42Z",
@@ -140,25 +164,25 @@
    }
   },
   {
-   "id": "20261223144424_-26.55_-70.79",
-   "tiempo": "2026-12-23T14:44:24Z",
-   "lat": -26.555,
-   "lon": -70.792,
-   "prof": 46.0,
-   "lugar": "29 km al SO de Chañaral",
+   "id": "20261223144423_-26.54_-70.91",
+   "tiempo": "2026-12-23T14:44:23Z",
+   "lat": -26.538,
+   "lon": -70.912,
+   "prof": 34.0,
+   "lugar": "36 km al SO de Chañaral",
    "ref": "CSN",
    "mag_max": 3.7,
    "agencias": {
     "CSN": {
      "mag": 3.7,
      "tipo": "Mlv",
-     "prof": 46.0,
+     "prof": 34.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399134.html"
     },
     "EMSC": {
      "mag": 3.7,
      "tipo": "ml",
-     "prof": 46.3,
+     "prof": 34.0,
      "url": null
     }
    }
