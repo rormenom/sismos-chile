@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-23T21:00:33.323526Z",
+ "actualizado": "2026-12-23T21:05:28.053454Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 281
+   "n": 280
   },
   "USGS": {
    "ok": true,
@@ -15,30 +15,30 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 338
+   "n": 337
   }
  },
  "eventos": [
   {
-   "id": "20261223205558_-23.86_-69.01",
-   "tiempo": "2026-12-23T20:55:58Z",
+   "id": "20261223205559_-23.86_-69.03",
+   "tiempo": "2026-12-23T20:55:59Z",
    "lat": -23.863,
-   "lon": -69.014,
-   "prof": 91.0,
+   "lon": -69.029,
+   "prof": 88.0,
    "lugar": "45 km al N de Mina La Escondida",
    "ref": "CSN",
-   "mag_max": 3.1,
+   "mag_max": 3.2,
    "agencias": {
     "CSN": {
-     "mag": 3.1,
+     "mag": 3.2,
      "tipo": "Mlv",
-     "prof": 91.0,
+     "prof": 88.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399198.html"
     },
     "EMSC": {
-     "mag": 3.1,
+     "mag": 3.2,
      "tipo": "ml",
-     "prof": 91.3,
+     "prof": 87.9,
      "url": null
     }
    }
@@ -8049,30 +8049,6 @@
      "mag": 3.5,
      "tipo": "ml",
      "prof": 95.3,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261216210424_-21.77_-68.52",
-   "tiempo": "2026-12-16T21:04:24Z",
-   "lat": -21.772,
-   "lon": -68.524,
-   "prof": 123.0,
-   "lugar": "67 km al SO de Ollagüe",
-   "ref": "CSN",
-   "mag_max": 2.7,
-   "agencias": {
-    "CSN": {
-     "mag": 2.7,
-     "tipo": "Mlv",
-     "prof": 123.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397986.html"
-    },
-    "EMSC": {
-     "mag": 2.7,
-     "tipo": "ml",
-     "prof": 123.4,
      "url": null
     }
    }
