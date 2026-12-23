@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-23T05:10:28.986389Z",
+ "actualizado": "2026-12-23T05:15:35.087200Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 264
+   "n": 263
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 326
+   "n": 325
   }
  },
  "eventos": [
@@ -7707,30 +7707,6 @@
      "mag": 3.1,
      "tipo": "ml",
      "prof": 10.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261216051120_-25.52_-70.80",
-   "tiempo": "2026-12-16T05:11:20Z",
-   "lat": -25.515,
-   "lon": -70.8,
-   "prof": 30.0,
-   "lugar": "34 km al O de Taltal",
-   "ref": "CSN",
-   "mag_max": 2.7,
-   "agencias": {
-    "CSN": {
-     "mag": 2.7,
-     "tipo": "Mlv",
-     "prof": 30.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397879.html"
-    },
-    "EMSC": {
-     "mag": 2.7,
-     "tipo": "ml",
-     "prof": 29.9,
      "url": null
     }
    }
