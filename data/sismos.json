@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T23:00:35.293946Z",
+ "actualizado": "2026-12-23T23:05:43.577814Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,20 +15,26 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 339
+   "n": 337
   }
  },
  "eventos": [
   {
    "id": "20261223225046_-39.52_-73.69",
    "tiempo": "2026-12-23T22:50:46Z",
-   "lat": -39.52,
-   "lon": -73.69,
-   "prof": 31.2,
-   "lugar": "OFFSHORE LOS LAGOS, CHILE",
-   "ref": "EMSC",
+   "lat": -39.522,
+   "lon": -73.687,
+   "prof": 31.0,
+   "lugar": "50 km al NO de Valdivia",
+   "ref": "CSN",
    "mag_max": 2.8,
    "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 31.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399205.html"
+    },
     "EMSC": {
      "mag": 2.8,
      "tipo": "ml",
@@ -8037,48 +8043,6 @@
      "mag": 2.8,
      "tipo": "ml",
      "prof": 81.4,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261216230331_-21.23_-68.87",
-   "tiempo": "2026-12-16T23:03:31Z",
-   "lat": -21.23,
-   "lon": -68.869,
-   "prof": 125.0,
-   "lugar": "50 km al SO de Mina Collahuasi",
-   "ref": "CSN",
-   "mag_max": 2.5,
-   "agencias": {
-    "CSN": {
-     "mag": 2.5,
-     "tipo": "Mlv",
-     "prof": 125.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398001.html"
-    },
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "ml",
-     "prof": 125.4,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261216230029_-31.19_-68.38",
-   "tiempo": "2026-12-16T23:00:29Z",
-   "lat": -31.192,
-   "lon": -68.38,
-   "prof": 103.0,
-   "lugar": "SAN JUAN, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 2.5,
-   "agencias": {
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "m",
-     "prof": 103.0,
      "url": null
     }
    }
