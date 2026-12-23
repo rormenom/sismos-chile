@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-23T09:15:27.050131Z",
+ "actualizado": "2026-12-23T09:20:26.655032Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 267
+   "n": 268
   },
   "USGS": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "GFZ": {
    "ok": true,
-   "n": 14
+   "n": 15
   },
   "EMSC": {
    "ok": true,
@@ -20,19 +20,31 @@
  },
  "eventos": [
   {
-   "id": "20261223091112_-20.28_-68.76",
-   "tiempo": "2026-12-23T09:11:12Z",
-   "lat": -20.28,
-   "lon": -68.76,
-   "prof": 117.7,
-   "lugar": "TARAPACA, CHILE",
-   "ref": "EMSC",
-   "mag_max": 4.2,
+   "id": "20261223091113_-20.32_-68.87",
+   "tiempo": "2026-12-23T09:11:13Z",
+   "lat": -20.32,
+   "lon": -68.87,
+   "prof": 125.0,
+   "lugar": "52 km al E de Pica",
+   "ref": "CSN",
+   "mag_max": 4.63,
    "agencias": {
+    "CSN": {
+     "mag": 4.3,
+     "tipo": "Mlv",
+     "prof": 125.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399099.html"
+    },
+    "GFZ": {
+     "mag": 4.6,
+     "tipo": "mb",
+     "prof": 105.0,
+     "url": null
+    },
     "EMSC": {
-     "mag": 4.2,
-     "tipo": "ml",
-     "prof": 117.7,
+     "mag": 4.6,
+     "tipo": "mb",
+     "prof": 125.5,
      "url": null
     }
    }
