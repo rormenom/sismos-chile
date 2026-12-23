@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T16:40:31.060207Z",
+ "actualizado": "2026-12-23T16:45:31.980405Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,10 +15,28 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 336
+   "n": 337
   }
  },
  "eventos": [
+  {
+   "id": "20261223164059_-21.01_-68.60",
+   "tiempo": "2026-12-23T16:40:59Z",
+   "lat": -21.01,
+   "lon": -68.6,
+   "prof": 147.2,
+   "lugar": "ANTOFAGASTA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 3.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.6,
+     "tipo": "ml",
+     "prof": 147.2,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261223162850_-20.67_-68.91",
    "tiempo": "2026-12-23T16:28:50Z",
@@ -79,7 +97,7 @@
    "agencias": {
     "CSN": {
      "mag": 5.0,
-     "tipo": "M",
+     "tipo": "Mlv",
      "prof": 86.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399149.html"
     },
