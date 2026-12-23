@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T07:15:29.340625Z",
+ "actualizado": "2026-12-23T07:20:47.069198Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261223071238_-34.80_-72.33",
+   "tiempo": "2026-12-23T07:12:38Z",
+   "lat": -34.795,
+   "lon": -72.326,
+   "prof": 33.0,
+   "lugar": "32 km al O de Vichuquén",
+   "ref": "CSN",
+   "mag_max": 3.1,
+   "agencias": {
+    "CSN": {
+     "mag": 3.1,
+     "tipo": "Mlv",
+     "prof": 33.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399087.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 33.1,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261223055001_-20.71_-68.95",
    "tiempo": "2026-12-23T05:50:01Z",
@@ -7731,30 +7755,6 @@
      "mag": 2.9,
      "tipo": "ml",
      "prof": 82.2,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261216071601_-21.86_-68.66",
-   "tiempo": "2026-12-16T07:16:01Z",
-   "lat": -21.857,
-   "lon": -68.658,
-   "prof": 135.0,
-   "lugar": "74 km al NE de Calama",
-   "ref": "CSN",
-   "mag_max": 2.6,
-   "agencias": {
-    "CSN": {
-     "mag": 2.6,
-     "tipo": "Mlv",
-     "prof": 135.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397890.html"
-    },
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "ml",
-     "prof": 134.8,
      "url": null
     }
    }
