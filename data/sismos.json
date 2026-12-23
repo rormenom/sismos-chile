@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T00:10:32.143817Z",
+ "actualizado": "2026-12-23T00:15:50.831645Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,24 +15,30 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 334
+   "n": 335
   }
  },
  "eventos": [
   {
-   "id": "20261223000505_-22.42_-66.15",
-   "tiempo": "2026-12-23T00:05:05.990000Z",
-   "lat": -22.416,
-   "lon": -66.149,
-   "prof": 254.1,
+   "id": "20261223000505_-22.41_-66.15",
+   "tiempo": "2026-12-23T00:05:05.890000Z",
+   "lat": -22.41,
+   "lon": -66.146,
+   "prof": 256.8,
    "lugar": "Jujuy Province, Argentina",
    "ref": "GFZ",
-   "mag_max": 4.42,
+   "mag_max": 4.39,
    "agencias": {
     "GFZ": {
      "mag": 4.4,
      "tipo": "mb",
-     "prof": 254.1,
+     "prof": 256.8,
+     "url": null
+    },
+    "EMSC": {
+     "mag": 3.9,
+     "tipo": "m",
+     "prof": 285.0,
      "url": null
     }
    }
