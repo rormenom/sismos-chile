@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T13:55:29.285884Z",
+ "actualizado": "2026-12-23T14:00:35.038562Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -68,25 +68,25 @@
    }
   },
   {
-   "id": "20261223120634_-38.12_-73.56",
-   "tiempo": "2026-12-23T12:06:34Z",
-   "lat": -38.115,
-   "lon": -73.561,
-   "prof": 29.0,
-   "lugar": "26 km al N de Tirúa",
+   "id": "20261223120635_-38.09_-73.56",
+   "tiempo": "2026-12-23T12:06:35Z",
+   "lat": -38.09,
+   "lon": -73.562,
+   "prof": 33.0,
+   "lugar": "29 km al N de Tirúa",
    "ref": "CSN",
    "mag_max": 3.7,
    "agencias": {
     "CSN": {
      "mag": 3.7,
      "tipo": "Mlv",
-     "prof": 29.0,
+     "prof": 33.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399119.html"
     },
     "EMSC": {
      "mag": 3.7,
      "tipo": "ml",
-     "prof": 28.9,
+     "prof": 33.2,
      "url": null
     }
    }
