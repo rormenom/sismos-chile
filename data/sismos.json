@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-23T16:45:31.980405Z",
+ "actualizado": "2026-12-23T16:50:27.337759Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 277
+   "n": 278
   },
   "USGS": {
    "ok": true,
@@ -20,19 +20,25 @@
  },
  "eventos": [
   {
-   "id": "20261223164059_-21.01_-68.60",
-   "tiempo": "2026-12-23T16:40:59Z",
-   "lat": -21.01,
-   "lon": -68.6,
-   "prof": 147.2,
-   "lugar": "ANTOFAGASTA, CHILE",
-   "ref": "EMSC",
-   "mag_max": 3.6,
+   "id": "20261223164058_-21.03_-68.53",
+   "tiempo": "2026-12-23T16:40:58Z",
+   "lat": -21.033,
+   "lon": -68.529,
+   "prof": 137.0,
+   "lugar": "27 km al SE de Mina Collahuasi",
+   "ref": "CSN",
+   "mag_max": 3.7,
    "agencias": {
+    "CSN": {
+     "mag": 3.7,
+     "tipo": "Mlv",
+     "prof": 137.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399156.html"
+    },
     "EMSC": {
-     "mag": 3.6,
+     "mag": 3.7,
      "tipo": "ml",
-     "prof": 147.2,
+     "prof": 137.0,
      "url": null
     }
    }
