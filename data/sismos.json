@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-23T14:10:27.449302Z",
+ "actualizado": "2026-12-23T14:15:33.560935Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 269
+   "n": 268
   },
   "USGS": {
    "ok": true,
@@ -19,6 +19,24 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261223141141_-25.29_-69.25",
+   "tiempo": "2026-12-23T14:11:41Z",
+   "lat": -25.29,
+   "lon": -69.25,
+   "prof": 155.2,
+   "lugar": "ANTOFAGASTA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 3.7,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.7,
+     "tipo": "ml",
+     "prof": 155.2,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261223140010_-22.44_-68.69",
    "tiempo": "2026-12-23T14:00:10Z",
@@ -1298,7 +1316,7 @@
     "USGS": {
      "mag": 3.4,
      "tipo": "ml",
-     "prof": 57.194,
+     "prof": 57.022,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7u6"
     },
     "EMSC": {
@@ -7821,30 +7839,6 @@
      "mag": 3.1,
      "tipo": "m",
      "prof": 194.1,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261216141117_-21.20_-68.86",
-   "tiempo": "2026-12-16T14:11:17Z",
-   "lat": -21.204,
-   "lon": -68.862,
-   "prof": 121.0,
-   "lugar": "47 km al SO de Mina Collahuasi",
-   "ref": "CSN",
-   "mag_max": 3.0,
-   "agencias": {
-    "CSN": {
-     "mag": 3.0,
-     "tipo": "Mlv",
-     "prof": 121.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397929.html"
-    },
-    "EMSC": {
-     "mag": 3.0,
-     "tipo": "ml",
-     "prof": 120.7,
      "url": null
     }
    }
