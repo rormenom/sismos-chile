@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-23T14:45:29.813688Z",
+ "actualizado": "2026-12-23T14:50:28.472040Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 269
+   "n": 270
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 328
+   "n": 329
   }
  },
  "eventos": [
+  {
+   "id": "20261223144424_-26.55_-70.79",
+   "tiempo": "2026-12-23T14:44:24Z",
+   "lat": -26.555,
+   "lon": -70.792,
+   "prof": 46.0,
+   "lugar": "29 km al SO de Chañaral",
+   "ref": "CSN",
+   "mag_max": 3.7,
+   "agencias": {
+    "CSN": {
+     "mag": 3.7,
+     "tipo": "Mlv",
+     "prof": 46.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399134.html"
+    },
+    "EMSC": {
+     "mag": 3.7,
+     "tipo": "ml",
+     "prof": 46.3,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261223141141_-25.23_-69.20",
    "tiempo": "2026-12-23T14:11:41Z",
