@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T22:45:39.111214Z",
+ "actualizado": "2026-12-23T22:50:30.261067Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -692,25 +692,25 @@
    }
   },
   {
-   "id": "20261223123945_-21.82_-68.69",
+   "id": "20261223123945_-21.82_-68.65",
    "tiempo": "2026-12-23T12:39:45Z",
-   "lat": -21.825,
-   "lon": -68.686,
-   "prof": 131.0,
-   "lugar": "76 km al N de Calama",
+   "lat": -21.816,
+   "lon": -68.649,
+   "prof": 127.0,
+   "lugar": "77 km al SO de Ollagüe",
    "ref": "CSN",
-   "mag_max": 2.7,
+   "mag_max": 2.8,
    "agencias": {
     "CSN": {
-     "mag": 2.7,
+     "mag": 2.8,
      "tipo": "Mlv",
-     "prof": 131.0,
+     "prof": 127.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399124.html"
     },
     "EMSC": {
-     "mag": 2.7,
+     "mag": 2.8,
      "tipo": "ml",
-     "prof": 131.1,
+     "prof": 127.5,
      "url": null
     }
    }
