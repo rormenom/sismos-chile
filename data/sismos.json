@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-23T11:05:22.000235Z",
+ "actualizado": "2026-12-23T11:10:27.679378Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 268
+   "n": 267
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 331
+   "n": 330
   }
  },
  "eventos": [
@@ -444,14 +444,14 @@
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7zv"
     },
     "GFZ": {
-     "mag": 4.4,
+     "mag": 4.3,
      "tipo": "mb",
-     "prof": 256.8,
+     "prof": 242.8,
      "url": null
     },
     "EMSC": {
-     "mag": 4.7,
-     "tipo": "mb",
+     "mag": 3.9,
+     "tipo": "m",
      "prof": 266.7,
      "url": null
     }
@@ -7833,30 +7833,6 @@
      "mag": 2.5,
      "tipo": "m",
      "prof": 98.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261216110910_-28.73_-70.65",
-   "tiempo": "2026-12-16T11:09:10Z",
-   "lat": -28.734,
-   "lon": -70.651,
-   "prof": 86.0,
-   "lugar": "16 km al O de Alto del Carmen",
-   "ref": "CSN",
-   "mag_max": 2.5,
-   "agencias": {
-    "CSN": {
-     "mag": 2.5,
-     "tipo": "Mlv",
-     "prof": 86.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397909.html"
-    },
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "ml",
-     "prof": 85.7,
      "url": null
     }
    }
