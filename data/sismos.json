@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T10:30:56.463757Z",
+ "actualizado": "2026-12-23T10:35:27.996735Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "USGS": {
    "ok": true,
-   "n": 16
+   "n": 17
   },
   "GFZ": {
    "ok": true,
@@ -59,6 +59,12 @@
      "prof": 124.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399099.html"
     },
+    "USGS": {
+     "mag": 4.6,
+     "tipo": "mb",
+     "prof": 122.837,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u820"
+    },
     "GFZ": {
      "mag": 4.6,
      "tipo": "mb",
@@ -68,7 +74,7 @@
     "EMSC": {
      "mag": 4.6,
      "tipo": "mb",
-     "prof": 115.0,
+     "prof": 122.8,
      "url": null
     }
    }
