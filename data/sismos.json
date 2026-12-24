@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T14:50:24.207918Z",
+ "actualizado": "2026-12-24T14:55:23.376346Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -20,19 +20,19 @@
  },
  "eventos": [
   {
-   "id": "20261224144151_-35.48_-71.36",
-   "tiempo": "2026-12-24T14:41:51Z",
-   "lat": -35.48,
-   "lon": -71.36,
-   "prof": 63.0,
-   "lugar": "28 km al E de Talca",
+   "id": "20261224144150_-35.52_-71.28",
+   "tiempo": "2026-12-24T14:41:50Z",
+   "lat": -35.517,
+   "lon": -71.28,
+   "prof": 92.0,
+   "lugar": "36 km al E de Talca",
    "ref": "CSN",
-   "mag_max": 3.7,
+   "mag_max": 3.6,
    "agencias": {
     "CSN": {
-     "mag": 3.7,
+     "mag": 3.6,
      "tipo": "Mlv",
-     "prof": 63.0,
+     "prof": 92.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399303.html"
     },
     "EMSC": {
