@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T03:05:26.725381Z",
+ "actualizado": "2026-12-24T03:10:29.923615Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "USGS": {
    "ok": true,
-   "n": 18
+   "n": 17
   },
   "GFZ": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 337
+   "n": 336
   }
  },
  "eventos": [
@@ -8019,30 +8019,6 @@
      "mag": 3.5,
      "tipo": "ml",
      "prof": 216.5,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261217030609_-28.73_-67.25",
-   "tiempo": "2026-12-17T03:06:09.289000Z",
-   "lat": -28.733,
-   "lon": -67.246,
-   "prof": 141.72,
-   "lugar": "47 km WSW of Arauco, Argentina",
-   "ref": "USGS",
-   "mag_max": 4.3,
-   "agencias": {
-    "USGS": {
-     "mag": 4.3,
-     "tipo": "mb",
-     "prof": 141.72,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6qr"
-    },
-    "EMSC": {
-     "mag": 4.3,
-     "tipo": "mb",
-     "prof": 130.0,
      "url": null
     }
    }
