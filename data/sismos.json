@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-24T05:25:23.513646Z",
+ "actualizado": "2026-12-24T05:30:29.402103Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 278
+   "n": 277
   },
   "USGS": {
    "ok": true,
-   "n": 17
+   "n": 16
   },
   "GFZ": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 336
+   "n": 335
   }
  },
  "eventos": [
@@ -7983,36 +7983,6 @@
      "mag": 2.6,
      "tipo": "m",
      "prof": 84.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261217052732_-19.16_-69.12",
-   "tiempo": "2026-12-17T05:27:32Z",
-   "lat": -19.163,
-   "lon": -69.124,
-   "prof": 117.0,
-   "lugar": "36 km al NE de Camiña",
-   "ref": "CSN",
-   "mag_max": 4.3,
-   "agencias": {
-    "CSN": {
-     "mag": 4.1,
-     "tipo": "Mlv",
-     "prof": 117.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398032.html"
-    },
-    "USGS": {
-     "mag": 4.3,
-     "tipo": "mb",
-     "prof": 117.373,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6r1"
-    },
-    "EMSC": {
-     "mag": 4.3,
-     "tipo": "mb",
-     "prof": 116.1,
      "url": null
     }
    }
