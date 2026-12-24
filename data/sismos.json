@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-24T19:30:40.860080Z",
+ "actualizado": "2026-12-24T19:35:30.959223Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 261
+   "n": 262
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 316
+   "n": 317
   }
  },
  "eventos": [
+  {
+   "id": "20261224192546_-23.27_-70.72",
+   "tiempo": "2026-12-24T19:25:46Z",
+   "lat": -23.266,
+   "lon": -70.722,
+   "prof": 20.0,
+   "lugar": "33 km al SO de Mejillones",
+   "ref": "CSN",
+   "mag_max": 3.2,
+   "agencias": {
+    "CSN": {
+     "mag": 3.2,
+     "tipo": "Mlv",
+     "prof": 20.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399331.html"
+    },
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 20.2,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261224154101_-21.27_-68.86",
    "tiempo": "2026-12-24T15:41:01Z",
