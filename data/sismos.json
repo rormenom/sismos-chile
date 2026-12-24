@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-24T19:50:39.596105Z",
+ "actualizado": "2026-12-24T19:55:33.557995Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 263
+   "n": 264
   },
   "USGS": {
    "ok": true,
-   "n": 17
+   "n": 18
   },
   "GFZ": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 318
+   "n": 319
   }
  },
  "eventos": [
+  {
+   "id": "20261224194553_-22.96_-69.91",
+   "tiempo": "2026-12-24T19:45:53Z",
+   "lat": -22.965,
+   "lon": -69.914,
+   "prof": 53.0,
+   "lugar": "42 km al N de Baquedano",
+   "ref": "CSN",
+   "mag_max": 3.6,
+   "agencias": {
+    "CSN": {
+     "mag": 3.6,
+     "tipo": "Mlv",
+     "prof": 53.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399335.html"
+    },
+    "EMSC": {
+     "mag": 3.6,
+     "tipo": "ml",
+     "prof": 52.9,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261224193912_-20.20_-68.97",
    "tiempo": "2026-12-24T19:39:12Z",
@@ -99,13 +123,19 @@
    "prof": 93.0,
    "lugar": "35 km al E de Talca",
    "ref": "CSN",
-   "mag_max": 3.6,
+   "mag_max": 4.5,
    "agencias": {
     "CSN": {
      "mag": 3.6,
      "tipo": "Mlv",
      "prof": 93.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399303.html"
+    },
+    "USGS": {
+     "mag": 4.5,
+     "tipo": "mb",
+     "prof": 93.186,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bl"
     },
     "EMSC": {
      "mag": 3.6,
