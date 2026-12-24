@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T22:20:32.726199Z",
+ "actualizado": "2026-12-24T22:25:30.430315Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261224221337_-28.39_-70.15",
+   "tiempo": "2026-12-24T22:13:37Z",
+   "lat": -28.394,
+   "lon": -70.15,
+   "prof": 91.0,
+   "lugar": "52 km al NE de Alto del Carmen",
+   "ref": "CSN",
+   "mag_max": 2.7,
+   "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 91.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399348.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 90.9,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261224211403_-32.60_-71.70",
    "tiempo": "2026-12-24T21:14:03Z",
@@ -7587,30 +7611,6 @@
      "mag": 2.7,
      "tipo": "m",
      "prof": 87.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261217222151_-33.08_-71.03",
-   "tiempo": "2026-12-17T22:21:51Z",
-   "lat": -33.075,
-   "lon": -71.029,
-   "prof": 60.0,
-   "lugar": "30 km al SE de Quillota",
-   "ref": "CSN",
-   "mag_max": 2.5,
-   "agencias": {
-    "CSN": {
-     "mag": 2.5,
-     "tipo": "Mlv",
-     "prof": 60.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398154.html"
-    },
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "ml",
-     "prof": 60.1,
      "url": null
     }
    }
