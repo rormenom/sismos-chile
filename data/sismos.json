@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T09:00:39.263297Z",
+ "actualizado": "2026-12-24T09:05:27.628928Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,10 +15,28 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 335
+   "n": 336
   }
  },
  "eventos": [
+  {
+   "id": "20261224085649_-22.88_-67.36",
+   "tiempo": "2026-12-24T08:56:49Z",
+   "lat": -22.88,
+   "lon": -67.36,
+   "prof": 290.2,
+   "lugar": "ANTOFAGASTA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 2.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 290.2,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261224083710_-31.35_-68.49",
    "tiempo": "2026-12-24T08:37:10Z",
@@ -84,9 +102,9 @@
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ad"
     },
     "EMSC": {
-     "mag": 4.0,
-     "tipo": "ml",
-     "prof": 10.0,
+     "mag": 4.1,
+     "tipo": "mb",
+     "prof": 50.0,
      "url": null
     }
    }
