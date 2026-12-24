@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-23T23:55:32.947351Z",
+ "actualizado": "2026-12-24T00:00:42.344124Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 281
+   "n": 280
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,28 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 339
+   "n": 340
   }
  },
  "eventos": [
+  {
+   "id": "20261223234718_-31.44_-69.07",
+   "tiempo": "2026-12-23T23:47:18Z",
+   "lat": -31.44,
+   "lon": -69.07,
+   "prof": 98.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 3.0,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "m",
+     "prof": 98.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261223230633_-33.12_-72.23",
    "tiempo": "2026-12-23T23:06:33Z",
@@ -248,25 +266,25 @@
    }
   },
   {
-   "id": "20261223185229_-22.16_-68.73",
+   "id": "20261223185229_-22.14_-68.75",
    "tiempo": "2026-12-23T18:52:29Z",
-   "lat": -22.156,
-   "lon": -68.735,
-   "prof": 116.0,
-   "lugar": "40 km al NE de Calama",
+   "lat": -22.145,
+   "lon": -68.745,
+   "prof": 113.0,
+   "lugar": "41 km al NE de Calama",
    "ref": "CSN",
    "mag_max": 2.5,
    "agencias": {
     "CSN": {
      "mag": 2.5,
      "tipo": "Mlv",
-     "prof": 116.0,
+     "prof": 113.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399181.html"
     },
     "EMSC": {
      "mag": 2.5,
      "tipo": "ml",
-     "prof": 116.3,
+     "prof": 112.7,
      "url": null
     }
    }
@@ -8075,18 +8093,12 @@
    "id": "20261217000029_-20.81_-70.00",
    "tiempo": "2026-12-17T00:00:29Z",
    "lat": -20.81,
-   "lon": -69.997,
-   "prof": 81.0,
-   "lugar": "21 km al E de Patache",
-   "ref": "CSN",
+   "lon": -70.0,
+   "prof": 81.4,
+   "lugar": "TARAPACA, CHILE",
+   "ref": "EMSC",
    "mag_max": 2.8,
    "agencias": {
-    "CSN": {
-     "mag": 2.8,
-     "tipo": "Mlv",
-     "prof": 81.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398004.html"
-    },
     "EMSC": {
      "mag": 2.8,
      "tipo": "ml",
