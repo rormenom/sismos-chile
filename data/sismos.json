@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-24T23:00:36.522621Z",
+ "actualizado": "2026-12-24T23:05:24.268062Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 264
+   "n": 263
   },
   "USGS": {
    "ok": true,
@@ -15,24 +15,24 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 318
+   "n": 316
   }
  },
  "eventos": [
   {
-   "id": "20261224225323_-31.56_-71.63",
-   "tiempo": "2026-12-24T22:53:23Z",
-   "lat": -31.561,
-   "lon": -71.627,
-   "prof": 30.0,
-   "lugar": "24 km al SO de Canela Baja",
+   "id": "20261224225321_-31.62_-71.77",
+   "tiempo": "2026-12-24T22:53:21Z",
+   "lat": -31.618,
+   "lon": -71.767,
+   "prof": 24.0,
+   "lugar": "38 km al SO de Canela Baja",
    "ref": "CSN",
    "mag_max": 3.9,
    "agencias": {
     "CSN": {
      "mag": 3.9,
      "tipo": "Mlv",
-     "prof": 30.0,
+     "prof": 24.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399352.html"
     },
     "EMSC": {
@@ -7575,48 +7575,6 @@
      "mag": 4.2,
      "tipo": "MLv",
      "prof": 238.2,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261217230316_-33.29_-67.14",
-   "tiempo": "2026-12-17T23:03:16Z",
-   "lat": -33.287,
-   "lon": -67.135,
-   "prof": 203.0,
-   "lugar": "SAN LUIS, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 3.1,
-   "agencias": {
-    "EMSC": {
-     "mag": 3.1,
-     "tipo": "m",
-     "prof": 203.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261217230216_-24.56_-69.14",
-   "tiempo": "2026-12-17T23:02:16Z",
-   "lat": -24.563,
-   "lon": -69.142,
-   "prof": 97.0,
-   "lugar": "34 km al S de Mina La Escondida",
-   "ref": "CSN",
-   "mag_max": 2.9,
-   "agencias": {
-    "CSN": {
-     "mag": 2.9,
-     "tipo": "Mlv",
-     "prof": 97.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398160.html"
-    },
-    "EMSC": {
-     "mag": 2.9,
-     "tipo": "ml",
-     "prof": 96.8,
      "url": null
     }
    }
