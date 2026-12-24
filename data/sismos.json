@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T08:00:34.235639Z",
+ "actualizado": "2026-12-24T08:05:28.227902Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,16 +15,16 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 333
+   "n": 334
   }
  },
  "eventos": [
   {
-   "id": "20261224075512_-19.29_-70.16",
+   "id": "20261224075512_-19.30_-70.16",
    "tiempo": "2026-12-24T07:55:12Z",
-   "lat": -19.29,
-   "lon": -70.16,
-   "prof": 50.0,
+   "lat": -19.297,
+   "lon": -70.159,
+   "prof": 51.0,
    "lugar": "15 km al S de Cuya",
    "ref": "CSN",
    "mag_max": 4.0,
@@ -32,13 +32,31 @@
     "CSN": {
      "mag": 4.0,
      "tipo": "Mlv",
-     "prof": 50.0,
+     "prof": 51.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399268.html"
     },
     "EMSC": {
      "mag": 4.0,
      "tipo": "ml",
-     "prof": 50.2,
+     "prof": 51.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261224075227_-19.29_-70.16",
+   "tiempo": "2026-12-24T07:52:27Z",
+   "lat": -19.29,
+   "lon": -70.16,
+   "prof": 51.7,
+   "lugar": "TARAPACA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 3.1,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 51.7,
      "url": null
     }
    }
