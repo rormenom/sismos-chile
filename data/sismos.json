@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T14:45:32.123577Z",
+ "actualizado": "2026-12-24T14:50:24.207918Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261224144151_-35.48_-71.36",
+   "tiempo": "2026-12-24T14:41:51Z",
+   "lat": -35.48,
+   "lon": -71.36,
+   "prof": 63.0,
+   "lugar": "28 km al E de Talca",
+   "ref": "CSN",
+   "mag_max": 3.7,
+   "agencias": {
+    "CSN": {
+     "mag": 3.7,
+     "tipo": "Mlv",
+     "prof": 63.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399303.html"
+    },
+    "EMSC": {
+     "mag": 3.6,
+     "tipo": "ml",
+     "prof": 92.3,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261224115031_-28.62_-68.65",
    "tiempo": "2026-12-24T11:50:31Z",
@@ -7779,30 +7803,6 @@
      "mag": 3.0,
      "tipo": "ml",
      "prof": 95.1,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261217144558_-23.61_-69.04",
-   "tiempo": "2026-12-17T14:45:58Z",
-   "lat": -23.613,
-   "lon": -69.036,
-   "prof": 81.0,
-   "lugar": "73 km al N de Mina La Escondida",
-   "ref": "CSN",
-   "mag_max": 2.5,
-   "agencias": {
-    "CSN": {
-     "mag": 2.5,
-     "tipo": "Mlv",
-     "prof": 81.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398100.html"
-    },
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "ml",
-     "prof": 81.4,
      "url": null
     }
    }
