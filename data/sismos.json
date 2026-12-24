@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T06:55:34.452405Z",
+ "actualizado": "2026-12-24T07:00:42.986481Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261224064015_-23.99_-67.28",
+   "tiempo": "2026-12-24T06:40:15Z",
+   "lat": -23.987,
+   "lon": -67.282,
+   "prof": 218.0,
+   "lugar": "76 km al SE de Socaire",
+   "ref": "CSN",
+   "mag_max": 2.8,
+   "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 218.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399259.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 217.8,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261224050332_-31.20_-68.35",
    "tiempo": "2026-12-24T05:03:32Z",
@@ -7869,30 +7893,6 @@
      "mag": 2.5,
      "tipo": "m",
      "prof": 10.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261217065533_-20.52_-69.29",
-   "tiempo": "2026-12-17T06:55:33Z",
-   "lat": -20.521,
-   "lon": -69.289,
-   "prof": 116.0,
-   "lugar": "5 km al SE de Pica",
-   "ref": "CSN",
-   "mag_max": 2.7,
-   "agencias": {
-    "CSN": {
-     "mag": 2.7,
-     "tipo": "Mlv",
-     "prof": 116.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398043.html"
-    },
-    "EMSC": {
-     "mag": 2.7,
-     "tipo": "ml",
-     "prof": 115.9,
      "url": null
     }
    }
