@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T08:40:28.743024Z",
+ "actualizado": "2026-12-24T08:45:37.982783Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,10 +15,28 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 334
+   "n": 335
   }
  },
  "eventos": [
+  {
+   "id": "20261224083710_-31.35_-68.49",
+   "tiempo": "2026-12-24T08:37:10Z",
+   "lat": -31.35,
+   "lon": -68.49,
+   "prof": 88.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "m",
+     "prof": 88.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261224082207_-21.89_-68.65",
    "tiempo": "2026-12-24T08:22:07Z",
@@ -2346,7 +2364,7 @@
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7u6"
     },
     "EMSC": {
-     "mag": 3.6,
+     "mag": 3.4,
      "tipo": "ml",
      "prof": 45.1,
      "url": null
