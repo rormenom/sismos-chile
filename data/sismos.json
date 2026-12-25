@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-25T16:05:27.872485Z",
+ "actualizado": "2026-12-25T16:10:29.495775Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 270
+   "n": 269
   },
   "USGS": {
    "ok": true,
@@ -19,6 +19,24 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261225155559_-17.50_-70.71",
+   "tiempo": "2026-12-25T15:55:59Z",
+   "lat": -17.5,
+   "lon": -70.71,
+   "prof": 18.0,
+   "lugar": "SOUTHERN PERU",
+   "ref": "EMSC",
+   "mag_max": 3.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.5,
+     "tipo": "m",
+     "prof": 18.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261225154431_-21.54_-68.65",
    "tiempo": "2026-12-25T15:44:31Z",
@@ -7593,30 +7611,6 @@
      "mag": 3.6,
      "tipo": "ml",
      "prof": 134.4,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261218160847_-21.75_-68.52",
-   "tiempo": "2026-12-18T16:08:47Z",
-   "lat": -21.749,
-   "lon": -68.523,
-   "prof": 135.0,
-   "lugar": "65 km al SO de Ollagüe",
-   "ref": "CSN",
-   "mag_max": 2.6,
-   "agencias": {
-    "CSN": {
-     "mag": 2.6,
-     "tipo": "Mlv",
-     "prof": 135.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398271.html"
-    },
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "ml",
-     "prof": 134.5,
      "url": null
     }
    }
