@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-25T14:20:27.853597Z",
+ "actualizado": "2026-12-25T14:25:29.387577Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 268
+   "n": 267
   },
   "USGS": {
    "ok": true,
-   "n": 17
+   "n": 16
   },
   "GFZ": {
    "ok": true,
-   "n": 16
+   "n": 15
   },
   "EMSC": {
    "ok": true,
-   "n": 318
+   "n": 317
   }
  },
  "eventos": [
@@ -7581,54 +7581,6 @@
      "mag": 2.5,
      "tipo": "m",
      "prof": 10.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261218142418_-23.68_-67.46",
-   "tiempo": "2026-12-18T14:24:18Z",
-   "lat": -23.678,
-   "lon": -67.46,
-   "prof": 218.0,
-   "lugar": "45 km al E de Socaire",
-   "ref": "CSN",
-   "mag_max": 4.4,
-   "agencias": {
-    "CSN": {
-     "mag": 4.4,
-     "tipo": "Mlv",
-     "prof": 218.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398263.html"
-    },
-    "GFZ": {
-     "mag": 4.0,
-     "tipo": "mb",
-     "prof": 203.9,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261218142418_-23.84_-67.10",
-   "tiempo": "2026-12-18T14:24:18.411000Z",
-   "lat": -23.837,
-   "lon": -67.104,
-   "prof": 179.254,
-   "lugar": "90 km WNW of San Antonio de los Cobres, Argentina",
-   "ref": "USGS",
-   "mag_max": 4.5,
-   "agencias": {
-    "USGS": {
-     "mag": 4.5,
-     "tipo": "mb",
-     "prof": 179.254,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72r"
-    },
-    "EMSC": {
-     "mag": 4.5,
-     "tipo": "mb",
-     "prof": 192.0,
      "url": null
     }
    }
