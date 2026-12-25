@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-25T07:35:24.869415Z",
+ "actualizado": "2026-12-25T07:40:32.714824Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 269
+   "n": 271
   },
   "USGS": {
    "ok": true,
@@ -22,17 +22,41 @@
   {
    "id": "20261225072751_-21.05_-69.12",
    "tiempo": "2026-12-25T07:27:51Z",
-   "lat": -21.05,
-   "lon": -69.12,
-   "prof": 107.9,
-   "lugar": "TARAPACA, CHILE",
-   "ref": "EMSC",
+   "lat": -21.054,
+   "lon": -69.122,
+   "prof": 108.0,
+   "lugar": "54 km al SO de Mina Collahuasi",
+   "ref": "CSN",
    "mag_max": 2.8,
    "agencias": {
-    "EMSC": {
+    "CSN": {
      "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 108.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399417.html"
+    }
+   }
+  },
+  {
+   "id": "20261225072715_-21.15_-68.99",
+   "tiempo": "2026-12-25T07:27:15Z",
+   "lat": -21.149,
+   "lon": -68.994,
+   "prof": 120.0,
+   "lugar": "50 km al SO de Mina Collahuasi",
+   "ref": "CSN",
+   "mag_max": 2.7,
+   "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 120.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399416.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
      "tipo": "ml",
-     "prof": 107.9,
+     "prof": 120.3,
      "url": null
     }
    }
