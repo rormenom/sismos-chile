@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T14:40:26.854053Z",
+ "actualizado": "2026-12-25T14:45:31.203494Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 318
+   "n": 316
   }
  },
  "eventos": [
@@ -7569,42 +7569,6 @@
      "mag": 2.5,
      "tipo": "ml",
      "prof": 223.4,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261218144200_-25.93_-66.76",
-   "tiempo": "2026-12-18T14:42:00Z",
-   "lat": -25.934,
-   "lon": -66.764,
-   "prof": 5.0,
-   "lugar": "CATAMARCA, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 2.5,
-   "agencias": {
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "m",
-     "prof": 5.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261218144052_-37.40_-69.39",
-   "tiempo": "2026-12-18T14:40:52Z",
-   "lat": -37.4,
-   "lon": -69.39,
-   "prof": 10.0,
-   "lugar": "NEUQUEN, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 2.5,
-   "agencias": {
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "m",
-     "prof": 10.0,
      "url": null
     }
    }
