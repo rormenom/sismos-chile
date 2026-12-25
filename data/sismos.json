@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-25T21:00:45.590862Z",
+ "actualizado": "2026-12-25T21:05:21.823781Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 272
+   "n": 273
   },
   "USGS": {
    "ok": true,
@@ -15,20 +15,44 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 321
+   "n": 322
   }
  },
  "eventos": [
   {
+   "id": "20261225205338_-23.61_-66.87",
+   "tiempo": "2026-12-25T20:53:38Z",
+   "lat": -23.61,
+   "lon": -66.87,
+   "prof": 204.5,
+   "lugar": "JUJUY, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 3.4,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.4,
+     "tipo": "ml",
+     "prof": 204.5,
+     "url": null
+    }
+   }
+  },
+  {
    "id": "20261225204847_-33.30_-72.39",
    "tiempo": "2026-12-25T20:48:47Z",
-   "lat": -33.3,
-   "lon": -72.39,
-   "prof": 28.1,
-   "lugar": "OFFSHORE VALPARAISO, CHILE",
-   "ref": "EMSC",
+   "lat": -33.302,
+   "lon": -72.389,
+   "prof": 28.0,
+   "lugar": "69 km al O de El Tabo",
+   "ref": "CSN",
    "mag_max": 2.5,
    "agencias": {
+    "CSN": {
+     "mag": 2.5,
+     "tipo": "Mlv",
+     "prof": 28.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399519.html"
+    },
     "EMSC": {
      "mag": 2.5,
      "tipo": "ml",
