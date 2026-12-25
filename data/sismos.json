@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-25T22:35:41.675419Z",
+ "actualizado": "2026-12-25T22:40:28.714777Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 276
+   "n": 275
   },
   "USGS": {
    "ok": true,
-   "n": 17
+   "n": 16
   },
   "GFZ": {
    "ok": true,
-   "n": 15
+   "n": 14
   },
   "EMSC": {
    "ok": true,
-   "n": 323
+   "n": 322
   }
  },
  "eventos": [
@@ -7701,54 +7701,6 @@
      "mag": 3.2,
      "tipo": "ml",
      "prof": 136.4,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261218223819_-23.04_-67.14",
-   "tiempo": "2026-12-18T22:38:19Z",
-   "lat": -23.04,
-   "lon": -67.135,
-   "prof": 246.0,
-   "lugar": "98 km al NE de Socaire",
-   "ref": "CSN",
-   "mag_max": 4.8,
-   "agencias": {
-    "CSN": {
-     "mag": 4.8,
-     "tipo": "Mw",
-     "prof": 246.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398330.html"
-    }
-   }
-  },
-  {
-   "id": "20261218223817_-23.19_-66.67",
-   "tiempo": "2026-12-18T22:38:17.823000Z",
-   "lat": -23.193,
-   "lon": -66.665,
-   "prof": 202.816,
-   "lugar": "100 km W of El Aguilar, Argentina",
-   "ref": "USGS",
-   "mag_max": 5.1,
-   "agencias": {
-    "USGS": {
-     "mag": 5.1,
-     "tipo": "mb",
-     "prof": 202.816,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76t"
-    },
-    "GFZ": {
-     "mag": 4.7,
-     "tipo": "Mw",
-     "prof": 199.5,
-     "url": null
-    },
-    "EMSC": {
-     "mag": 5.1,
-     "tipo": "mb",
-     "prof": 223.0,
      "url": null
     }
    }
