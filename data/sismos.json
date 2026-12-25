@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T02:20:40.211150Z",
+ "actualizado": "2026-12-25T02:25:42.514743Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -44,25 +44,25 @@
    }
   },
   {
-   "id": "20261225014555_-28.57_-71.26",
+   "id": "20261225014555_-28.52_-71.45",
    "tiempo": "2026-12-25T01:45:55Z",
-   "lat": -28.567,
-   "lon": -71.26,
-   "prof": 51.0,
-   "lugar": "12 km al S de Huasco",
+   "lat": -28.52,
+   "lon": -71.451,
+   "prof": 27.0,
+   "lugar": "23 km al O de Huasco",
    "ref": "CSN",
-   "mag_max": 3.7,
+   "mag_max": 3.6,
    "agencias": {
     "CSN": {
-     "mag": 3.7,
+     "mag": 3.6,
      "tipo": "Mlv",
-     "prof": 51.0,
+     "prof": 27.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399377.html"
     },
     "EMSC": {
-     "mag": 3.7,
+     "mag": 3.6,
      "tipo": "ml",
-     "prof": 51.3,
+     "prof": 27.4,
      "url": null
     }
    }
