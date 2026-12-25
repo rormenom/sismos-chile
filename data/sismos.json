@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-25T19:30:30.748592Z",
+ "actualizado": "2026-12-25T19:35:36.760598Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 269
+   "n": 270
   },
   "USGS": {
    "ok": true,
@@ -20,19 +20,25 @@
  },
  "eventos": [
   {
-   "id": "20261225192345_-23.16_-66.83",
+   "id": "20261225192345_-23.15_-66.86",
    "tiempo": "2026-12-25T19:23:45Z",
-   "lat": -23.16,
-   "lon": -66.83,
-   "prof": 214.0,
-   "lugar": "JUJUY, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 3.4,
+   "lat": -23.152,
+   "lon": -66.857,
+   "prof": 220.0,
+   "lugar": "116 km al NE de Socaire",
+   "ref": "CSN",
+   "mag_max": 4.1,
    "agencias": {
+    "CSN": {
+     "mag": 4.1,
+     "tipo": "Mlv",
+     "prof": 220.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399506.html"
+    },
     "EMSC": {
-     "mag": 3.4,
-     "tipo": "m",
-     "prof": 214.0,
+     "mag": 3.8,
+     "tipo": "ml",
+     "prof": 220.5,
      "url": null
     }
    }
