@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T04:10:27.167203Z",
+ "actualizado": "2026-12-25T04:15:44.597184Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "USGS": {
    "ok": true,
-   "n": 17
+   "n": 18
   },
   "GFZ": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 325
+   "n": 326
   }
  },
  "eventos": [
@@ -57,6 +57,30 @@
      "mag": 2.7,
      "tipo": "ml",
      "prof": 76.5,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261225032913_-21.67_-66.68",
+   "tiempo": "2026-12-25T03:29:13.181000Z",
+   "lat": -21.666,
+   "lon": -66.677,
+   "prof": 236.364,
+   "lugar": "93 km SSW of Atocha, Bolivia",
+   "ref": "USGS",
+   "mag_max": 4.5,
+   "agencias": {
+    "USGS": {
+     "mag": 4.5,
+     "tipo": "mb",
+     "prof": 236.364,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ep"
+    },
+    "EMSC": {
+     "mag": 4.5,
+     "tipo": "mb",
+     "prof": 236.4,
      "url": null
     }
    }
