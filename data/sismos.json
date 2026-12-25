@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T06:15:30.028110Z",
+ "actualizado": "2026-12-25T06:20:26.816414Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 321
+   "n": 320
   }
  },
  "eventos": [
@@ -7665,24 +7665,6 @@
      "mag": 2.7,
      "tipo": "ml",
      "prof": 82.9,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261218061643_-23.80_-66.80",
-   "tiempo": "2026-12-18T06:16:43Z",
-   "lat": -23.796,
-   "lon": -66.804,
-   "prof": 199.0,
-   "lugar": "JUJUY, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 2.7,
-   "agencias": {
-    "EMSC": {
-     "mag": 2.7,
-     "tipo": "m",
-     "prof": 199.0,
      "url": null
     }
    }
