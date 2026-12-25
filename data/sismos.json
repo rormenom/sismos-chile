@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T01:45:27.815453Z",
+ "actualizado": "2026-12-25T01:50:46.385052Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261225014555_-28.51_-71.50",
+   "tiempo": "2026-12-25T01:45:55Z",
+   "lat": -28.514,
+   "lon": -71.502,
+   "prof": 30.0,
+   "lugar": "28 km al O de Huasco",
+   "ref": "CSN",
+   "mag_max": 2.7,
+   "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 30.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399377.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 30.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261225011751_-23.74_-68.69",
    "tiempo": "2026-12-25T01:17:51Z",
@@ -7557,30 +7581,6 @@
      "mag": 3.2,
      "tipo": "ml",
      "prof": 20.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261218015018_-21.29_-70.43",
-   "tiempo": "2026-12-18T01:50:18Z",
-   "lat": -21.287,
-   "lon": -70.426,
-   "prof": 29.0,
-   "lugar": "58 km al SO de Patache",
-   "ref": "CSN",
-   "mag_max": 3.4,
-   "agencias": {
-    "CSN": {
-     "mag": 3.4,
-     "tipo": "Mlv",
-     "prof": 29.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398181.html"
-    },
-    "EMSC": {
-     "mag": 3.4,
-     "tipo": "ml",
-     "prof": 28.9,
      "url": null
     }
    }
