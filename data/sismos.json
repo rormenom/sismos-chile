@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-26T15:00:44.208391Z",
+ "actualizado": "2026-12-26T15:05:29.740892Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 267
+   "n": 268
   },
   "USGS": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "GFZ": {
    "ok": true,
-   "n": 12
+   "n": 13
   },
   "EMSC": {
    "ok": true,
@@ -19,6 +19,42 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261226145733_-26.20_-70.76",
+   "tiempo": "2026-12-26T14:57:33.580000Z",
+   "lat": -26.2,
+   "lon": -70.758,
+   "prof": 45.7,
+   "lugar": "Near Coast of Northern Chile",
+   "ref": "GFZ",
+   "mag_max": 5.05,
+   "agencias": {
+    "GFZ": {
+     "mag": 5.0,
+     "tipo": "mb",
+     "prof": 45.7,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261226145729_-26.19_-71.18",
+   "tiempo": "2026-12-26T14:57:29Z",
+   "lat": -26.186,
+   "lon": -71.184,
+   "prof": 10.0,
+   "lugar": "59 km al O de Chañaral",
+   "ref": "CSN",
+   "mag_max": 5.5,
+   "agencias": {
+    "CSN": {
+     "mag": 5.5,
+     "tipo": "Mlv",
+     "prof": 10.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399626.html"
+    }
+   }
+  },
   {
    "id": "20261226135015_-20.88_-69.14",
    "tiempo": "2026-12-26T13:50:15Z",
