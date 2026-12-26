@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-25T23:55:22.895657Z",
+ "actualizado": "2026-12-26T00:00:36.435002Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 274
+   "n": 273
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 322
+   "n": 321
   }
  },
  "eventos": [
@@ -7671,30 +7671,6 @@
      "mag": 2.9,
      "tipo": "m",
      "prof": 57.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261218235800_-35.12_-71.57",
-   "tiempo": "2026-12-18T23:58:00Z",
-   "lat": -35.123,
-   "lon": -71.571,
-   "prof": 76.0,
-   "lugar": "34 km al SO de Curicó",
-   "ref": "CSN",
-   "mag_max": 2.6,
-   "agencias": {
-    "CSN": {
-     "mag": 2.6,
-     "tipo": "Mlv",
-     "prof": 76.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398342.html"
-    },
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "ml",
-     "prof": 75.7,
      "url": null
     }
    }
