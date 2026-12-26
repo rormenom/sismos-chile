@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T13:30:29.625114Z",
+ "actualizado": "2026-12-26T13:35:24.728832Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,10 +15,28 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 314
+   "n": 315
   }
  },
  "eventos": [
+  {
+   "id": "20261226132826_-41.13_-73.96",
+   "tiempo": "2026-12-26T13:28:26Z",
+   "lat": -41.13,
+   "lon": -73.96,
+   "prof": 30.1,
+   "lugar": "OFFSHORE LOS LAGOS, CHILE",
+   "ref": "EMSC",
+   "mag_max": 3.4,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.4,
+     "tipo": "ml",
+     "prof": 30.1,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261226121054_-21.60_-68.39",
    "tiempo": "2026-12-26T12:10:54Z",
