@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T15:10:35.286371Z",
+ "actualizado": "2026-12-26T15:15:34.964107Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "USGS": {
    "ok": true,
-   "n": 15
+   "n": 16
   },
   "GFZ": {
    "ok": true,
@@ -20,20 +20,26 @@
  },
  "eventos": [
   {
-   "id": "20261226145732_-26.26_-70.77",
+   "id": "20261226145732_-26.26_-70.78",
    "tiempo": "2026-12-26T14:57:32Z",
-   "lat": -26.262,
-   "lon": -70.766,
-   "prof": 43.0,
-   "lugar": "17 km al NO de Chañaral",
+   "lat": -26.257,
+   "lon": -70.781,
+   "prof": 44.0,
+   "lugar": "19 km al NO de Chañaral",
    "ref": "CSN",
-   "mag_max": 5.4,
+   "mag_max": 5.05,
    "agencias": {
     "CSN": {
-     "mag": 5.4,
-     "tipo": "Mlv",
-     "prof": 43.0,
+     "mag": 5.0,
+     "tipo": "Mw",
+     "prof": 44.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399626.html"
+    },
+    "USGS": {
+     "mag": 5.0,
+     "tipo": "mb",
+     "prof": 34.676,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8nl"
     },
     "GFZ": {
      "mag": 5.0,
@@ -42,9 +48,9 @@
      "url": null
     },
     "EMSC": {
-     "mag": 5.3,
-     "tipo": "m",
-     "prof": 45.7,
+     "mag": 5.0,
+     "tipo": "mb",
+     "prof": 34.7,
      "url": null
     }
    }
