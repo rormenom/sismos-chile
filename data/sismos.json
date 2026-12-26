@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-26T13:35:24.728832Z",
+ "actualizado": "2026-12-26T13:40:28.199825Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 270
+   "n": 271
   },
   "USGS": {
    "ok": true,
@@ -22,13 +22,19 @@
   {
    "id": "20261226132826_-41.13_-73.96",
    "tiempo": "2026-12-26T13:28:26Z",
-   "lat": -41.13,
-   "lon": -73.96,
-   "prof": 30.1,
-   "lugar": "OFFSHORE LOS LAGOS, CHILE",
-   "ref": "EMSC",
+   "lat": -41.132,
+   "lon": -73.963,
+   "prof": 30.0,
+   "lugar": "45 km al O de Fresia",
+   "ref": "CSN",
    "mag_max": 3.4,
    "agencias": {
+    "CSN": {
+     "mag": 3.4,
+     "tipo": "Mlv",
+     "prof": 30.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399619.html"
+    },
     "EMSC": {
      "mag": 3.4,
      "tipo": "ml",
