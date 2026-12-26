@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T08:30:33.766224Z",
+ "actualizado": "2026-12-26T08:35:30.199929Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -20,25 +20,25 @@
  },
  "eventos": [
   {
-   "id": "20261226082544_-23.90_-70.21",
+   "id": "20261226082544_-23.88_-70.26",
    "tiempo": "2026-12-26T08:25:44Z",
-   "lat": -23.897,
-   "lon": -70.211,
-   "prof": 43.0,
-   "lugar": "33 km al SE de Antofagasta",
+   "lat": -23.883,
+   "lon": -70.262,
+   "prof": 49.0,
+   "lugar": "29 km al SE de Antofagasta",
    "ref": "CSN",
-   "mag_max": 4.2,
+   "mag_max": 4.4,
    "agencias": {
     "CSN": {
-     "mag": 4.2,
+     "mag": 4.4,
      "tipo": "Mlv",
-     "prof": 43.0,
+     "prof": 49.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399598.html"
     },
     "EMSC": {
-     "mag": 4.2,
+     "mag": 4.4,
      "tipo": "ml",
-     "prof": 43.2,
+     "prof": 49.4,
      "url": null
     }
    }
