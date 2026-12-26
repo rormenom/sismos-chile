@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T04:15:31.934428Z",
+ "actualizado": "2026-12-26T04:20:27.977316Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 318
+   "n": 317
   }
  },
  "eventos": [
@@ -7587,24 +7587,6 @@
      "mag": 3.2,
      "tipo": "m",
      "prof": 78.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261219041909_-19.22_-67.03",
-   "tiempo": "2026-12-19T04:19:09Z",
-   "lat": -19.22,
-   "lon": -67.03,
-   "prof": 239.8,
-   "lugar": "ORURO, BOLIVIA",
-   "ref": "EMSC",
-   "mag_max": 3.7,
-   "agencias": {
-    "EMSC": {
-     "mag": 3.7,
-     "tipo": "m",
-     "prof": 239.8,
      "url": null
     }
    }
