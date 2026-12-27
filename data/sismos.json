@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-27T19:35:27.383919Z",
+ "actualizado": "2026-12-27T19:40:25.854627Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 260
+   "n": 259
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 306
+   "n": 304
   }
  },
  "eventos": [
@@ -7245,48 +7245,6 @@
      "mag": 4.3,
      "tipo": "mb",
      "prof": 190.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261220194012_-38.29_-68.77",
-   "tiempo": "2026-12-20T19:40:12Z",
-   "lat": -38.29,
-   "lon": -68.77,
-   "prof": 10.0,
-   "lugar": "NEUQUEN, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 3.3,
-   "agencias": {
-    "EMSC": {
-     "mag": 3.3,
-     "tipo": "m",
-     "prof": 10.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261220193955_-24.68_-68.77",
-   "tiempo": "2026-12-20T19:39:55Z",
-   "lat": -24.684,
-   "lon": -68.771,
-   "prof": 103.0,
-   "lugar": "54 km al SE de Mina La Escondida",
-   "ref": "CSN",
-   "mag_max": 2.7,
-   "agencias": {
-    "CSN": {
-     "mag": 2.7,
-     "tipo": "Mlv",
-     "prof": 103.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398671.html"
-    },
-    "EMSC": {
-     "mag": 2.7,
-     "tipo": "ml",
-     "prof": 103.5,
      "url": null
     }
    }
