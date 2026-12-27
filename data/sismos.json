@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T00:35:29.061144Z",
+ "actualizado": "2026-12-27T00:40:34.711346Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "USGS": {
    "ok": true,
-   "n": 16
+   "n": 17
   },
   "GFZ": {
    "ok": true,
@@ -747,13 +747,19 @@
    "prof": 99.0,
    "lugar": "47 km al NE de El Salvador",
    "ref": "CSN",
-   "mag_max": 4.0,
+   "mag_max": 4.3,
    "agencias": {
     "CSN": {
      "mag": 4.0,
      "tipo": "Mlv",
      "prof": 99.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399533.html"
+    },
+    "USGS": {
+     "mag": 4.3,
+     "tipo": "mb",
+     "prof": 101.161,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jr"
     },
     "EMSC": {
      "mag": 4.0,
