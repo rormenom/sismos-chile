@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-27T18:40:29.303502Z",
+ "actualizado": "2026-12-27T18:45:24.066582Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 262
+   "n": 261
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 306
+   "n": 305
   }
  },
  "eventos": [
@@ -7288,30 +7288,6 @@
      "tipo": "Mlv",
      "prof": 120.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398668.html"
-    }
-   }
-  },
-  {
-   "id": "20261220184414_-31.17_-71.29",
-   "tiempo": "2026-12-20T18:44:14Z",
-   "lat": -31.167,
-   "lon": -71.287,
-   "prof": 64.0,
-   "lugar": "27 km al O de Combarbalá",
-   "ref": "CSN",
-   "mag_max": 3.1,
-   "agencias": {
-    "CSN": {
-     "mag": 3.1,
-     "tipo": "Mlv",
-     "prof": 64.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398664.html"
-    },
-    "EMSC": {
-     "mag": 3.1,
-     "tipo": "ml",
-     "prof": 63.8,
-     "url": null
     }
    }
   }
