@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-27T02:15:35.739075Z",
+ "actualizado": "2026-12-27T02:20:27.093248Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 260
+   "n": 259
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 301
+   "n": 300
   }
  },
  "eventos": [
@@ -7209,30 +7209,6 @@
      "mag": 2.7,
      "tipo": "ml",
      "prof": 115.4,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261220021719_-18.19_-70.42",
-   "tiempo": "2026-12-20T02:17:19Z",
-   "lat": -18.189,
-   "lon": -70.415,
-   "prof": 70.0,
-   "lugar": "25 km al SO de Tacna",
-   "ref": "CSN",
-   "mag_max": 2.8,
-   "agencias": {
-    "CSN": {
-     "mag": 2.8,
-     "tipo": "Mlv",
-     "prof": 70.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398540.html"
-    },
-    "EMSC": {
-     "mag": 2.8,
-     "tipo": "ml",
-     "prof": 70.3,
      "url": null
     }
    }
