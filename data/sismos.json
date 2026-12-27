@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-27T04:50:24.364654Z",
+ "actualizado": "2026-12-27T04:55:25.892223Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 266
+   "n": 267
   },
   "USGS": {
    "ok": true,
-   "n": 17
+   "n": 18
   },
   "GFZ": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 307
+   "n": 308
   }
  },
  "eventos": [
+  {
+   "id": "20261227044047_-18.39_-69.66",
+   "tiempo": "2026-12-27T04:40:47Z",
+   "lat": -18.395,
+   "lon": -69.662,
+   "prof": 93.0,
+   "lugar": "25 km al SO de Putre",
+   "ref": "CSN",
+   "mag_max": 2.7,
+   "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 93.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399709.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 92.8,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261227043946_-24.07_-67.09",
    "tiempo": "2026-12-27T04:39:46Z",
@@ -303,13 +327,19 @@
    "prof": 102.0,
    "lugar": "31 km al NE de Linares",
    "ref": "CSN",
-   "mag_max": 4.0,
+   "mag_max": 4.4,
    "agencias": {
     "CSN": {
      "mag": 4.0,
      "tipo": "Mlv",
      "prof": 102.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399681.html"
+    },
+    "USGS": {
+     "mag": 4.4,
+     "tipo": "mb",
+     "prof": 104.18,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8r0"
     },
     "EMSC": {
      "mag": 4.0,
