@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-27T17:45:35.367383Z",
+ "actualizado": "2026-12-27T17:50:25.776122Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 261
+   "n": 262
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 305
+   "n": 306
   }
  },
  "eventos": [
+  {
+   "id": "20261227173601_-34.49_-70.39",
+   "tiempo": "2026-12-27T17:36:01Z",
+   "lat": -34.491,
+   "lon": -70.387,
+   "prof": 120.0,
+   "lugar": "48 km al SE de Rancagua",
+   "ref": "CSN",
+   "mag_max": 2.6,
+   "agencias": {
+    "CSN": {
+     "mag": 2.6,
+     "tipo": "Mlv",
+     "prof": 120.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399779.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 120.5,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261227171126_-21.45_-67.38",
    "tiempo": "2026-12-27T17:11:26Z",
