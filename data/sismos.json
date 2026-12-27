@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-27T12:30:34.768837Z",
+ "actualizado": "2026-12-27T12:35:26.398216Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 267
+   "n": 268
   },
   "USGS": {
    "ok": true,
-   "n": 18
+   "n": 19
   },
   "GFZ": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 310
+   "n": 311
   }
  },
  "eventos": [
+  {
+   "id": "20261227122502_-24.13_-67.23",
+   "tiempo": "2026-12-27T12:25:02Z",
+   "lat": -24.133,
+   "lon": -67.232,
+   "prof": 196.0,
+   "lugar": "90 km al SE de Socaire",
+   "ref": "CSN",
+   "mag_max": 3.1,
+   "agencias": {
+    "CSN": {
+     "mag": 3.1,
+     "tipo": "Mlv",
+     "prof": 196.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399747.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 195.8,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261227121224_-31.32_-69.25",
    "tiempo": "2026-12-27T12:12:24Z",
@@ -111,13 +135,19 @@
    "prof": 151.0,
    "lugar": "30 km al O de Visviri",
    "ref": "CSN",
-   "mag_max": 4.1,
+   "mag_max": 4.4,
    "agencias": {
     "CSN": {
      "mag": 4.1,
      "tipo": "Mlv",
      "prof": 151.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399737.html"
+    },
+    "USGS": {
+     "mag": 4.4,
+     "tipo": "mb",
+     "prof": 159.517,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8t8"
     },
     "EMSC": {
      "mag": 4.1,
