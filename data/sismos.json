@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-27T03:45:25.639450Z",
+ "actualizado": "2026-12-27T03:50:32.607695Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 263
+   "n": 264
   },
   "USGS": {
    "ok": true,
-   "n": 16
+   "n": 17
   },
   "GFZ": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 303
+   "n": 305
   }
  },
  "eventos": [
+  {
+   "id": "20261227033516_-30.64_-71.65",
+   "tiempo": "2026-12-27T03:35:16Z",
+   "lat": -30.639,
+   "lon": -71.654,
+   "prof": 27.0,
+   "lugar": "4 km al NE de Parque Fray Jorge",
+   "ref": "CSN",
+   "mag_max": 2.7,
+   "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 27.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399703.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 27.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261227033148_-33.08_-71.92",
    "tiempo": "2026-12-27T03:31:48Z",
@@ -59,10 +83,22 @@
      "prof": 108.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399699.html"
     },
+    "USGS": {
+     "mag": 4.7,
+     "tipo": "mb",
+     "prof": 112.964,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rj"
+    },
     "GFZ": {
      "mag": 4.7,
      "tipo": "mb",
      "prof": 114.2,
+     "url": null
+    },
+    "EMSC": {
+     "mag": 4.7,
+     "tipo": "mb",
+     "prof": 113.0,
      "url": null
     }
    }
