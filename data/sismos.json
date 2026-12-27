@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-27T21:30:35.159844Z",
+ "actualizado": "2026-12-27T21:35:34.751141Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 262
+   "n": 261
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 306
+   "n": 305
   }
  },
  "eventos": [
@@ -7263,30 +7263,6 @@
      "mag": 3.1,
      "tipo": "ml",
      "prof": 119.8,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261220213427_-22.62_-69.88",
-   "tiempo": "2026-12-20T21:34:27Z",
-   "lat": -22.622,
-   "lon": -69.88,
-   "prof": 60.0,
-   "lugar": "38 km al SO de María Elena",
-   "ref": "CSN",
-   "mag_max": 2.9,
-   "agencias": {
-    "CSN": {
-     "mag": 2.9,
-     "tipo": "Mlv",
-     "prof": 60.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398687.html"
-    },
-    "EMSC": {
-     "mag": 2.9,
-     "tipo": "ml",
-     "prof": 60.5,
      "url": null
     }
    }
