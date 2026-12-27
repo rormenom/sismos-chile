@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-27T03:10:28.554697Z",
+ "actualizado": "2026-12-27T03:15:39.981666Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 259
+   "n": 262
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,82 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 300
+   "n": 303
   }
  },
  "eventos": [
+  {
+   "id": "20261227030458_-32.45_-69.89",
+   "tiempo": "2026-12-27T03:04:58Z",
+   "lat": -32.449,
+   "lon": -69.886,
+   "prof": 123.0,
+   "lugar": "79 km al NE de Los Andes",
+   "ref": "CSN",
+   "mag_max": 3.0,
+   "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 123.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399697.html"
+    },
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "m",
+     "prof": 123.2,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261227030014_-22.14_-67.59",
+   "tiempo": "2026-12-27T03:00:14Z",
+   "lat": -22.141,
+   "lon": -67.586,
+   "prof": 211.0,
+   "lugar": "107 km al NE de San Pedro de Atacama",
+   "ref": "CSN",
+   "mag_max": 3.3,
+   "agencias": {
+    "CSN": {
+     "mag": 3.3,
+     "tipo": "Mlv",
+     "prof": 211.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399696.html"
+    },
+    "EMSC": {
+     "mag": 3.3,
+     "tipo": "ml",
+     "prof": 211.1,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261227025803_-24.27_-67.47",
+   "tiempo": "2026-12-27T02:58:03Z",
+   "lat": -24.269,
+   "lon": -67.472,
+   "prof": 200.0,
+   "lugar": "87 km al SE de Socaire",
+   "ref": "CSN",
+   "mag_max": 3.1,
+   "agencias": {
+    "CSN": {
+     "mag": 3.1,
+     "tipo": "Mlv",
+     "prof": 200.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399695.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 200.5,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261227025334_-21.39_-68.94",
    "tiempo": "2026-12-27T02:53:34Z",
