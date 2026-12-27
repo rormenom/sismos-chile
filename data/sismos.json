@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-27T09:35:23.015064Z",
+ "actualizado": "2026-12-27T09:40:22.909596Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 267
+   "n": 265
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 308
+   "n": 306
   }
  },
  "eventos": [
@@ -7347,54 +7347,6 @@
      "mag": 2.5,
      "tipo": "m",
      "prof": 103.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261220093850_-28.24_-71.14",
-   "tiempo": "2026-12-20T09:38:50Z",
-   "lat": -28.24,
-   "lon": -71.138,
-   "prof": 39.0,
-   "lugar": "17 km al S de Carrizal Bajo",
-   "ref": "CSN",
-   "mag_max": 3.7,
-   "agencias": {
-    "CSN": {
-     "mag": 3.7,
-     "tipo": "Mlv",
-     "prof": 39.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398594.html"
-    },
-    "EMSC": {
-     "mag": 3.7,
-     "tipo": "ml",
-     "prof": 39.1,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261220093650_-35.32_-70.88",
-   "tiempo": "2026-12-20T09:36:50Z",
-   "lat": -35.321,
-   "lon": -70.878,
-   "prof": 99.0,
-   "lugar": "50 km al SE de Curicó",
-   "ref": "CSN",
-   "mag_max": 2.8,
-   "agencias": {
-    "CSN": {
-     "mag": 2.8,
-     "tipo": "Mlv",
-     "prof": 99.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398590.html"
-    },
-    "EMSC": {
-     "mag": 2.8,
-     "tipo": "ml",
-     "prof": 98.6,
      "url": null
     }
    }
