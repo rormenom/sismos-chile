@@ -1,24 +1,48 @@
 {
- "actualizado": "2026-12-28T17:45:34.221304Z",
+ "actualizado": "2026-12-28T17:50:29.738845Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 248
+   "n": 249
   },
   "USGS": {
    "ok": true,
    "n": 17
   },
   "GFZ": {
-   "ok": true,
-   "n": 10
+   "ok": false,
+   "error": "HTTP Error 502: Bad Gateway"
   },
   "EMSC": {
    "ok": true,
-   "n": 293
+   "n": 294
   }
  },
  "eventos": [
+  {
+   "id": "20261228174303_-21.94_-68.53",
+   "tiempo": "2026-12-28T17:43:03Z",
+   "lat": -21.937,
+   "lon": -68.525,
+   "prof": 121.0,
+   "lugar": "72 km al NE de Calama",
+   "ref": "CSN",
+   "mag_max": 3.6,
+   "agencias": {
+    "CSN": {
+     "mag": 3.6,
+     "tipo": "Mlv",
+     "prof": 121.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399943.html"
+    },
+    "EMSC": {
+     "mag": 3.6,
+     "tipo": "ml",
+     "prof": 120.9,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261228162933_-21.61_-68.67",
    "tiempo": "2026-12-28T16:29:33Z",
@@ -478,12 +502,6 @@
      "tipo": "mwr",
      "prof": 50.372,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8z2"
-    },
-    "GFZ": {
-     "mag": 4.4,
-     "tipo": "Mw",
-     "prof": 50.6,
-     "url": null
     },
     "EMSC": {
      "mag": 4.5,
@@ -1571,12 +1589,6 @@
      "prof": 112.964,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rj"
     },
-    "GFZ": {
-     "mag": 4.7,
-     "tipo": "mb",
-     "prof": 114.2,
-     "url": null
-    },
     "EMSC": {
      "mag": 4.7,
      "tipo": "mb",
@@ -2049,24 +2061,6 @@
      "mag": 5.0,
      "tipo": "mb",
      "prof": 33.4,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261226145729_-26.20_-71.15",
-   "tiempo": "2026-12-26T14:57:29.730000Z",
-   "lat": -26.2,
-   "lon": -71.152,
-   "prof": 13.6,
-   "lugar": "Off Coast of Northern Chile",
-   "ref": "GFZ",
-   "mag_max": 5.26,
-   "agencias": {
-    "GFZ": {
-     "mag": 5.3,
-     "tipo": "mb",
-     "prof": 13.6,
      "url": null
     }
    }
@@ -3347,12 +3341,6 @@
      "prof": 236.364,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ep"
     },
-    "GFZ": {
-     "mag": 4.2,
-     "tipo": "mb",
-     "prof": 238.3,
-     "url": null
-    },
     "EMSC": {
      "mag": 4.5,
      "tipo": "mb",
@@ -4175,12 +4163,6 @@
      "prof": 56.611,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ad"
     },
-    "GFZ": {
-     "mag": 4.1,
-     "tipo": "MLv",
-     "prof": 31.1,
-     "url": null
-    },
     "EMSC": {
      "mag": 4.1,
      "tipo": "mb",
@@ -4949,12 +4931,6 @@
      "prof": 89.38,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83i"
     },
-    "GFZ": {
-     "mag": 4.5,
-     "tipo": "Mw",
-     "prof": 76.9,
-     "url": null
-    },
     "EMSC": {
      "mag": 4.9,
      "tipo": "mb",
@@ -5411,12 +5387,6 @@
      "prof": 122.837,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u820"
     },
-    "GFZ": {
-     "mag": 4.5,
-     "tipo": "MLv",
-     "prof": 116.7,
-     "url": null
-    },
     "EMSC": {
      "mag": 4.6,
      "tipo": "mb",
@@ -5764,12 +5734,6 @@
      "tipo": "mb",
      "prof": 266.679,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7zv"
-    },
-    "GFZ": {
-     "mag": 4.3,
-     "tipo": "mb",
-     "prof": 242.8,
-     "url": null
     },
     "EMSC": {
      "mag": 4.7,
@@ -6356,21 +6320,15 @@
    }
   },
   {
-   "id": "20261222062406_-23.84_-66.86",
-   "tiempo": "2026-12-22T06:24:06.370000Z",
-   "lat": -23.84,
-   "lon": -66.86,
-   "prof": 206.0,
-   "lugar": "Jujuy Province, Argentina",
-   "ref": "GFZ",
-   "mag_max": 4.14,
+   "id": "20261222062405_-23.85_-66.75",
+   "tiempo": "2026-12-22T06:24:05.920000Z",
+   "lat": -23.848,
+   "lon": -66.746,
+   "prof": 192.0,
+   "lugar": "JUJUY, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 4.0,
    "agencias": {
-    "GFZ": {
-     "mag": 4.1,
-     "tipo": "mb",
-     "prof": 206.0,
-     "url": null
-    },
     "EMSC": {
      "mag": 4.0,
      "tipo": "ml",
@@ -6424,12 +6382,6 @@
      "tipo": "mb",
      "prof": 34.867,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7uc"
-    },
-    "GFZ": {
-     "mag": 4.6,
-     "tipo": "Mw",
-     "prof": 29.7,
-     "url": null
     },
     "EMSC": {
      "mag": 4.9,
