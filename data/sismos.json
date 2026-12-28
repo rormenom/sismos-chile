@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-28T08:50:28.121938Z",
+ "actualizado": "2026-12-28T08:55:33.604908Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 260
+   "n": 259
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 300
+   "n": 299
   }
  },
  "eventos": [
@@ -7167,30 +7167,6 @@
      "mag": 3.1,
      "tipo": "ml",
      "prof": 196.3,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261221085032_-34.61_-73.57",
-   "tiempo": "2026-12-21T08:50:32Z",
-   "lat": -34.608,
-   "lon": -73.569,
-   "prof": 15.0,
-   "lugar": "133 km al NO de Constitución",
-   "ref": "CSN",
-   "mag_max": 2.5,
-   "agencias": {
-    "CSN": {
-     "mag": 2.5,
-     "tipo": "Mlv",
-     "prof": 15.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398765.html"
-    },
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "ml",
-     "prof": 15.0,
      "url": null
     }
    }
