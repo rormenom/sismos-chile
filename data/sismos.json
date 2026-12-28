@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-28T18:55:24.547842Z",
+ "actualizado": "2026-12-28T19:00:36.623676Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 249
+   "n": 250
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,52 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 294
+   "n": 296
   }
  },
  "eventos": [
+  {
+   "id": "20261228185313_-26.98_-69.71",
+   "tiempo": "2026-12-28T18:53:13Z",
+   "lat": -26.985,
+   "lon": -69.71,
+   "prof": 97.0,
+   "lugar": "74 km al SE de Diego de Almagro",
+   "ref": "CSN",
+   "mag_max": 2.7,
+   "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 97.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399956.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 97.3,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261228184604_-31.60_-68.83",
+   "tiempo": "2026-12-28T18:46:04Z",
+   "lat": -31.6,
+   "lon": -68.83,
+   "prof": 84.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.7,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "m",
+     "prof": 84.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261228181012_-21.24_-68.77",
    "tiempo": "2026-12-28T18:10:12Z",
