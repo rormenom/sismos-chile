@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-28T09:15:33.788178Z",
+ "actualizado": "2026-12-28T09:20:31.484713Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 259
+   "n": 260
   },
   "USGS": {
    "ok": true,
@@ -20,19 +20,25 @@
  },
  "eventos": [
   {
-   "id": "20261228091006_-24.20_-67.20",
-   "tiempo": "2026-12-28T09:10:06Z",
-   "lat": -24.2,
-   "lon": -67.2,
-   "prof": 195.0,
-   "lugar": "SALTA, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 2.9,
+   "id": "20261228091007_-24.11_-67.33",
+   "tiempo": "2026-12-28T09:10:07Z",
+   "lat": -24.108,
+   "lon": -67.334,
+   "prof": 207.0,
+   "lugar": "81 km al SE de Socaire",
+   "ref": "CSN",
+   "mag_max": 3.5,
    "agencias": {
+    "CSN": {
+     "mag": 3.5,
+     "tipo": "Mlv",
+     "prof": 207.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399874.html"
+    },
     "EMSC": {
-     "mag": 2.9,
-     "tipo": "m",
-     "prof": 195.0,
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 206.7,
      "url": null
     }
    }
