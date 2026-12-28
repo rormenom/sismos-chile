@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T19:40:37.658964Z",
+ "actualizado": "2026-12-28T19:45:40.978475Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261228193507_-27.48_-70.18",
+   "tiempo": "2026-12-28T19:35:07Z",
+   "lat": -27.482,
+   "lon": -70.178,
+   "prof": 96.0,
+   "lugar": "20 km al SE de Copiapó",
+   "ref": "CSN",
+   "mag_max": 3.0,
+   "agencias": {
+    "CSN": {
+     "mag": 3.0,
+     "tipo": "Mlv",
+     "prof": 96.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399961.html"
+    },
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "ml",
+     "prof": 95.8,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261228192822_-22.15_-67.93",
    "tiempo": "2026-12-28T19:28:22Z",
@@ -7047,30 +7071,6 @@
      "mag": 2.5,
      "tipo": "ml",
      "prof": 142.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261221194333_-24.05_-67.42",
-   "tiempo": "2026-12-21T19:43:33Z",
-   "lat": -24.054,
-   "lon": -67.425,
-   "prof": 211.0,
-   "lugar": "70 km al SE de Socaire",
-   "ref": "CSN",
-   "mag_max": 3.1,
-   "agencias": {
-    "CSN": {
-     "mag": 3.1,
-     "tipo": "Mlv",
-     "prof": 211.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398865.html"
-    },
-    "EMSC": {
-     "mag": 3.1,
-     "tipo": "ml",
-     "prof": 211.0,
      "url": null
     }
    }
