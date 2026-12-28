@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-28T07:20:42.216424Z",
+ "actualizado": "2026-12-28T07:25:23.405117Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 261
+   "n": 262
   },
   "USGS": {
    "ok": true,
@@ -19,6 +19,24 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261228072103_-29.70_-71.64",
+   "tiempo": "2026-12-28T07:21:03Z",
+   "lat": -29.7,
+   "lon": -71.643,
+   "prof": 27.0,
+   "lugar": "44 km al NO de La Serena",
+   "ref": "CSN",
+   "mag_max": 4.7,
+   "agencias": {
+    "CSN": {
+     "mag": 4.7,
+     "tipo": "Mlv",
+     "prof": 27.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399862.html"
+    }
+   }
+  },
   {
    "id": "20261228045418_-21.01_-70.44",
    "tiempo": "2026-12-28T04:54:18Z",
