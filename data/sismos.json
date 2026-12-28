@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-28T04:05:28.953901Z",
+ "actualizado": "2026-12-28T04:10:29.239987Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 264
+   "n": 265
   },
   "USGS": {
    "ok": true,
@@ -22,13 +22,19 @@
   {
    "id": "20261228035905_-20.50_-70.67",
    "tiempo": "2026-12-28T03:59:05Z",
-   "lat": -20.5,
+   "lat": -20.504,
    "lon": -70.67,
-   "prof": 19.2,
-   "lugar": "OFFSHORE TARAPACA, CHILE",
-   "ref": "EMSC",
+   "prof": 19.0,
+   "lugar": "59 km al NO de Patache",
+   "ref": "CSN",
    "mag_max": 2.9,
    "agencias": {
+    "CSN": {
+     "mag": 2.9,
+     "tipo": "Mlv",
+     "prof": 19.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399846.html"
+    },
     "EMSC": {
      "mag": 2.9,
      "tipo": "ml",
