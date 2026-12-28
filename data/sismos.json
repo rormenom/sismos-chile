@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T15:25:35.554430Z",
+ "actualizado": "2026-12-28T15:30:32.842356Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -27,7 +27,7 @@
    "prof": 140.0,
    "lugar": "138 km al E de Alto del Carmen",
    "ref": "CSN",
-   "mag_max": 2.8,
+   "mag_max": 3.0,
    "agencias": {
     "CSN": {
      "mag": 2.8,
@@ -36,8 +36,8 @@
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399917.html"
     },
     "EMSC": {
-     "mag": 2.8,
-     "tipo": "ml",
+     "mag": 3.0,
+     "tipo": "m",
      "prof": 139.6,
      "url": null
     }
