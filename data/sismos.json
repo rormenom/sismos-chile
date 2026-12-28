@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-28T04:40:27.942666Z",
+ "actualizado": "2026-12-28T04:45:29.209533Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 264
+   "n": 265
   },
   "USGS": {
    "ok": true,
@@ -22,13 +22,19 @@
   {
    "id": "20261228043231_-23.10_-68.06",
    "tiempo": "2026-12-28T04:32:31Z",
-   "lat": -23.1,
-   "lon": -68.06,
-   "prof": 143.7,
-   "lugar": "ANTOFAGASTA, CHILE",
-   "ref": "EMSC",
+   "lat": -23.104,
+   "lon": -68.062,
+   "prof": 144.0,
+   "lugar": "25 km al SE de San Pedro de Atacama",
+   "ref": "CSN",
    "mag_max": 2.7,
    "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 144.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399850.html"
+    },
     "EMSC": {
      "mag": 2.7,
      "tipo": "ml",
