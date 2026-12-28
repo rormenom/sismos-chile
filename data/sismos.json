@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-28T14:45:37.748299Z",
+ "actualizado": "2026-12-28T14:50:36.250321Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 251
+   "n": 252
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 294
+   "n": 296
   }
  },
  "eventos": [
+  {
+   "id": "20261228143559_-28.38_-69.14",
+   "tiempo": "2026-12-28T14:35:59Z",
+   "lat": -28.38,
+   "lon": -69.136,
+   "prof": 140.0,
+   "lugar": "138 km al E de Alto del Carmen",
+   "ref": "CSN",
+   "mag_max": 2.8,
+   "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 140.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399917.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 139.6,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261228135826_-20.54_-70.68",
    "tiempo": "2026-12-28T13:58:26Z",
@@ -1167,6 +1191,24 @@
      "mag": 3.4,
      "tipo": "ml",
      "prof": 9.8,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261227094057_-27.95_-69.00",
+   "tiempo": "2026-12-27T09:40:57Z",
+   "lat": -27.953,
+   "lon": -68.999,
+   "prof": 130.0,
+   "lugar": "LA RIOJA, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "m",
+     "prof": 130.0,
      "url": null
     }
    }
