@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-28T12:11:12.417771Z",
+ "actualizado": "2026-12-28T12:15:29.566382Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 255
+   "n": 254
   },
   "USGS": {
    "ok": true,
@@ -303,6 +303,24 @@
      "mag": 2.9,
      "tipo": "ml",
      "prof": 19.2,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261228035757_-31.19_-68.64",
+   "tiempo": "2026-12-28T03:57:57Z",
+   "lat": -31.187,
+   "lon": -68.639,
+   "prof": 105.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "m",
+     "prof": 105.0,
      "url": null
     }
    }
@@ -7029,30 +7047,6 @@
      "mag": 3.5,
      "tipo": "ml",
      "prof": 26.4,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261221121329_-22.14_-69.44",
-   "tiempo": "2026-12-21T12:13:29Z",
-   "lat": -22.137,
-   "lon": -69.442,
-   "prof": 87.0,
-   "lugar": "32 km al NE de María Elena",
-   "ref": "CSN",
-   "mag_max": 2.7,
-   "agencias": {
-    "CSN": {
-     "mag": 2.7,
-     "tipo": "Mlv",
-     "prof": 87.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398784.html"
-    },
-    "EMSC": {
-     "mag": 2.7,
-     "tipo": "ml",
-     "prof": 87.2,
      "url": null
     }
    }
