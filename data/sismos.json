@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T07:40:29.414278Z",
+ "actualizado": "2026-12-28T07:45:29.992947Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,10 +15,28 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 300
+   "n": 301
   }
  },
  "eventos": [
+  {
+   "id": "20261228073215_-32.90_-66.63",
+   "tiempo": "2026-12-28T07:32:15Z",
+   "lat": -32.9,
+   "lon": -66.63,
+   "prof": 10.0,
+   "lugar": "SAN LUIS, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "m",
+     "prof": 10.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261228072105_-29.76_-71.42",
    "tiempo": "2026-12-28T07:21:05Z",
