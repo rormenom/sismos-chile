@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-28T13:05:23.566733Z",
+ "actualizado": "2026-12-28T13:10:33.766965Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 251
+   "n": 250
   },
   "USGS": {
    "ok": true,
    "n": 19
   },
   "GFZ": {
-   "ok": false,
-   "error": "HTTP Error 502: Bad Gateway"
+   "ok": true,
+   "n": 11
   },
   "EMSC": {
    "ok": true,
-   "n": 291
+   "n": 290
   }
  },
  "eventos": [
@@ -292,6 +292,12 @@
      "tipo": "mwr",
      "prof": 50.372,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8z2"
+    },
+    "GFZ": {
+     "mag": 4.4,
+     "tipo": "Mw",
+     "prof": 50.6,
+     "url": null
     },
     "EMSC": {
      "mag": 4.5,
@@ -1307,6 +1313,12 @@
      "prof": 112.964,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rj"
     },
+    "GFZ": {
+     "mag": 4.7,
+     "tipo": "mb",
+     "prof": 114.2,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.7,
      "tipo": "mb",
@@ -1779,6 +1791,24 @@
      "mag": 5.0,
      "tipo": "mb",
      "prof": 33.4,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261226145729_-26.20_-71.15",
+   "tiempo": "2026-12-26T14:57:29.730000Z",
+   "lat": -26.2,
+   "lon": -71.152,
+   "prof": 13.6,
+   "lugar": "Off Coast of Northern Chile",
+   "ref": "GFZ",
+   "mag_max": 5.26,
+   "agencias": {
+    "GFZ": {
+     "mag": 5.3,
+     "tipo": "mb",
+     "prof": 13.6,
      "url": null
     }
    }
@@ -3059,6 +3089,12 @@
      "prof": 236.364,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ep"
     },
+    "GFZ": {
+     "mag": 4.2,
+     "tipo": "mb",
+     "prof": 238.3,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.5,
      "tipo": "mb",
@@ -3881,6 +3917,12 @@
      "prof": 56.611,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ad"
     },
+    "GFZ": {
+     "mag": 4.1,
+     "tipo": "MLv",
+     "prof": 31.1,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.1,
      "tipo": "mb",
@@ -4649,6 +4691,12 @@
      "prof": 89.38,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83i"
     },
+    "GFZ": {
+     "mag": 4.5,
+     "tipo": "Mw",
+     "prof": 76.9,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.9,
      "tipo": "mb",
@@ -5105,6 +5153,12 @@
      "prof": 122.837,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u820"
     },
+    "GFZ": {
+     "mag": 4.5,
+     "tipo": "MLv",
+     "prof": 116.7,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.6,
      "tipo": "mb",
@@ -5452,6 +5506,12 @@
      "tipo": "mb",
      "prof": 266.679,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7zv"
+    },
+    "GFZ": {
+     "mag": 4.3,
+     "tipo": "mb",
+     "prof": 242.8,
+     "url": null
     },
     "EMSC": {
      "mag": 4.7,
@@ -6038,15 +6098,21 @@
    }
   },
   {
-   "id": "20261222062405_-23.85_-66.75",
-   "tiempo": "2026-12-22T06:24:05.920000Z",
-   "lat": -23.848,
-   "lon": -66.746,
-   "prof": 192.0,
-   "lugar": "JUJUY, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 4.0,
+   "id": "20261222062406_-23.84_-66.86",
+   "tiempo": "2026-12-22T06:24:06.370000Z",
+   "lat": -23.84,
+   "lon": -66.86,
+   "prof": 206.0,
+   "lugar": "Jujuy Province, Argentina",
+   "ref": "GFZ",
+   "mag_max": 4.14,
    "agencias": {
+    "GFZ": {
+     "mag": 4.1,
+     "tipo": "mb",
+     "prof": 206.0,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.0,
      "tipo": "ml",
@@ -6100,6 +6166,12 @@
      "tipo": "mb",
      "prof": 34.867,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7uc"
+    },
+    "GFZ": {
+     "mag": 4.6,
+     "tipo": "Mw",
+     "prof": 29.7,
+     "url": null
     },
     "EMSC": {
      "mag": 4.9,
@@ -6869,34 +6941,16 @@
      "prof": 10,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lu"
     },
+    "GFZ": {
+     "mag": 4.5,
+     "tipo": "mb",
+     "prof": 10.0,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.2,
      "tipo": "mb",
      "prof": 18.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261221130700_-33.68_-72.07",
-   "tiempo": "2026-12-21T13:07:00Z",
-   "lat": -33.678,
-   "lon": -72.067,
-   "prof": 19.0,
-   "lugar": "38 km al NO de Navidad",
-   "ref": "CSN",
-   "mag_max": 2.8,
-   "agencias": {
-    "CSN": {
-     "mag": 2.8,
-     "tipo": "Mlv",
-     "prof": 19.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398800.html"
-    },
-    "EMSC": {
-     "mag": 2.8,
-     "tipo": "ml",
-     "prof": 19.2,
      "url": null
     }
    }
