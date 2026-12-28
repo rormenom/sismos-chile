@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-28T12:35:24.572431Z",
+ "actualizado": "2026-12-28T12:40:25.283852Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 249
+   "n": 251
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,58 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 289
+   "n": 291
   }
  },
  "eventos": [
+  {
+   "id": "20261228123223_-20.85_-69.13",
+   "tiempo": "2026-12-28T12:32:23Z",
+   "lat": -20.847,
+   "lon": -69.126,
+   "prof": 97.0,
+   "lugar": "45 km al SE de Pica",
+   "ref": "CSN",
+   "mag_max": 2.5,
+   "agencias": {
+    "CSN": {
+     "mag": 2.5,
+     "tipo": "Mlv",
+     "prof": 97.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399901.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 97.1,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261228123134_-28.27_-69.28",
+   "tiempo": "2026-12-28T12:31:34Z",
+   "lat": -28.275,
+   "lon": -69.283,
+   "prof": 112.0,
+   "lugar": "129 km al E de Alto del Carmen",
+   "ref": "CSN",
+   "mag_max": 3.5,
+   "agencias": {
+    "CSN": {
+     "mag": 3.5,
+     "tipo": "Mlv",
+     "prof": 112.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399900.html"
+    },
+    "EMSC": {
+     "mag": 3.5,
+     "tipo": "ml",
+     "prof": 112.4,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261228115633_-31.19_-71.23",
    "tiempo": "2026-12-28T11:56:33Z",
