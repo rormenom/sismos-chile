@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T13:30:32.261680Z",
+ "actualizado": "2026-12-28T13:35:39.817605Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -7,32 +7,38 @@
   },
   "USGS": {
    "ok": true,
-   "n": 19
+   "n": 18
   },
   "GFZ": {
    "ok": true,
-   "n": 11
+   "n": 10
   },
   "EMSC": {
    "ok": true,
-   "n": 292
+   "n": 291
   }
  },
  "eventos": [
   {
-   "id": "20261228132642_-20.65_-69.04",
-   "tiempo": "2026-12-28T13:26:42Z",
-   "lat": -20.65,
-   "lon": -69.04,
-   "prof": 97.4,
-   "lugar": "TARAPACA, CHILE",
-   "ref": "EMSC",
-   "mag_max": 2.7,
+   "id": "20261228132641_-20.65_-69.04",
+   "tiempo": "2026-12-28T13:26:41Z",
+   "lat": -20.646,
+   "lon": -69.036,
+   "prof": 100.0,
+   "lugar": "35 km al SE de Pica",
+   "ref": "CSN",
+   "mag_max": 2.8,
    "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 100.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399908.html"
+    },
     "EMSC": {
-     "mag": 2.7,
+     "mag": 2.8,
      "tipo": "ml",
-     "prof": 97.4,
+     "prof": 100.0,
      "url": null
     }
    }
@@ -6957,42 +6963,6 @@
      "mag": 4.0,
      "tipo": "ml",
      "prof": 24.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261221133512_-37.45_-74.11",
-   "tiempo": "2026-12-21T13:35:12Z",
-   "lat": -37.451,
-   "lon": -74.11,
-   "prof": 29.0,
-   "lugar": "44 km al O de Lebu",
-   "ref": "CSN",
-   "mag_max": 4.5,
-   "agencias": {
-    "CSN": {
-     "mag": 4.5,
-     "tipo": "Mlv",
-     "prof": 29.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398805.html"
-    },
-    "USGS": {
-     "mag": 4.2,
-     "tipo": "mb",
-     "prof": 10,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lu"
-    },
-    "GFZ": {
-     "mag": 4.5,
-     "tipo": "mb",
-     "prof": 10.0,
-     "url": null
-    },
-    "EMSC": {
-     "mag": 4.2,
-     "tipo": "mb",
-     "prof": 18.0,
      "url": null
     }
    }
