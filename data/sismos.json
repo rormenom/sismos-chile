@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-28T16:10:32.472404Z",
+ "actualizado": "2026-12-28T16:15:28.425181Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 252
+   "n": 251
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 297
+   "n": 296
   }
  },
  "eventos": [
@@ -7047,30 +7047,6 @@
      "mag": 2.9,
      "tipo": "ml",
      "prof": 227.5,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261221161347_-27.61_-70.77",
-   "tiempo": "2026-12-21T16:13:47Z",
-   "lat": -27.611,
-   "lon": -70.768,
-   "prof": 54.0,
-   "lugar": "51 km al SO de Copiapó",
-   "ref": "CSN",
-   "mag_max": 2.8,
-   "agencias": {
-    "CSN": {
-     "mag": 2.8,
-     "tipo": "Mlv",
-     "prof": 54.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398830.html"
-    },
-    "EMSC": {
-     "mag": 2.8,
-     "tipo": "ml",
-     "prof": 53.6,
      "url": null
     }
    }
