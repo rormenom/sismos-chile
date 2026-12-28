@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-28T19:35:22.244174Z",
+ "actualizado": "2026-12-28T19:40:37.658964Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 250
+   "n": 251
   },
   "USGS": {
    "ok": true,
@@ -22,13 +22,19 @@
   {
    "id": "20261228192822_-22.15_-67.93",
    "tiempo": "2026-12-28T19:28:22Z",
-   "lat": -22.15,
-   "lon": -67.93,
-   "prof": 207.5,
-   "lugar": "POTOSI, BOLIVIA",
-   "ref": "EMSC",
+   "lat": -22.152,
+   "lon": -67.926,
+   "prof": 208.0,
+   "lugar": "90 km al N de San Pedro de Atacama",
+   "ref": "CSN",
    "mag_max": 2.6,
    "agencias": {
+    "CSN": {
+     "mag": 2.6,
+     "tipo": "Mlv",
+     "prof": 208.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399958.html"
+    },
     "EMSC": {
      "mag": 2.6,
      "tipo": "ml",
