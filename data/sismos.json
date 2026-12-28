@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-28T13:25:31.043988Z",
+ "actualizado": "2026-12-28T13:30:32.261680Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 250
+   "n": 251
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,52 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 290
+   "n": 292
   }
  },
  "eventos": [
+  {
+   "id": "20261228132642_-20.65_-69.04",
+   "tiempo": "2026-12-28T13:26:42Z",
+   "lat": -20.65,
+   "lon": -69.04,
+   "prof": 97.4,
+   "lugar": "TARAPACA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 2.7,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 97.4,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261228131942_-20.53_-70.69",
+   "tiempo": "2026-12-28T13:19:42Z",
+   "lat": -20.528,
+   "lon": -70.689,
+   "prof": 16.0,
+   "lugar": "60 km al NO de Patache",
+   "ref": "CSN",
+   "mag_max": 3.2,
+   "agencias": {
+    "CSN": {
+     "mag": 3.2,
+     "tipo": "Mlv",
+     "prof": 16.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399906.html"
+    },
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 16.1,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261228125008_-24.14_-67.18",
    "tiempo": "2026-12-28T12:50:08Z",
