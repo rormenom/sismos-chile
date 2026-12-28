@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T04:55:43.821417Z",
+ "actualizado": "2026-12-28T05:00:36.393386Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -19,6 +19,24 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261228045418_-21.01_-70.44",
+   "tiempo": "2026-12-28T04:54:18Z",
+   "lat": -21.01,
+   "lon": -70.44,
+   "prof": 57.5,
+   "lugar": "OFFSHORE ANTOFAGASTA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 2.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 57.5,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261228043231_-23.10_-68.06",
    "tiempo": "2026-12-28T04:32:31Z",
@@ -7233,24 +7251,6 @@
      "mag": 2.6,
      "tipo": "ml",
      "prof": 285.9,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261221045637_-31.61_-68.67",
-   "tiempo": "2026-12-21T04:56:37Z",
-   "lat": -31.61,
-   "lon": -68.67,
-   "prof": 76.0,
-   "lugar": "SAN JUAN, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 2.5,
-   "agencias": {
-    "EMSC": {
-     "mag": 2.5,
-     "tipo": "m",
-     "prof": 76.0,
      "url": null
     }
    }
