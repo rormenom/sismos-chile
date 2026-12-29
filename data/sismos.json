@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T09:30:33.818922Z",
+ "actualizado": "2026-12-29T09:35:26.000711Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "GFZ": {
    "ok": true,
-   "n": 11
+   "n": 12
   },
   "EMSC": {
    "ok": true,
@@ -2151,7 +2151,7 @@
    "prof": 151.0,
    "lugar": "30 km al O de Visviri",
    "ref": "CSN",
-   "mag_max": 4.4,
+   "mag_max": 4.54,
    "agencias": {
     "CSN": {
      "mag": 4.1,
@@ -2164,6 +2164,12 @@
      "tipo": "mb",
      "prof": 159.517,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8t8"
+    },
+    "GFZ": {
+     "mag": 4.5,
+     "tipo": "mb",
+     "prof": 158.1,
+     "url": null
     },
     "EMSC": {
      "mag": 4.4,
