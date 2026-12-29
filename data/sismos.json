@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-29T07:05:25.482308Z",
+ "actualizado": "2026-12-29T07:10:30.092993Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 252
+   "n": 250
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 296
+   "n": 294
   }
  },
  "eventos": [
@@ -6969,54 +6969,6 @@
      "mag": 3.0,
      "tipo": "ml",
      "prof": 49.1,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261222070938_-34.18_-70.88",
-   "tiempo": "2026-12-22T07:09:38Z",
-   "lat": -34.178,
-   "lon": -70.879,
-   "prof": 85.0,
-   "lugar": "13 km al O de Rancagua",
-   "ref": "CSN",
-   "mag_max": 2.8,
-   "agencias": {
-    "CSN": {
-     "mag": 2.8,
-     "tipo": "Mlv",
-     "prof": 85.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398941.html"
-    },
-    "EMSC": {
-     "mag": 2.8,
-     "tipo": "ml",
-     "prof": 84.8,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261222070604_-22.36_-67.93",
-   "tiempo": "2026-12-22T07:06:04Z",
-   "lat": -22.359,
-   "lon": -67.934,
-   "prof": 190.0,
-   "lugar": "68 km al NE de San Pedro de Atacama",
-   "ref": "CSN",
-   "mag_max": 2.7,
-   "agencias": {
-    "CSN": {
-     "mag": 2.7,
-     "tipo": "Mlv",
-     "prof": 190.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398939.html"
-    },
-    "EMSC": {
-     "mag": 2.7,
-     "tipo": "ml",
-     "prof": 189.7,
      "url": null
     }
    }
