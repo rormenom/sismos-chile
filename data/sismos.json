@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T16:55:32.367718Z",
+ "actualizado": "2026-12-29T17:00:41.859105Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -20,25 +20,25 @@
  },
  "eventos": [
   {
-   "id": "20261229164510_-38.99_-73.59",
+   "id": "20261229164510_-38.96_-73.67",
    "tiempo": "2026-12-29T16:45:10Z",
-   "lat": -38.989,
-   "lon": -73.588,
-   "prof": 20.0,
-   "lugar": "42 km al NO de Toltén",
+   "lat": -38.96,
+   "lon": -73.67,
+   "prof": 19.0,
+   "lugar": "50 km al NO de Toltén",
    "ref": "CSN",
-   "mag_max": 3.1,
+   "mag_max": 3.3,
    "agencias": {
     "CSN": {
-     "mag": 3.1,
+     "mag": 3.3,
      "tipo": "Mlv",
-     "prof": 20.0,
+     "prof": 19.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400086.html"
     },
     "EMSC": {
-     "mag": 3.1,
+     "mag": 3.3,
      "tipo": "ml",
-     "prof": 19.6,
+     "prof": 19.0,
      "url": null
     }
    }
