@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-29T05:40:27.476638Z",
+ "actualizado": "2026-12-29T05:45:29.760702Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 253
+   "n": 252
   },
   "USGS": {
    "ok": true,
-   "n": 16
+   "n": 15
   },
   "GFZ": {
    "ok": true,
-   "n": 10
+   "n": 9
   },
   "EMSC": {
    "ok": true,
-   "n": 297
+   "n": 296
   }
  },
  "eventos": [
@@ -7035,42 +7035,6 @@
      "mag": 2.6,
      "tipo": "ml",
      "prof": 28.3,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261222054247_-38.95_-73.56",
-   "tiempo": "2026-12-22T05:42:47Z",
-   "lat": -38.952,
-   "lon": -73.559,
-   "prof": 34.0,
-   "lugar": "42 km al NO de Toltén",
-   "ref": "CSN",
-   "mag_max": 4.9,
-   "agencias": {
-    "CSN": {
-     "mag": 4.8,
-     "tipo": "Mw",
-     "prof": 34.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398928.html"
-    },
-    "USGS": {
-     "mag": 4.9,
-     "tipo": "mb",
-     "prof": 34.867,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7uc"
-    },
-    "GFZ": {
-     "mag": 4.6,
-     "tipo": "Mw",
-     "prof": 29.7,
-     "url": null
-    },
-    "EMSC": {
-     "mag": 4.9,
-     "tipo": "mb",
-     "prof": 32.0,
      "url": null
     }
    }
