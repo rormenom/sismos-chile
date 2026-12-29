@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T14:55:24.497750Z",
+ "actualizado": "2026-12-29T15:00:41.612524Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -10,8 +10,8 @@
    "n": 17
   },
   "GFZ": {
-   "ok": false,
-   "error": "HTTP Error 502: Bad Gateway"
+   "ok": true,
+   "n": 12
   },
   "EMSC": {
    "ok": true,
@@ -347,6 +347,12 @@
      "prof": 31.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400038.html"
     },
+    "GFZ": {
+     "mag": 3.9,
+     "tipo": "ML",
+     "prof": 10.0,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.0,
      "tipo": "ml",
@@ -363,7 +369,7 @@
    "prof": 100.0,
    "lugar": "9 km al O de San José de Maipo",
    "ref": "CSN",
-   "mag_max": 4.4,
+   "mag_max": 4.58,
    "agencias": {
     "CSN": {
      "mag": 4.3,
@@ -376,6 +382,12 @@
      "tipo": "mb",
      "prof": 104.349,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u95x"
+    },
+    "GFZ": {
+     "mag": 4.6,
+     "tipo": "mb",
+     "prof": 90.3,
+     "url": null
     },
     "EMSC": {
      "mag": 4.4,
@@ -1595,6 +1607,12 @@
      "prof": 50.372,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8z2"
     },
+    "GFZ": {
+     "mag": 4.4,
+     "tipo": "Mw",
+     "prof": 50.6,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.5,
      "tipo": "mw",
@@ -1738,6 +1756,12 @@
      "tipo": "mb",
      "prof": 174.254,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8yg"
+    },
+    "GFZ": {
+     "mag": 4.2,
+     "tipo": "mb",
+     "prof": 176.9,
+     "url": null
     },
     "EMSC": {
      "mag": 4.4,
@@ -2349,7 +2373,7 @@
    "prof": 151.0,
    "lugar": "30 km al O de Visviri",
    "ref": "CSN",
-   "mag_max": 4.4,
+   "mag_max": 4.54,
    "agencias": {
     "CSN": {
      "mag": 4.1,
@@ -2362,6 +2386,12 @@
      "tipo": "mb",
      "prof": 159.517,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8t8"
+    },
+    "GFZ": {
+     "mag": 4.5,
+     "tipo": "mb",
+     "prof": 158.1,
+     "url": null
     },
     "EMSC": {
      "mag": 4.4,
@@ -2680,6 +2710,12 @@
      "tipo": "mb",
      "prof": 112.964,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rj"
+    },
+    "GFZ": {
+     "mag": 4.7,
+     "tipo": "mb",
+     "prof": 114.2,
+     "url": null
     },
     "EMSC": {
      "mag": 4.7,
@@ -3153,6 +3189,24 @@
      "mag": 5.0,
      "tipo": "mb",
      "prof": 33.4,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261226145729_-26.20_-71.15",
+   "tiempo": "2026-12-26T14:57:29.730000Z",
+   "lat": -26.2,
+   "lon": -71.152,
+   "prof": 13.6,
+   "lugar": "Off Coast of Northern Chile",
+   "ref": "GFZ",
+   "mag_max": 5.26,
+   "agencias": {
+    "GFZ": {
+     "mag": 5.3,
+     "tipo": "mb",
+     "prof": 13.6,
      "url": null
     }
    }
@@ -4439,6 +4493,12 @@
      "prof": 236.364,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ep"
     },
+    "GFZ": {
+     "mag": 4.2,
+     "tipo": "mb",
+     "prof": 238.3,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.5,
      "tipo": "mb",
@@ -5261,6 +5321,12 @@
      "prof": 56.611,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ad"
     },
+    "GFZ": {
+     "mag": 4.1,
+     "tipo": "MLv",
+     "prof": 31.1,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.1,
      "tipo": "mb",
@@ -6029,6 +6095,12 @@
      "prof": 89.38,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83i"
     },
+    "GFZ": {
+     "mag": 4.5,
+     "tipo": "Mw",
+     "prof": 76.9,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.9,
      "tipo": "mb",
@@ -6485,6 +6557,12 @@
      "prof": 122.837,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u820"
     },
+    "GFZ": {
+     "mag": 4.5,
+     "tipo": "MLv",
+     "prof": 116.7,
+     "url": null
+    },
     "EMSC": {
      "mag": 4.6,
      "tipo": "mb",
@@ -6832,6 +6910,12 @@
      "tipo": "mb",
      "prof": 266.679,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7zv"
+    },
+    "GFZ": {
+     "mag": 4.3,
+     "tipo": "mb",
+     "prof": 242.8,
+     "url": null
     },
     "EMSC": {
      "mag": 4.7,
