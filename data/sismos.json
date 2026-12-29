@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-29T04:05:26.044791Z",
+ "actualizado": "2026-12-29T04:10:27.138024Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 253
+   "n": 252
   },
   "USGS": {
    "ok": true,
@@ -19,6 +19,24 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261229040526_-21.10_-69.03",
+   "tiempo": "2026-12-29T04:05:26Z",
+   "lat": -21.1,
+   "lon": -69.03,
+   "prof": 118.2,
+   "lugar": "TARAPACA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 2.9,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 118.2,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261229035306_-31.88_-71.00",
    "tiempo": "2026-12-29T03:53:06Z",
@@ -7035,30 +7053,6 @@
      "mag": 3.4,
      "tipo": "ml",
      "prof": 45.1,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261222040608_-32.97_-70.37",
-   "tiempo": "2026-12-22T04:06:08Z",
-   "lat": -32.967,
-   "lon": -70.372,
-   "prof": 97.0,
-   "lugar": "26 km al SE de Los Andes",
-   "ref": "CSN",
-   "mag_max": 2.9,
-   "agencias": {
-    "CSN": {
-     "mag": 2.9,
-     "tipo": "Mlv",
-     "prof": 97.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398920.html"
-    },
-    "EMSC": {
-     "mag": 2.9,
-     "tipo": "ml",
-     "prof": 97.3,
      "url": null
     }
    }
