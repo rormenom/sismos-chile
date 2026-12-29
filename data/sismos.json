@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T19:35:25.389403Z",
+ "actualizado": "2026-12-29T19:40:26.417333Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 307
+   "n": 308
   }
  },
  "eventos": [
@@ -423,6 +423,24 @@
      "mag": 2.6,
      "tipo": "m",
      "prof": 90.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261229092449_-49.94_-72.52",
+   "tiempo": "2026-12-29T09:24:49Z",
+   "lat": -49.94,
+   "lon": -72.522,
+   "prof": 3.0,
+   "lugar": "SANTA CRUZ, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 3.0,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "m",
+     "prof": 3.0,
      "url": null
     }
    }
