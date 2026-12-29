@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-29T17:55:26.887493Z",
+ "actualizado": "2026-12-29T18:00:39.948107Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 260
+   "n": 261
   },
   "USGS": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261229175111_-17.96_-69.52",
+   "tiempo": "2026-12-29T17:51:11Z",
+   "lat": -17.964,
+   "lon": -69.516,
+   "prof": 151.0,
+   "lugar": "26 km al N de Putre",
+   "ref": "CSN",
+   "mag_max": 2.5,
+   "agencias": {
+    "CSN": {
+     "mag": 2.5,
+     "tipo": "Mlv",
+     "prof": 151.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400099.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 150.7,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261229164510_-38.96_-73.67",
    "tiempo": "2026-12-29T16:45:10Z",
@@ -7257,24 +7281,6 @@
      "mag": 2.6,
      "tipo": "m",
      "prof": 8.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261222175630_-31.18_-68.49",
-   "tiempo": "2026-12-22T17:56:30Z",
-   "lat": -31.18,
-   "lon": -68.49,
-   "prof": 10.0,
-   "lugar": "SAN JUAN, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 2.6,
-   "agencias": {
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "m",
-     "prof": 10.0,
      "url": null
     }
    }
