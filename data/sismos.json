@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-29T18:05:29.245701Z",
+ "actualizado": "2026-12-29T18:10:33.448503Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 261
+   "n": 262
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,52 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 305
+   "n": 308
   }
  },
  "eventos": [
+  {
+   "id": "20261229180610_-21.35_-70.06",
+   "tiempo": "2026-12-29T18:06:10Z",
+   "lat": -21.353,
+   "lon": -70.055,
+   "prof": 24.0,
+   "lugar": "62 km al S de Patache",
+   "ref": "CSN",
+   "mag_max": 3.7,
+   "agencias": {
+    "CSN": {
+     "mag": 3.7,
+     "tipo": "Mlv",
+     "prof": 24.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400101.html"
+    },
+    "EMSC": {
+     "mag": 3.7,
+     "tipo": "ml",
+     "prof": 24.3,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261229180248_-24.07_-67.64",
+   "tiempo": "2026-12-29T18:02:48Z",
+   "lat": -24.07,
+   "lon": -67.64,
+   "prof": 164.6,
+   "lugar": "ANTOFAGASTA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 3.2,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 164.6,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261229175111_-17.96_-69.52",
    "tiempo": "2026-12-29T17:51:11Z",
@@ -567,6 +609,24 @@
      "mag": 2.8,
      "tipo": "ml",
      "prof": 284.1,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261229060731_-22.40_-66.22",
+   "tiempo": "2026-12-29T06:07:31Z",
+   "lat": -22.398,
+   "lon": -66.225,
+   "prof": 247.0,
+   "lugar": "JUJUY, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 3.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.5,
+     "tipo": "m",
+     "prof": 247.0,
      "url": null
     }
    }
