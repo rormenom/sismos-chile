@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-29T04:10:27.138024Z",
+ "actualizado": "2026-12-29T04:15:29.769845Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 252
+   "n": 253
   },
   "USGS": {
    "ok": true,
@@ -22,13 +22,19 @@
   {
    "id": "20261229040526_-21.10_-69.03",
    "tiempo": "2026-12-29T04:05:26Z",
-   "lat": -21.1,
+   "lat": -21.102,
    "lon": -69.03,
-   "prof": 118.2,
-   "lugar": "TARAPACA, CHILE",
-   "ref": "EMSC",
+   "prof": 118.0,
+   "lugar": "49 km al SO de Mina Collahuasi",
+   "ref": "CSN",
    "mag_max": 2.9,
    "agencias": {
+    "CSN": {
+     "mag": 2.9,
+     "tipo": "Mlv",
+     "prof": 118.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400014.html"
+    },
     "EMSC": {
      "mag": 2.9,
      "tipo": "ml",
