@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-29T12:00:37.132673Z",
+ "actualizado": "2026-12-29T12:05:26.201357Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 260
+   "n": 261
   },
   "USGS": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261229115412_-22.20_-68.67",
+   "tiempo": "2026-12-29T11:54:12Z",
+   "lat": -22.201,
+   "lon": -68.675,
+   "prof": 116.0,
+   "lugar": "40 km al NE de Calama",
+   "ref": "CSN",
+   "mag_max": 2.5,
+   "agencias": {
+    "CSN": {
+     "mag": 2.5,
+     "tipo": "Mlv",
+     "prof": 116.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400059.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 116.3,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261229115041_-31.31_-68.84",
    "tiempo": "2026-12-29T11:50:41Z",
@@ -7269,24 +7293,6 @@
      "mag": 2.5,
      "tipo": "ml",
      "prof": 96.6,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261222120220_-27.59_-67.61",
-   "tiempo": "2026-12-22T12:02:20Z",
-   "lat": -27.586,
-   "lon": -67.609,
-   "prof": 145.0,
-   "lugar": "CATAMARCA, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 2.6,
-   "agencias": {
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "m",
-     "prof": 145.0,
      "url": null
     }
    }
