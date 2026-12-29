@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T07:25:29.989315Z",
+ "actualizado": "2026-12-29T07:30:44.970102Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -20,25 +20,25 @@
  },
  "eventos": [
   {
-   "id": "20261229072101_-39.83_-71.96",
-   "tiempo": "2026-12-29T07:21:01Z",
-   "lat": -39.826,
-   "lon": -71.956,
-   "prof": 10.0,
-   "lugar": "38 km al SE de Panguipulli",
+   "id": "20261229072100_-39.82_-71.97",
+   "tiempo": "2026-12-29T07:21:00Z",
+   "lat": -39.818,
+   "lon": -71.968,
+   "prof": 12.0,
+   "lugar": "36 km al SE de Panguipulli",
    "ref": "CSN",
    "mag_max": 4.3,
    "agencias": {
     "CSN": {
      "mag": 4.3,
      "tipo": "Mlv",
-     "prof": 10.0,
+     "prof": 12.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400030.html"
     },
     "EMSC": {
      "mag": 4.3,
      "tipo": "ml",
-     "prof": 10.0,
+     "prof": 11.9,
      "url": null
     }
    }
