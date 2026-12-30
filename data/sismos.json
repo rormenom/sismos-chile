@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-30T18:20:38.332821Z",
+ "actualizado": "2026-12-30T18:25:24.473276Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 252
+   "n": 253
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 297
+   "n": 298
   }
  },
  "eventos": [
+  {
+   "id": "20261230181430_-24.00_-67.17",
+   "tiempo": "2026-12-30T18:14:30Z",
+   "lat": -24.005,
+   "lon": -67.173,
+   "prof": 224.0,
+   "lugar": "86 km al SE de Socaire",
+   "ref": "CSN",
+   "mag_max": 3.4,
+   "agencias": {
+    "CSN": {
+     "mag": 3.4,
+     "tipo": "Mlv",
+     "prof": 224.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400268.html"
+    },
+    "EMSC": {
+     "mag": 3.4,
+     "tipo": "ml",
+     "prof": 223.5,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261230171757_-22.52_-67.86",
    "tiempo": "2026-12-30T17:17:57Z",
