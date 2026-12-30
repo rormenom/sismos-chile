@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T00:00:35.968068Z",
+ "actualizado": "2026-12-30T00:05:41.047455Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -7,15 +7,15 @@
   },
   "USGS": {
    "ok": true,
-   "n": 17
+   "n": 16
   },
   "GFZ": {
    "ok": true,
-   "n": 12
+   "n": 11
   },
   "EMSC": {
    "ok": true,
-   "n": 305
+   "n": 304
   }
  },
  "eventos": [
@@ -7245,36 +7245,6 @@
      "mag": 2.9,
      "tipo": "ml",
      "prof": 237.8,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261223000505_-22.37_-66.17",
-   "tiempo": "2026-12-23T00:05:05.160000Z",
-   "lat": -22.366,
-   "lon": -66.169,
-   "prof": 266.679,
-   "lugar": "62 km NW of Abra Pampa, Argentina",
-   "ref": "USGS",
-   "mag_max": 4.7,
-   "agencias": {
-    "USGS": {
-     "mag": 4.7,
-     "tipo": "mb",
-     "prof": 266.679,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7zv"
-    },
-    "GFZ": {
-     "mag": 4.3,
-     "tipo": "mb",
-     "prof": 242.8,
-     "url": null
-    },
-    "EMSC": {
-     "mag": 4.7,
-     "tipo": "mb",
-     "prof": 252.0,
      "url": null
     }
    }
