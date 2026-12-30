@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T13:25:28.681120Z",
+ "actualizado": "2026-12-30T13:30:45.588615Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "USGS": {
    "ok": true,
-   "n": 15
+   "n": 16
   },
   "GFZ": {
    "ok": true,
@@ -20,25 +20,31 @@
  },
  "eventos": [
   {
-   "id": "20261230130842_-23.98_-66.78",
-   "tiempo": "2026-12-30T13:08:42.040000Z",
-   "lat": -23.982,
-   "lon": -66.78,
-   "prof": 190.1,
-   "lugar": "Jujuy Province, Argentina",
-   "ref": "GFZ",
-   "mag_max": 5.91,
+   "id": "20261230130841_-23.98_-66.74",
+   "tiempo": "2026-12-30T13:08:41.538000Z",
+   "lat": -23.981,
+   "lon": -66.74,
+   "prof": 186.875,
+   "lugar": "50 km WNW of San Antonio de los Cobres, Argentina",
+   "ref": "USGS",
+   "mag_max": 6.0,
    "agencias": {
+    "USGS": {
+     "mag": 6.0,
+     "tipo": "mww",
+     "prof": 186.875,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2"
+    },
     "GFZ": {
      "mag": 5.9,
      "tipo": "Mw",
-     "prof": 190.1,
+     "prof": 195.0,
      "url": null
     },
     "EMSC": {
-     "mag": 5.8,
-     "tipo": "mb",
-     "prof": 197.0,
+     "mag": 6.0,
+     "tipo": "mw",
+     "prof": 195.0,
      "url": null
     }
    }
