@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-30T15:55:25.107550Z",
+ "actualizado": "2026-12-30T16:00:44.498531Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 258
+   "n": 257
   },
   "USGS": {
    "ok": true,
-   "n": 17
+   "n": 16
   },
   "GFZ": {
    "ok": true,
-   "n": 11
+   "n": 10
   },
   "EMSC": {
    "ok": true,
-   "n": 302
+   "n": 301
   }
  },
  "eventos": [
@@ -4280,7 +4280,7 @@
     "USGS": {
      "mag": 5.0,
      "tipo": "mb",
-     "prof": 34.676,
+     "prof": 38.209,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8nl"
     },
     "EMSC": {
@@ -7167,42 +7167,6 @@
      "mag": 2.6,
      "tipo": "ml",
      "prof": 124.1,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261223155704_-28.01_-70.20",
-   "tiempo": "2026-12-23T15:57:04Z",
-   "lat": -28.013,
-   "lon": -70.203,
-   "prof": 86.0,
-   "lugar": "73 km al S de Copiapó",
-   "ref": "CSN",
-   "mag_max": 5.0,
-   "agencias": {
-    "CSN": {
-     "mag": 5.0,
-     "tipo": "Mlv",
-     "prof": 86.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399149.html"
-    },
-    "USGS": {
-     "mag": 4.9,
-     "tipo": "mb",
-     "prof": 89.38,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83i"
-    },
-    "GFZ": {
-     "mag": 4.5,
-     "tipo": "Mw",
-     "prof": 76.9,
-     "url": null
-    },
-    "EMSC": {
-     "mag": 4.9,
-     "tipo": "mb",
-     "prof": 75.2,
      "url": null
     }
    }
