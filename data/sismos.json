@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-30T16:50:31.988249Z",
+ "actualizado": "2026-12-30T16:55:23.413222Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 255
+   "n": 254
   },
   "USGS": {
    "ok": true,
@@ -627,6 +627,24 @@
      "mag": 2.8,
      "tipo": "ml",
      "prof": 120.7,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261230052534_-31.35_-68.67",
+   "tiempo": "2026-12-30T05:25:34Z",
+   "lat": -31.348,
+   "lon": -68.666,
+   "prof": 104.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.9,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "m",
+     "prof": 104.0,
      "url": null
     }
    }
@@ -7095,30 +7113,6 @@
      "mag": 2.6,
      "tipo": "ml",
      "prof": 35.4,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261223165317_-23.30_-68.94",
-   "tiempo": "2026-12-23T16:53:17Z",
-   "lat": -23.3,
-   "lon": -68.935,
-   "prof": 92.0,
-   "lugar": "60 km al SE de Sierra Gorda",
-   "ref": "CSN",
-   "mag_max": 3.5,
-   "agencias": {
-    "CSN": {
-     "mag": 3.5,
-     "tipo": "Mlv",
-     "prof": 92.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399160.html"
-    },
-    "EMSC": {
-     "mag": 3.5,
-     "tipo": "ml",
-     "prof": 92.1,
      "url": null
     }
    }
