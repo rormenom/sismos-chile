@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-30T12:35:23.996115Z",
+ "actualizado": "2026-12-30T12:40:25.620083Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 264
+   "n": 263
   },
   "USGS": {
    "ok": true,
@@ -495,6 +495,24 @@
      "mag": 2.7,
      "tipo": "ml",
      "prof": 24.8,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261230014223_-31.60_-69.55",
+   "tiempo": "2026-12-30T01:42:23Z",
+   "lat": -31.597,
+   "lon": -69.553,
+   "prof": 119.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.9,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "m",
+     "prof": 119.0,
      "url": null
     }
    }
@@ -7287,30 +7305,6 @@
      "mag": 3.0,
      "tipo": "ml",
      "prof": 95.9,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261223123945_-21.82_-68.65",
-   "tiempo": "2026-12-23T12:39:45Z",
-   "lat": -21.816,
-   "lon": -68.649,
-   "prof": 127.0,
-   "lugar": "77 km al SO de Ollagüe",
-   "ref": "CSN",
-   "mag_max": 2.8,
-   "agencias": {
-    "CSN": {
-     "mag": 2.8,
-     "tipo": "Mlv",
-     "prof": 127.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399124.html"
-    },
-    "EMSC": {
-     "mag": 2.8,
-     "tipo": "ml",
-     "prof": 127.5,
      "url": null
     }
    }
