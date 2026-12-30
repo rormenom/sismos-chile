@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T13:45:24.176166Z",
+ "actualizado": "2026-12-30T13:50:24.613491Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -20,15 +20,21 @@
  },
  "eventos": [
   {
-   "id": "20261230130841_-23.98_-66.74",
-   "tiempo": "2026-12-30T13:08:41.538000Z",
-   "lat": -23.981,
-   "lon": -66.74,
-   "prof": 186.875,
-   "lugar": "50 km WNW of San Antonio de los Cobres, Argentina",
-   "ref": "USGS",
+   "id": "20261230130842_-24.01_-66.87",
+   "tiempo": "2026-12-30T13:08:42Z",
+   "lat": -24.01,
+   "lon": -66.87,
+   "prof": 225.0,
+   "lugar": "61 km al O de San Antonio de los Cobres",
+   "ref": "CSN",
    "mag_max": 6.0,
    "agencias": {
+    "CSN": {
+     "mag": 6.0,
+     "tipo": "Mww",
+     "prof": 225.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400235.html"
+    },
     "USGS": {
      "mag": 6.0,
      "tipo": "mww",
@@ -46,24 +52,6 @@
      "tipo": "mw",
      "prof": 195.0,
      "url": null
-    }
-   }
-  },
-  {
-   "id": "20261230130840_-23.85_-67.17",
-   "tiempo": "2026-12-30T13:08:40Z",
-   "lat": -23.85,
-   "lon": -67.17,
-   "prof": 247.0,
-   "lugar": "79 km al E de Socaire",
-   "ref": "CSN",
-   "mag_max": 6.0,
-   "agencias": {
-    "CSN": {
-     "mag": 6.0,
-     "tipo": "Mww",
-     "prof": 247.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400235.html"
     }
    }
   },
