@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-30T05:05:23.037673Z",
+ "actualizado": "2026-12-30T05:10:25.039965Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 259
+   "n": 261
   },
   "USGS": {
    "ok": true,
@@ -15,20 +15,50 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 303
+   "n": 304
   }
  },
  "eventos": [
   {
+   "id": "20261230045036_-21.22_-68.96",
+   "tiempo": "2026-12-30T04:50:36Z",
+   "lat": -21.218,
+   "lon": -68.959,
+   "prof": 123.0,
+   "lugar": "54 km al SO de Mina Collahuasi",
+   "ref": "CSN",
+   "mag_max": 2.5,
+   "agencias": {
+    "CSN": {
+     "mag": 2.5,
+     "tipo": "Mlv",
+     "prof": 123.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400173.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 123.4,
+     "url": null
+    }
+   }
+  },
+  {
    "id": "20261230044510_-18.37_-71.21",
    "tiempo": "2026-12-30T04:45:10Z",
-   "lat": -18.37,
-   "lon": -71.21,
-   "prof": 24.8,
-   "lugar": "OFF COAST OF TARAPACA, CHILE",
-   "ref": "EMSC",
+   "lat": -18.374,
+   "lon": -71.212,
+   "prof": 25.0,
+   "lugar": "82 km al S de Ilo",
+   "ref": "CSN",
    "mag_max": 2.7,
    "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 25.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400171.html"
+    },
     "EMSC": {
      "mag": 2.7,
      "tipo": "ml",
