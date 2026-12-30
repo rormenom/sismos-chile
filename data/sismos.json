@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-30T00:40:28.379645Z",
+ "actualizado": "2026-12-30T00:45:29.886316Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 261
+   "n": 262
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 305
+   "n": 306
   }
  },
  "eventos": [
+  {
+   "id": "20261230003410_-22.29_-70.79",
+   "tiempo": "2026-12-30T00:34:10Z",
+   "lat": -22.291,
+   "lon": -70.79,
+   "prof": 48.0,
+   "lugar": "64 km al O de Tocopilla",
+   "ref": "CSN",
+   "mag_max": 3.5,
+   "agencias": {
+    "CSN": {
+     "mag": 3.5,
+     "tipo": "Mlv",
+     "prof": 48.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400146.html"
+    },
+    "EMSC": {
+     "mag": 3.5,
+     "tipo": "ml",
+     "prof": 47.9,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261230001821_-32.33_-71.71",
    "tiempo": "2026-12-30T00:18:21Z",
