@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T12:05:25.619667Z",
+ "actualizado": "2026-12-30T12:10:28.665814Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261230120232_-25.21_-68.82",
+   "tiempo": "2026-12-30T12:02:32Z",
+   "lat": -25.215,
+   "lon": -68.816,
+   "prof": 112.0,
+   "lugar": "108 km al S de Mina La Escondida",
+   "ref": "CSN",
+   "mag_max": 3.1,
+   "agencias": {
+    "CSN": {
+     "mag": 3.1,
+     "tipo": "Mlv",
+     "prof": 112.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400226.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 112.4,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261230114125_-22.23_-68.91",
    "tiempo": "2026-12-30T11:41:25Z",
@@ -7287,30 +7311,6 @@
      "mag": 2.8,
      "tipo": "ml",
      "prof": 127.5,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261223120635_-38.09_-73.56",
-   "tiempo": "2026-12-23T12:06:35Z",
-   "lat": -38.09,
-   "lon": -73.562,
-   "prof": 33.0,
-   "lugar": "29 km al N de Tirúa",
-   "ref": "CSN",
-   "mag_max": 3.7,
-   "agencias": {
-    "CSN": {
-     "mag": 3.7,
-     "tipo": "Mlv",
-     "prof": 33.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399119.html"
-    },
-    "EMSC": {
-     "mag": 3.7,
-     "tipo": "ml",
-     "prof": 33.2,
      "url": null
     }
    }
