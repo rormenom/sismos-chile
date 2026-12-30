@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-30T21:50:29.094830Z",
+ "actualizado": "2026-12-30T21:55:26.065919Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 252
+   "n": 254
   },
   "USGS": {
    "ok": true,
@@ -22,17 +22,41 @@
   {
    "id": "20261230214023_-23.36_-67.72",
    "tiempo": "2026-12-30T21:40:23Z",
-   "lat": -23.36,
-   "lon": -67.72,
-   "prof": 197.5,
-   "lugar": "ANTOFAGASTA, CHILE",
-   "ref": "EMSC",
-   "mag_max": 3.0,
+   "lat": -23.357,
+   "lon": -67.718,
+   "prof": 197.0,
+   "lugar": "31 km al NE de Socaire",
+   "ref": "CSN",
+   "mag_max": 3.4,
    "agencias": {
+    "CSN": {
+     "mag": 3.4,
+     "tipo": "Mlv",
+     "prof": 197.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400289.html"
+    }
+   }
+  },
+  {
+   "id": "20261230213926_-23.72_-67.39",
+   "tiempo": "2026-12-30T21:39:26Z",
+   "lat": -23.723,
+   "lon": -67.395,
+   "prof": 263.0,
+   "lugar": "53 km al E de Socaire",
+   "ref": "CSN",
+   "mag_max": 3.6,
+   "agencias": {
+    "CSN": {
+     "mag": 3.6,
+     "tipo": "Mlv",
+     "prof": 263.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400287.html"
+    },
     "EMSC": {
-     "mag": 3.0,
+     "mag": 3.1,
      "tipo": "ml",
-     "prof": 197.5,
+     "prof": 263.5,
      "url": null
     }
    }
