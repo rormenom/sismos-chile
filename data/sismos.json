@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T21:45:27.327549Z",
+ "actualizado": "2026-12-30T21:50:29.094830Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -20,19 +20,19 @@
  },
  "eventos": [
   {
-   "id": "20261230213923_-24.04_-66.87",
-   "tiempo": "2026-12-30T21:39:23Z",
-   "lat": -24.04,
-   "lon": -66.87,
-   "prof": 210.0,
-   "lugar": "JUJUY, ARGENTINA",
+   "id": "20261230214023_-23.36_-67.72",
+   "tiempo": "2026-12-30T21:40:23Z",
+   "lat": -23.36,
+   "lon": -67.72,
+   "prof": 197.5,
+   "lugar": "ANTOFAGASTA, CHILE",
    "ref": "EMSC",
-   "mag_max": 2.6,
+   "mag_max": 3.0,
    "agencias": {
     "EMSC": {
-     "mag": 2.6,
-     "tipo": "m",
-     "prof": 210.0,
+     "mag": 3.0,
+     "tipo": "ml",
+     "prof": 197.5,
      "url": null
     }
    }
