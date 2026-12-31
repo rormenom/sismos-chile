@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-31T07:50:22.114857Z",
+ "actualizado": "2026-12-31T07:55:24.154210Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 254
+   "n": 252
   },
   "USGS": {
    "ok": true,
-   "n": 18
+   "n": 17
   },
   "GFZ": {
    "ok": true,
-   "n": 10
+   "n": 9
   },
   "EMSC": {
    "ok": true,
-   "n": 297
+   "n": 295
   }
  },
  "eventos": [
@@ -7029,66 +7029,6 @@
      "mag": 2.6,
      "tipo": "ml",
      "prof": 110.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261224075512_-19.30_-70.16",
-   "tiempo": "2026-12-24T07:55:12Z",
-   "lat": -19.297,
-   "lon": -70.159,
-   "prof": 51.0,
-   "lugar": "15 km al S de Cuya",
-   "ref": "CSN",
-   "mag_max": 4.1,
-   "agencias": {
-    "CSN": {
-     "mag": 4.0,
-     "tipo": "Mlv",
-     "prof": 51.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399268.html"
-    },
-    "USGS": {
-     "mag": 4.1,
-     "tipo": "mb",
-     "prof": 56.611,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ad"
-    },
-    "GFZ": {
-     "mag": 4.1,
-     "tipo": "MLv",
-     "prof": 31.1,
-     "url": null
-    },
-    "EMSC": {
-     "mag": 4.1,
-     "tipo": "mb",
-     "prof": 50.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261224075227_-19.29_-70.16",
-   "tiempo": "2026-12-24T07:52:27Z",
-   "lat": -19.293,
-   "lon": -70.159,
-   "prof": 52.0,
-   "lugar": "15 km al S de Cuya",
-   "ref": "CSN",
-   "mag_max": 3.1,
-   "agencias": {
-    "CSN": {
-     "mag": 3.1,
-     "tipo": "Mlv",
-     "prof": 52.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399267.html"
-    },
-    "EMSC": {
-     "mag": 3.1,
-     "tipo": "ml",
-     "prof": 51.7,
      "url": null
     }
    }
