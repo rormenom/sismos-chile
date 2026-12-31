@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T19:46:10.534917Z",
+ "actualizado": "2026-12-31T19:50:51.954437Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261231194546_-29.71_-71.56",
+   "tiempo": "2026-12-31T19:45:46Z",
+   "lat": -29.707,
+   "lon": -71.565,
+   "prof": 28.0,
+   "lugar": "37 km al NO de La Serena",
+   "ref": "CSN",
+   "mag_max": 3.6,
+   "agencias": {
+    "CSN": {
+     "mag": 3.6,
+     "tipo": "Mlv",
+     "prof": 28.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400419.html"
+    },
+    "EMSC": {
+     "mag": 3.6,
+     "tipo": "ml",
+     "prof": 27.9,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261231190238_-27.28_-66.38",
    "tiempo": "2026-12-31T19:02:38Z",
@@ -6981,30 +7005,6 @@
      "mag": 2.8,
      "tipo": "ml",
      "prof": 259.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261224194553_-22.96_-69.91",
-   "tiempo": "2026-12-24T19:45:53Z",
-   "lat": -22.965,
-   "lon": -69.914,
-   "prof": 53.0,
-   "lugar": "42 km al N de Baquedano",
-   "ref": "CSN",
-   "mag_max": 3.6,
-   "agencias": {
-    "CSN": {
-     "mag": 3.6,
-     "tipo": "Mlv",
-     "prof": 53.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399335.html"
-    },
-    "EMSC": {
-     "mag": 3.6,
-     "tipo": "ml",
-     "prof": 52.9,
      "url": null
     }
    }
