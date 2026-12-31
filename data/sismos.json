@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T20:51:01.921873Z",
+ "actualizado": "2026-12-31T20:55:20.445657Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "GFZ": {
    "ok": false,
-   "error": "<urlopen error timed out>"
+   "error": "<urlopen error [Errno -2] Name or service not known>"
   },
   "EMSC": {
    "ok": true,
