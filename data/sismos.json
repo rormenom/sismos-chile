@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-31T00:25:30.429403Z",
+ "actualizado": "2026-12-31T00:30:33.155590Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 255
+   "n": 256
   },
   "USGS": {
    "ok": true,
@@ -15,19 +15,43 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 297
+   "n": 298
   }
  },
  "eventos": [
   {
-   "id": "20261231001536_-32.35_-71.47",
-   "tiempo": "2026-12-31T00:15:36Z",
-   "lat": -32.35,
-   "lon": -71.47,
-   "prof": 43.0,
-   "lugar": "24 km al S de Pichidangui",
+   "id": "20261231002252_-34.83_-70.93",
+   "tiempo": "2026-12-31T00:22:52Z",
+   "lat": -34.829,
+   "lon": -70.931,
+   "prof": 106.0,
+   "lugar": "28 km al S de San Fernando",
    "ref": "CSN",
-   "mag_max": 4.3,
+   "mag_max": 2.5,
+   "agencias": {
+    "CSN": {
+     "mag": 2.5,
+     "tipo": "Mlv",
+     "prof": 106.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400306.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 105.7,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261231001536_-32.37_-71.48",
+   "tiempo": "2026-12-31T00:15:36Z",
+   "lat": -32.368,
+   "lon": -71.482,
+   "prof": 43.0,
+   "lugar": "25 km al O de La Ligua",
+   "ref": "CSN",
+   "mag_max": 4.5,
    "agencias": {
     "CSN": {
      "mag": 4.3,
@@ -36,9 +60,9 @@
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400303.html"
     },
     "EMSC": {
-     "mag": 4.3,
+     "mag": 4.5,
      "tipo": "ml",
-     "prof": 42.9,
+     "prof": 43.4,
      "url": null
     }
    }
