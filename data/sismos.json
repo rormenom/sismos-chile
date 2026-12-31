@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-31T11:50:27.874198Z",
+ "actualizado": "2026-12-31T11:55:24.544224Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 249
+   "n": 250
   },
   "USGS": {
    "ok": true,
@@ -15,20 +15,26 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 292
+   "n": 291
   }
  },
  "eventos": [
   {
    "id": "20261231111629_-24.13_-68.22",
    "tiempo": "2026-12-31T11:16:29Z",
-   "lat": -24.13,
-   "lon": -68.22,
-   "prof": 128.9,
-   "lugar": "ANTOFAGASTA, CHILE",
-   "ref": "EMSC",
+   "lat": -24.133,
+   "lon": -68.217,
+   "prof": 129.0,
+   "lugar": "69 km al SO de Socaire",
+   "ref": "CSN",
    "mag_max": 2.5,
    "agencias": {
+    "CSN": {
+     "mag": 2.5,
+     "tipo": "Mlv",
+     "prof": 129.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400366.html"
+    },
     "EMSC": {
      "mag": 2.5,
      "tipo": "ml",
@@ -6957,24 +6963,6 @@
      "mag": 3.6,
      "tipo": "ml",
      "prof": 92.8,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261224115031_-28.62_-68.65",
-   "tiempo": "2026-12-24T11:50:31Z",
-   "lat": -28.62,
-   "lon": -68.65,
-   "prof": 104.0,
-   "lugar": "LA RIOJA, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 3.6,
-   "agencias": {
-    "EMSC": {
-     "mag": 3.6,
-     "tipo": "m",
-     "prof": 104.0,
      "url": null
     }
    }
