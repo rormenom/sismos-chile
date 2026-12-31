@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-31T14:41:00.829690Z",
+ "actualizado": "2026-12-31T14:45:52.674886Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 251
+   "n": 250
   },
   "USGS": {
    "ok": true,
-   "n": 17
+   "n": 16
   },
   "GFZ": {
    "ok": false,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 293
+   "n": 292
   }
  },
  "eventos": [
@@ -6903,36 +6903,6 @@
      "mag": 3.3,
      "tipo": "ml",
      "prof": 127.5,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261224144150_-35.51_-71.29",
-   "tiempo": "2026-12-24T14:41:50Z",
-   "lat": -35.508,
-   "lon": -71.292,
-   "prof": 93.0,
-   "lugar": "35 km al E de Talca",
-   "ref": "CSN",
-   "mag_max": 4.5,
-   "agencias": {
-    "CSN": {
-     "mag": 3.6,
-     "tipo": "Mlv",
-     "prof": 93.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399303.html"
-    },
-    "USGS": {
-     "mag": 4.5,
-     "tipo": "mb",
-     "prof": 93.186,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bl"
-    },
-    "EMSC": {
-     "mag": 3.6,
-     "tipo": "ml",
-     "prof": 92.8,
      "url": null
     }
    }
