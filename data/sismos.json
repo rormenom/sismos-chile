@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-31T06:05:29.660194Z",
+ "actualizado": "2026-12-31T06:10:29.780295Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 254
+   "n": 255
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 297
+   "n": 298
   }
  },
  "eventos": [
+  {
+   "id": "20261231060228_-19.91_-69.31",
+   "tiempo": "2026-12-31T06:02:28Z",
+   "lat": -19.906,
+   "lon": -69.314,
+   "prof": 89.0,
+   "lugar": "63 km al NE de Pozo Almonte",
+   "ref": "CSN",
+   "mag_max": 2.5,
+   "agencias": {
+    "CSN": {
+     "mag": 2.5,
+     "tipo": "Mlv",
+     "prof": 89.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400340.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 89.3,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261231051134_-31.45_-68.57",
    "tiempo": "2026-12-31T05:11:34Z",
