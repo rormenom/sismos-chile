@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T09:55:20.929684Z",
+ "actualizado": "2026-12-31T10:00:35.177470Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261231095147_-23.84_-67.20",
+   "tiempo": "2026-12-31T09:51:47Z",
+   "lat": -23.839,
+   "lon": -67.203,
+   "prof": 232.0,
+   "lugar": "75 km al E de Socaire",
+   "ref": "CSN",
+   "mag_max": 3.1,
+   "agencias": {
+    "CSN": {
+     "mag": 3.1,
+     "tipo": "Mlv",
+     "prof": 232.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400359.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 232.2,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261231091359_-21.87_-68.57",
    "tiempo": "2026-12-31T09:13:59Z",
@@ -6945,30 +6969,6 @@
      "mag": 3.1,
      "tipo": "m",
      "prof": 10.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261224095649_-22.07_-67.59",
-   "tiempo": "2026-12-24T09:56:49Z",
-   "lat": -22.071,
-   "lon": -67.588,
-   "prof": 202.0,
-   "lugar": "113 km al NE de San Pedro de Atacama",
-   "ref": "CSN",
-   "mag_max": 2.6,
-   "agencias": {
-    "CSN": {
-     "mag": 2.6,
-     "tipo": "Mlv",
-     "prof": 202.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399280.html"
-    },
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "ml",
-     "prof": 202.1,
      "url": null
     }
    }
