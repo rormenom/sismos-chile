@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-31T21:45:57.035015Z",
+ "actualizado": "2026-12-31T21:50:53.771495Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 251
+   "n": 252
   },
   "USGS": {
    "ok": true,
@@ -22,13 +22,19 @@
   {
    "id": "20261231213954_-32.06_-71.67",
    "tiempo": "2026-12-31T21:39:54Z",
-   "lat": -32.06,
+   "lat": -32.064,
    "lon": -71.67,
-   "prof": 32.8,
-   "lugar": "OFFSHORE COQUIMBO, CHILE",
-   "ref": "EMSC",
+   "prof": 33.0,
+   "lugar": "15 km al NO de Pichidangui",
+   "ref": "CSN",
    "mag_max": 2.7,
    "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 33.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400434.html"
+    },
     "EMSC": {
      "mag": 2.7,
      "tipo": "ml",
