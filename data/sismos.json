@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T02:25:21.530029Z",
+ "actualizado": "2026-12-31T02:30:36.374157Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "USGS": {
    "ok": true,
-   "n": 17
+   "n": 18
   },
   "GFZ": {
    "ok": true,
@@ -99,7 +99,7 @@
    "prof": 44.0,
    "lugar": "24 km al O de La Ligua",
    "ref": "CSN",
-   "mag_max": 4.5,
+   "mag_max": 4.3,
    "agencias": {
     "CSN": {
      "mag": 4.3,
@@ -107,8 +107,14 @@
      "prof": 44.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400303.html"
     },
+    "USGS": {
+     "mag": 4.1,
+     "tipo": "mb",
+     "prof": 43.934,
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hi"
+    },
     "EMSC": {
-     "mag": 4.5,
+     "mag": 4.3,
      "tipo": "ml",
      "prof": 44.4,
      "url": null
