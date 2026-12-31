@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T10:20:29.104740Z",
+ "actualizado": "2026-12-31T10:25:26.109741Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "GFZ": {
    "ok": true,
-   "n": 9
+   "n": 10
   },
   "EMSC": {
    "ok": true,
@@ -321,7 +321,7 @@
    "prof": 44.0,
    "lugar": "24 km al O de La Ligua",
    "ref": "CSN",
-   "mag_max": 4.3,
+   "mag_max": 4.35,
    "agencias": {
     "CSN": {
      "mag": 4.3,
@@ -335,10 +335,16 @@
      "prof": 43.934,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hi"
     },
-    "EMSC": {
+    "GFZ": {
      "mag": 4.3,
-     "tipo": "ml",
-     "prof": 44.4,
+     "tipo": "ML",
+     "prof": 23.6,
+     "url": null
+    },
+    "EMSC": {
+     "mag": 4.1,
+     "tipo": "mb",
+     "prof": 28.4,
      "url": null
     }
    }
@@ -628,11 +634,23 @@
      "tipo": "mb",
      "prof": 163.865,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9dy"
-    },
+    }
+   }
+  },
+  {
+   "id": "20261230171754_-22.65_-67.60",
+   "tiempo": "2026-12-30T17:17:54.670000Z",
+   "lat": -22.646,
+   "lon": -67.595,
+   "prof": 144.0,
+   "lugar": "POTOSI, BOLIVIA",
+   "ref": "EMSC",
+   "mag_max": 3.9,
+   "agencias": {
     "EMSC": {
      "mag": 3.9,
      "tipo": "ml",
-     "prof": 196.7,
+     "prof": 144.0,
      "url": null
     }
    }
@@ -812,7 +830,7 @@
     "EMSC": {
      "mag": 6.0,
      "tipo": "mw",
-     "prof": 195.0,
+     "prof": 197.0,
      "url": null
     }
    }
@@ -1722,9 +1740,9 @@
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u97s"
     },
     "EMSC": {
-     "mag": 3.9,
-     "tipo": "ml",
-     "prof": 128.1,
+     "mag": 4.2,
+     "tipo": "mb",
+     "prof": 135.3,
      "url": null
     }
    }
