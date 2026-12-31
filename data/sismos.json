@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-31T16:25:54.520053Z",
+ "actualizado": "2026-12-31T16:31:03.772021Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 251
+   "n": 252
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,52 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 293
+   "n": 295
   }
  },
  "eventos": [
+  {
+   "id": "20261231162225_-24.07_-67.45",
+   "tiempo": "2026-12-31T16:22:25Z",
+   "lat": -24.07,
+   "lon": -67.45,
+   "prof": 218.0,
+   "lugar": "SALTA, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 3.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.5,
+     "tipo": "ml",
+     "prof": 218.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261231162042_-20.93_-68.41",
+   "tiempo": "2026-12-31T16:20:42Z",
+   "lat": -20.933,
+   "lon": -68.408,
+   "prof": 149.0,
+   "lugar": "28 km al SE de Mina Collahuasi",
+   "ref": "CSN",
+   "mag_max": 3.4,
+   "agencias": {
+    "CSN": {
+     "mag": 3.4,
+     "tipo": "Mlv",
+     "prof": 149.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400392.html"
+    },
+    "EMSC": {
+     "mag": 3.4,
+     "tipo": "ml",
+     "prof": 149.3,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261231145608_-30.02_-71.16",
    "tiempo": "2026-12-31T14:56:08Z",
