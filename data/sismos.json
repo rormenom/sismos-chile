@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T06:35:31.112867Z",
+ "actualizado": "2026-12-31T06:40:26.034467Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20261231063025_-30.78_-71.35",
+   "tiempo": "2026-12-31T06:30:25Z",
+   "lat": -30.777,
+   "lon": -71.347,
+   "prof": 51.0,
+   "lugar": "10 km al NO de Punitaqui",
+   "ref": "CSN",
+   "mag_max": 2.7,
+   "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 51.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400342.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 50.6,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20261231060228_-19.91_-69.31",
    "tiempo": "2026-12-31T06:02:28Z",
@@ -7089,30 +7113,6 @@
      "mag": 3.2,
      "tipo": "ml",
      "prof": 10.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261224064015_-23.99_-67.28",
-   "tiempo": "2026-12-24T06:40:15Z",
-   "lat": -23.987,
-   "lon": -67.282,
-   "prof": 218.0,
-   "lugar": "76 km al SE de Socaire",
-   "ref": "CSN",
-   "mag_max": 2.8,
-   "agencias": {
-    "CSN": {
-     "mag": 2.8,
-     "tipo": "Mlv",
-     "prof": 218.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399259.html"
-    },
-    "EMSC": {
-     "mag": 2.8,
-     "tipo": "ml",
-     "prof": 217.8,
      "url": null
     }
    }
