@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T00:20:56.948684Z",
+ "actualizado": "2027-01-01T00:25:52.676388Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,10 +15,28 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 296
+   "n": 297
   }
  },
  "eventos": [
+  {
+   "id": "20270101002032_-21.79_-70.17",
+   "tiempo": "2027-01-01T00:20:32Z",
+   "lat": -21.79,
+   "lon": -70.17,
+   "prof": 36.5,
+   "lugar": "OFFSHORE ANTOFAGASTA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 2.8,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 36.5,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20270101001316_-23.05_-67.22",
    "tiempo": "2027-01-01T00:13:16Z",
