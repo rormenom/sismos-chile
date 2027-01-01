@@ -1,9 +1,9 @@
 {
- "actualizado": "2027-01-01T00:25:52.676388Z",
+ "actualizado": "2027-01-01T00:30:59.444780Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 249
+   "n": 250
   },
   "USGS": {
    "ok": true,
@@ -20,19 +20,25 @@
  },
  "eventos": [
   {
-   "id": "20270101002032_-21.79_-70.17",
+   "id": "20270101002032_-21.77_-70.17",
    "tiempo": "2027-01-01T00:20:32Z",
-   "lat": -21.79,
-   "lon": -70.17,
-   "prof": 36.5,
-   "lugar": "OFFSHORE ANTOFAGASTA, CHILE",
-   "ref": "EMSC",
-   "mag_max": 2.8,
+   "lat": -21.774,
+   "lon": -70.173,
+   "prof": 30.0,
+   "lugar": "36 km al N de Tocopilla",
+   "ref": "CSN",
+   "mag_max": 2.9,
    "agencias": {
+    "CSN": {
+     "mag": 2.9,
+     "tipo": "Mlv",
+     "prof": 30.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400443.html"
+    },
     "EMSC": {
-     "mag": 2.8,
+     "mag": 2.9,
      "tipo": "ml",
-     "prof": 36.5,
+     "prof": 30.2,
      "url": null
     }
    }
