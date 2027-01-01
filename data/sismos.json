@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T20:01:00.625989Z",
+ "actualizado": "2027-01-01T20:05:50.750556Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -20,19 +20,19 @@
  },
  "eventos": [
   {
-   "id": "20270101195516_-36.53_-71.73",
+   "id": "20270101195516_-36.46_-71.86",
    "tiempo": "2027-01-01T19:55:16Z",
-   "lat": -36.53,
-   "lon": -71.73,
-   "prof": 75.0,
-   "lugar": "16 km al O de San Fabián",
+   "lat": -36.458,
+   "lon": -71.863,
+   "prof": 80.0,
+   "lugar": "27 km al NE de Chillán",
    "ref": "CSN",
    "mag_max": 4.6,
    "agencias": {
     "CSN": {
      "mag": 4.6,
-     "tipo": "Mlv",
-     "prof": 75.0,
+     "tipo": "Mw",
+     "prof": 80.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400579.html"
     }
    }
