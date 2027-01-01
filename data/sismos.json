@@ -1,9 +1,9 @@
 {
- "actualizado": "2027-01-01T15:10:53.782263Z",
+ "actualizado": "2027-01-01T15:15:59.990464Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 249
+   "n": 247
   },
   "USGS": {
    "ok": true,
@@ -15,24 +15,24 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 296
+   "n": 294
   }
  },
  "eventos": [
   {
-   "id": "20270101150317_-22.75_-70.90",
+   "id": "20270101150317_-22.76_-70.86",
    "tiempo": "2027-01-01T15:03:17Z",
-   "lat": -22.75,
-   "lon": -70.9,
-   "prof": 10.0,
-   "lugar": "60 km al NO de Mejillones",
+   "lat": -22.758,
+   "lon": -70.863,
+   "prof": 30.0,
+   "lugar": "57 km al NO de Mejillones",
    "ref": "CSN",
    "mag_max": 3.9,
    "agencias": {
     "CSN": {
      "mag": 3.9,
      "tipo": "Mlv",
-     "prof": 10.0,
+     "prof": 30.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400544.html"
     },
     "EMSC": {
@@ -6921,54 +6921,6 @@
      "mag": 2.8,
      "tipo": "ml",
      "prof": 141.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261225151433_-18.34_-71.21",
-   "tiempo": "2026-12-25T15:14:33Z",
-   "lat": -18.336,
-   "lon": -71.211,
-   "prof": 13.0,
-   "lugar": "78 km al S de Ilo",
-   "ref": "CSN",
-   "mag_max": 3.1,
-   "agencias": {
-    "CSN": {
-     "mag": 3.1,
-     "tipo": "Mlv",
-     "prof": 13.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399469.html"
-    },
-    "EMSC": {
-     "mag": 3.1,
-     "tipo": "ml",
-     "prof": 13.2,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261225151123_-24.09_-67.44",
-   "tiempo": "2026-12-25T15:11:23Z",
-   "lat": -24.093,
-   "lon": -67.439,
-   "prof": 199.0,
-   "lugar": "72 km al SE de Socaire",
-   "ref": "CSN",
-   "mag_max": 3.5,
-   "agencias": {
-    "CSN": {
-     "mag": 3.5,
-     "tipo": "Mlv",
-     "prof": 199.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399468.html"
-    },
-    "EMSC": {
-     "mag": 3.2,
-     "tipo": "ml",
-     "prof": 199.1,
      "url": null
     }
    }
