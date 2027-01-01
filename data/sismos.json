@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T15:55:51.095093Z",
+ "actualizado": "2027-01-01T16:01:00.750361Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -19,6 +19,24 @@
   }
  },
  "eventos": [
+  {
+   "id": "20270101153009_-21.09_-68.25",
+   "tiempo": "2027-01-01T15:30:09Z",
+   "lat": -21.09,
+   "lon": -68.25,
+   "prof": 168.8,
+   "lugar": "POTOSI, BOLIVIA",
+   "ref": "EMSC",
+   "mag_max": 2.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 168.8,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20270101151546_-18.82_-69.99",
    "tiempo": "2027-01-01T15:15:46Z",
@@ -6903,24 +6921,6 @@
      "mag": 2.7,
      "tipo": "ml",
      "prof": 118.1,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261225155559_-17.50_-70.71",
-   "tiempo": "2026-12-25T15:55:59Z",
-   "lat": -17.5,
-   "lon": -70.71,
-   "prof": 18.0,
-   "lugar": "SOUTHERN PERU",
-   "ref": "EMSC",
-   "mag_max": 3.5,
-   "agencias": {
-    "EMSC": {
-     "mag": 3.5,
-     "tipo": "m",
-     "prof": 18.0,
      "url": null
     }
    }
