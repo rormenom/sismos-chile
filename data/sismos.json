@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T23:35:53.721661Z",
+ "actualizado": "2027-01-01T23:40:54.490761Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,10 +15,28 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 294
+   "n": 295
   }
  },
  "eventos": [
+  {
+   "id": "20270101233739_-31.01_-71.37",
+   "tiempo": "2027-01-01T23:37:39Z",
+   "lat": -31.01,
+   "lon": -71.37,
+   "prof": 40.9,
+   "lugar": "COQUIMBO, CHILE",
+   "ref": "EMSC",
+   "mag_max": 3.7,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.7,
+     "tipo": "ml",
+     "prof": 40.9,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20270101231002_-20.85_-70.34",
    "tiempo": "2027-01-01T23:10:02Z",
