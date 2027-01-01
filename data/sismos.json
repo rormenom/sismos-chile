@@ -1,9 +1,9 @@
 {
- "actualizado": "2027-01-01T21:55:52.850627Z",
+ "actualizado": "2027-01-01T22:01:02.048017Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 245
+   "n": 246
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 290
+   "n": 291
   }
  },
  "eventos": [
+  {
+   "id": "20270101215038_-32.52_-69.98",
+   "tiempo": "2027-01-01T21:50:38Z",
+   "lat": -32.517,
+   "lon": -69.982,
+   "prof": 120.0,
+   "lugar": "68 km al NE de Los Andes",
+   "ref": "CSN",
+   "mag_max": 3.5,
+   "agencias": {
+    "CSN": {
+     "mag": 3.5,
+     "tipo": "Mlv",
+     "prof": 120.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400598.html"
+    },
+    "EMSC": {
+     "mag": 3.5,
+     "tipo": "ml",
+     "prof": 120.1,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20270101210656_-22.00_-68.70",
    "tiempo": "2027-01-01T21:06:56Z",
