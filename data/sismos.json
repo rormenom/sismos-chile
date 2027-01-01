@@ -1,9 +1,9 @@
 {
- "actualizado": "2027-01-01T12:30:58.036034Z",
+ "actualizado": "2027-01-01T12:35:49.124325Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 246
+   "n": 247
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 292
+   "n": 293
   }
  },
  "eventos": [
+  {
+   "id": "20270101122032_-22.17_-68.69",
+   "tiempo": "2027-01-01T12:20:32Z",
+   "lat": -22.167,
+   "lon": -68.685,
+   "prof": 122.0,
+   "lugar": "42 km al NE de Calama",
+   "ref": "CSN",
+   "mag_max": 2.8,
+   "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 122.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400527.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 121.9,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20270101121933_-27.53_-69.08",
    "tiempo": "2027-01-01T12:19:33Z",
