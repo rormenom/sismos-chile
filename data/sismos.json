@@ -1,9 +1,9 @@
 {
- "actualizado": "2027-01-01T23:40:54.490761Z",
+ "actualizado": "2027-01-01T23:45:54.101634Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 249
+   "n": 250
   },
   "USGS": {
    "ok": true,
@@ -15,24 +15,30 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 295
+   "n": 294
   }
  },
  "eventos": [
   {
-   "id": "20270101233739_-31.01_-71.37",
-   "tiempo": "2027-01-01T23:37:39Z",
-   "lat": -31.01,
-   "lon": -71.37,
-   "prof": 40.9,
-   "lugar": "COQUIMBO, CHILE",
-   "ref": "EMSC",
-   "mag_max": 3.7,
+   "id": "20270101233738_-31.00_-71.30",
+   "tiempo": "2027-01-01T23:37:38Z",
+   "lat": -31.004,
+   "lon": -71.301,
+   "prof": 64.0,
+   "lugar": "20 km al S de Punitaqui",
+   "ref": "CSN",
+   "mag_max": 3.6,
    "agencias": {
+    "CSN": {
+     "mag": 3.6,
+     "tipo": "Mlv",
+     "prof": 64.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400615.html"
+    },
     "EMSC": {
-     "mag": 3.7,
+     "mag": 3.6,
      "tipo": "ml",
-     "prof": 40.9,
+     "prof": 64.0,
      "url": null
     }
    }
@@ -6933,24 +6939,6 @@
      "mag": 2.7,
      "tipo": "ml",
      "prof": 32.1,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261225234501_-31.60_-69.46",
-   "tiempo": "2026-12-25T23:45:01Z",
-   "lat": -31.6,
-   "lon": -69.46,
-   "prof": 106.0,
-   "lugar": "SAN JUAN, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 3.1,
-   "agencias": {
-    "EMSC": {
-     "mag": 3.1,
-     "tipo": "m",
-     "prof": 106.0,
      "url": null
     }
    }
