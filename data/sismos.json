@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T23:10:52.347436Z",
+ "actualizado": "2027-01-01T23:15:52.921241Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,10 +15,28 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 293
+   "n": 294
   }
  },
  "eventos": [
+  {
+   "id": "20270101231002_-20.85_-70.34",
+   "tiempo": "2027-01-01T23:10:02Z",
+   "lat": -20.85,
+   "lon": -70.34,
+   "prof": 56.0,
+   "lugar": "OFFSHORE TARAPACA, CHILE",
+   "ref": "EMSC",
+   "mag_max": 2.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 56.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20270101230347_-28.81_-71.45",
    "tiempo": "2027-01-01T23:03:47Z",
