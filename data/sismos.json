@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T02:26:12.303561Z",
+ "actualizado": "2027-01-01T02:30:59.906377Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,48 +15,54 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 296
+   "n": 295
   }
  },
  "eventos": [
   {
-   "id": "20270101022223_-23.74_-67.22",
+   "id": "20270101022223_-23.72_-67.17",
    "tiempo": "2027-01-01T02:22:23Z",
-   "lat": -23.74,
-   "lon": -67.22,
-   "prof": 248.4,
-   "lugar": "JUJUY, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 3.8,
+   "lat": -23.718,
+   "lon": -67.171,
+   "prof": 246.0,
+   "lugar": "75 km al E de Socaire",
+   "ref": "CSN",
+   "mag_max": 3.9,
    "agencias": {
+    "CSN": {
+     "mag": 3.9,
+     "tipo": "Mlv",
+     "prof": 246.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400459.html"
+    },
     "EMSC": {
-     "mag": 3.8,
+     "mag": 3.9,
      "tipo": "ml",
-     "prof": 248.4,
+     "prof": 245.8,
      "url": null
     }
    }
   },
   {
-   "id": "20270101022015_-29.65_-72.07",
+   "id": "20270101022015_-29.66_-72.03",
    "tiempo": "2027-01-01T02:20:15Z",
-   "lat": -29.65,
-   "lon": -72.07,
-   "prof": 30.0,
-   "lugar": "73 km al SO de Punta de Choros",
+   "lat": -29.661,
+   "lon": -72.031,
+   "prof": 29.0,
+   "lugar": "71 km al SO de Punta de Choros",
    "ref": "CSN",
-   "mag_max": 4.4,
+   "mag_max": 4.3,
    "agencias": {
     "CSN": {
-     "mag": 4.4,
+     "mag": 4.3,
      "tipo": "Mlv",
-     "prof": 30.0,
+     "prof": 29.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400458.html"
     },
     "EMSC": {
-     "mag": 4.4,
+     "mag": 4.3,
      "tipo": "ml",
-     "prof": 30.0,
+     "prof": 28.6,
      "url": null
     }
    }
@@ -6933,30 +6939,6 @@
      "mag": 3.2,
      "tipo": "ml",
      "prof": 28.9,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261225022626_-28.70_-71.46",
-   "tiempo": "2026-12-25T02:26:26Z",
-   "lat": -28.705,
-   "lon": -71.456,
-   "prof": 26.0,
-   "lugar": "35 km al SO de Huasco",
-   "ref": "CSN",
-   "mag_max": 3.5,
-   "agencias": {
-    "CSN": {
-     "mag": 3.5,
-     "tipo": "Mlv",
-     "prof": 26.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399386.html"
-    },
-    "EMSC": {
-     "mag": 3.5,
-     "tipo": "ml",
-     "prof": 25.8,
      "url": null
     }
    }
