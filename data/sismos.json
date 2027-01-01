@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T16:01:00.750361Z",
+ "actualizado": "2027-01-01T16:05:50.533170Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 294
+   "n": 293
   }
  },
  "eventos": [
@@ -23,12 +23,18 @@
    "id": "20270101153009_-21.09_-68.25",
    "tiempo": "2027-01-01T15:30:09Z",
    "lat": -21.09,
-   "lon": -68.25,
-   "prof": 168.8,
-   "lugar": "POTOSI, BOLIVIA",
-   "ref": "EMSC",
+   "lon": -68.254,
+   "prof": 169.0,
+   "lugar": "15 km al N de Ollagüe",
+   "ref": "CSN",
    "mag_max": 2.6,
    "agencias": {
+    "CSN": {
+     "mag": 2.6,
+     "tipo": "Mlv",
+     "prof": 169.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400548.html"
+    },
     "EMSC": {
      "mag": 2.6,
      "tipo": "ml",
@@ -6897,30 +6903,6 @@
      "mag": 3.6,
      "tipo": "m",
      "prof": 116.0,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261225160241_-21.08_-69.02",
-   "tiempo": "2026-12-25T16:02:41Z",
-   "lat": -21.084,
-   "lon": -69.019,
-   "prof": 118.0,
-   "lugar": "47 km al SO de Mina Collahuasi",
-   "ref": "CSN",
-   "mag_max": 2.7,
-   "agencias": {
-    "CSN": {
-     "mag": 2.7,
-     "tipo": "Mlv",
-     "prof": 118.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399477.html"
-    },
-    "EMSC": {
-     "mag": 2.7,
-     "tipo": "ml",
-     "prof": 118.1,
      "url": null
     }
    }
