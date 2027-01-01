@@ -1,9 +1,9 @@
 {
- "actualizado": "2027-01-01T16:50:51.441736Z",
+ "actualizado": "2027-01-01T16:55:48.989211Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 249
+   "n": 250
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 296
+   "n": 295
   }
  },
  "eventos": [
@@ -23,12 +23,18 @@
    "id": "20270101164606_-22.69_-68.48",
    "tiempo": "2027-01-01T16:46:06Z",
    "lat": -22.69,
-   "lon": -68.48,
-   "prof": 101.7,
-   "lugar": "ANTOFAGASTA, CHILE",
-   "ref": "EMSC",
+   "lon": -68.484,
+   "prof": 102.0,
+   "lugar": "39 km al NO de San Pedro de Atacama",
+   "ref": "CSN",
    "mag_max": 2.8,
    "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 102.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400559.html"
+    },
     "EMSC": {
      "mag": 2.8,
      "tipo": "ml",
@@ -6951,24 +6957,6 @@
      "mag": 2.7,
      "tipo": "ml",
      "prof": 106.4,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261225165442_-31.84_-67.12",
-   "tiempo": "2026-12-25T16:54:42Z",
-   "lat": -31.84,
-   "lon": -67.12,
-   "prof": 116.0,
-   "lugar": "SAN JUAN, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 3.6,
-   "agencias": {
-    "EMSC": {
-     "mag": 3.6,
-     "tipo": "m",
-     "prof": 116.0,
      "url": null
     }
    }
