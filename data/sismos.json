@@ -1,9 +1,9 @@
 {
- "actualizado": "2027-01-01T07:05:50.725433Z",
+ "actualizado": "2027-01-01T07:10:51.717473Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 245
+   "n": 246
   },
   "USGS": {
    "ok": true,
@@ -46,13 +46,19 @@
   {
    "id": "20270101065658_-30.55_-71.26",
    "tiempo": "2027-01-01T06:56:58Z",
-   "lat": -30.55,
-   "lon": -71.26,
-   "prof": 63.8,
-   "lugar": "COQUIMBO, CHILE",
-   "ref": "EMSC",
+   "lat": -30.548,
+   "lon": -71.257,
+   "prof": 64.0,
+   "lugar": "8 km al NO de Ovalle",
+   "ref": "CSN",
    "mag_max": 2.8,
    "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 64.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400487.html"
+    },
     "EMSC": {
      "mag": 2.8,
      "tipo": "ml",
