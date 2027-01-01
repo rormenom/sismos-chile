@@ -1,9 +1,9 @@
 {
- "actualizado": "2027-01-01T06:30:59.466948Z",
+ "actualizado": "2027-01-01T06:35:54.090086Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 245
+   "n": 244
   },
   "USGS": {
    "ok": true,
@@ -15,16 +15,16 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 292
+   "n": 291
   }
  },
  "eventos": [
   {
-   "id": "20270101062309_-24.01_-68.27",
+   "id": "20270101062309_-24.00_-68.29",
    "tiempo": "2027-01-01T06:23:09Z",
-   "lat": -24.007,
-   "lon": -68.274,
-   "prof": 116.0,
+   "lat": -23.996,
+   "lon": -68.286,
+   "prof": 118.0,
    "lugar": "61 km al SO de Socaire",
    "ref": "CSN",
    "mag_max": 4.4,
@@ -32,13 +32,13 @@
     "CSN": {
      "mag": 4.4,
      "tipo": "Mlv",
-     "prof": 116.0,
+     "prof": 118.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400484.html"
     },
     "EMSC": {
      "mag": 4.4,
      "tipo": "ml",
-     "prof": 115.8,
+     "prof": 117.5,
      "url": null
     }
    }
@@ -6849,30 +6849,6 @@
      "mag": 2.7,
      "tipo": "ml",
      "prof": 120.3,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261225063325_-36.92_-73.56",
-   "tiempo": "2026-12-25T06:33:25Z",
-   "lat": -36.92,
-   "lon": -73.564,
-   "prof": 21.0,
-   "lugar": "39 km al O de Coronel",
-   "ref": "CSN",
-   "mag_max": 2.6,
-   "agencias": {
-    "CSN": {
-     "mag": 2.6,
-     "tipo": "Mlv",
-     "prof": 21.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399411.html"
-    },
-    "EMSC": {
-     "mag": 2.6,
-     "tipo": "ml",
-     "prof": 20.7,
      "url": null
     }
    }
