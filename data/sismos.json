@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T05:30:57.167509Z",
+ "actualizado": "2027-01-01T05:35:50.821736Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -20,19 +20,19 @@
  },
  "eventos": [
   {
-   "id": "20270101052042_-21.00_-68.88",
+   "id": "20270101052042_-21.01_-68.87",
    "tiempo": "2027-01-01T05:20:42Z",
-   "lat": -20.999,
-   "lon": -68.876,
-   "prof": 108.0,
+   "lat": -21.007,
+   "lon": -68.874,
+   "prof": 107.0,
    "lugar": "30 km al SO de Mina Collahuasi",
    "ref": "CSN",
    "mag_max": 2.8,
    "agencias": {
     "CSN": {
-     "mag": 2.7,
+     "mag": 2.8,
      "tipo": "Mlv",
-     "prof": 108.0,
+     "prof": 107.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400474.html"
     },
     "EMSC": {
