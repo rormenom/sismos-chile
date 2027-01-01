@@ -1,9 +1,9 @@
 {
- "actualizado": "2027-01-01T23:05:59.755675Z",
+ "actualizado": "2027-01-01T23:10:52.347436Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 247
+   "n": 248
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 292
+   "n": 293
   }
  },
  "eventos": [
+  {
+   "id": "20270101230347_-28.81_-71.45",
+   "tiempo": "2027-01-01T23:03:47Z",
+   "lat": -28.809,
+   "lon": -71.454,
+   "prof": 30.0,
+   "lugar": "44 km al SO de Huasco",
+   "ref": "CSN",
+   "mag_max": 2.7,
+   "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 30.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400609.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 30.3,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20270101224717_-23.00_-67.06",
    "tiempo": "2027-01-01T22:47:17Z",
