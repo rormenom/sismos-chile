@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T16:35:50.586741Z",
+ "actualizado": "2027-01-01T16:40:53.470116Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -20,23 +20,23 @@
  },
  "eventos": [
   {
-   "id": "20270101162905_-24.07_-67.31",
-   "tiempo": "2027-01-01T16:29:05Z",
-   "lat": -24.07,
-   "lon": -67.31,
-   "prof": 236.0,
-   "lugar": "80 km al SE de Socaire",
+   "id": "20270101162907_-24.03_-67.11",
+   "tiempo": "2027-01-01T16:29:07Z",
+   "lat": -24.027,
+   "lon": -67.108,
+   "prof": 178.0,
+   "lugar": "83 km al O de San Antonio de los Cobres",
    "ref": "CSN",
-   "mag_max": 4.2,
+   "mag_max": 4.1,
    "agencias": {
     "CSN": {
-     "mag": 4.2,
+     "mag": 4.1,
      "tipo": "Mlv",
-     "prof": 236.0,
+     "prof": 178.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400557.html"
     },
     "EMSC": {
-     "mag": 4.1,
+     "mag": 3.7,
      "tipo": "ml",
      "prof": 178.0,
      "url": null
