@@ -1,9 +1,9 @@
 {
- "actualizado": "2027-01-01T14:55:49.581241Z",
+ "actualizado": "2027-01-01T15:01:04.577488Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 247
+   "n": 248
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 294
+   "n": 295
   }
  },
  "eventos": [
+  {
+   "id": "20270101145233_-34.34_-70.64",
+   "tiempo": "2027-01-01T14:52:33Z",
+   "lat": -34.341,
+   "lon": -70.643,
+   "prof": 108.0,
+   "lugar": "21 km al SE de Rancagua",
+   "ref": "CSN",
+   "mag_max": 2.6,
+   "agencias": {
+    "CSN": {
+     "mag": 2.6,
+     "tipo": "Mlv",
+     "prof": 108.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400541.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 107.6,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20270101131627_-21.04_-69.02",
    "tiempo": "2027-01-01T13:16:27Z",
