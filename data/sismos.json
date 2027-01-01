@@ -1,9 +1,9 @@
 {
- "actualizado": "2027-01-01T18:01:03.276617Z",
+ "actualizado": "2027-01-01T18:05:51.038554Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 250
+   "n": 252
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,58 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 296
+   "n": 298
   }
  },
  "eventos": [
+  {
+   "id": "20270101175544_-35.06_-70.83",
+   "tiempo": "2027-01-01T17:55:44Z",
+   "lat": -35.06,
+   "lon": -70.827,
+   "prof": 108.0,
+   "lugar": "37 km al O de Termas del Flaco",
+   "ref": "CSN",
+   "mag_max": 2.8,
+   "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 108.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400568.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 107.8,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20270101175345_-25.11_-69.03",
+   "tiempo": "2027-01-01T17:53:45Z",
+   "lat": -25.106,
+   "lon": -69.025,
+   "prof": 102.0,
+   "lugar": "93 km al S de Mina La Escondida",
+   "ref": "CSN",
+   "mag_max": 2.5,
+   "agencias": {
+    "CSN": {
+     "mag": 2.5,
+     "tipo": "Mlv",
+     "prof": 102.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400569.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 101.5,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20270101164606_-22.69_-68.48",
    "tiempo": "2027-01-01T16:46:06Z",
