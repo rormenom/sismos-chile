@@ -1,9 +1,9 @@
 {
- "actualizado": "2027-01-01T07:41:10.311456Z",
+ "actualizado": "2027-01-01T07:45:55.034354Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 244
+   "n": 245
   },
   "USGS": {
    "ok": true,
@@ -15,20 +15,44 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 293
+   "n": 294
   }
  },
  "eventos": [
   {
+   "id": "20270101073608_-31.97_-69.79",
+   "tiempo": "2027-01-01T07:36:08Z",
+   "lat": -31.97,
+   "lon": -69.79,
+   "prof": 103.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "m",
+     "prof": 103.0,
+     "url": null
+    }
+   }
+  },
+  {
    "id": "20270101073347_-19.94_-69.98",
    "tiempo": "2027-01-01T07:33:47Z",
-   "lat": -19.94,
-   "lon": -69.98,
-   "prof": 65.3,
-   "lugar": "TARAPACA, CHILE",
-   "ref": "EMSC",
+   "lat": -19.943,
+   "lon": -69.978,
+   "prof": 65.0,
+   "lugar": "35 km al NE de Iquique",
+   "ref": "CSN",
    "mag_max": 2.7,
    "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 65.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400491.html"
+    },
     "EMSC": {
      "mag": 2.7,
      "tipo": "ml",
