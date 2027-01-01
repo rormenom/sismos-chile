@@ -1,9 +1,9 @@
 {
- "actualizado": "2027-01-01T21:10:55.984224Z",
+ "actualizado": "2027-01-01T21:15:53.939507Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 245
+   "n": 246
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 291
+   "n": 292
   }
  },
  "eventos": [
+  {
+   "id": "20270101210601_-18.61_-69.68",
+   "tiempo": "2027-01-01T21:06:01Z",
+   "lat": -18.606,
+   "lon": -69.677,
+   "prof": 120.0,
+   "lugar": "47 km al S de Putre",
+   "ref": "CSN",
+   "mag_max": 2.6,
+   "agencias": {
+    "CSN": {
+     "mag": 2.6,
+     "tipo": "Mlv",
+     "prof": 120.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400590.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 120.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20270101195516_-36.46_-71.86",
    "tiempo": "2027-01-01T19:55:16Z",
