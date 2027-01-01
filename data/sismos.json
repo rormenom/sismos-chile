@@ -1,9 +1,9 @@
 {
- "actualizado": "2027-01-01T10:45:52.479737Z",
+ "actualizado": "2027-01-01T10:50:54.835551Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 246
+   "n": 247
   },
   "USGS": {
    "ok": true,
@@ -20,6 +20,30 @@
  },
  "eventos": [
   {
+   "id": "20270101103710_-33.79_-71.80",
+   "tiempo": "2027-01-01T10:37:10Z",
+   "lat": -33.793,
+   "lon": -71.796,
+   "prof": 29.0,
+   "lugar": "18 km al N de Navidad",
+   "ref": "CSN",
+   "mag_max": 2.7,
+   "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 29.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400509.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 29.2,
+     "url": null
+    }
+   }
+  },
+  {
    "id": "20270101103710_-33.82_-71.79",
    "tiempo": "2027-01-01T10:37:10Z",
    "lat": -33.82,
@@ -34,12 +58,6 @@
      "tipo": "Mlv",
      "prof": 37.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400508.html"
-    },
-    "EMSC": {
-     "mag": 2.7,
-     "tipo": "ml",
-     "prof": 29.2,
-     "url": null
     }
    }
   },
