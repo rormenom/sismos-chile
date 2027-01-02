@@ -1,9 +1,9 @@
 {
- "actualizado": "2027-01-02T14:45:53.819449Z",
+ "actualizado": "2027-01-02T14:50:50.865748Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 262
+   "n": 263
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 311
+   "n": 312
   }
  },
  "eventos": [
+  {
+   "id": "20270102143638_-23.20_-68.22",
+   "tiempo": "2027-01-02T14:36:38Z",
+   "lat": -23.199,
+   "lon": -68.223,
+   "prof": 152.0,
+   "lugar": "31 km al S de San Pedro de Atacama",
+   "ref": "CSN",
+   "mag_max": 2.5,
+   "agencias": {
+    "CSN": {
+     "mag": 2.5,
+     "tipo": "Mlv",
+     "prof": 152.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400704.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 152.2,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20270102141414_-18.13_-69.87",
    "tiempo": "2027-01-02T14:14:14Z",
