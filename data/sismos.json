@@ -1,9 +1,9 @@
 {
- "actualizado": "2027-01-02T04:01:16.746819Z",
+ "actualizado": "2027-01-02T04:05:53.285501Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 255
+   "n": 256
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 302
+   "n": 303
   }
  },
  "eventos": [
+  {
+   "id": "20270102035821_-34.94_-72.00",
+   "tiempo": "2027-01-02T03:58:21Z",
+   "lat": -34.935,
+   "lon": -71.998,
+   "prof": 45.0,
+   "lugar": "6 km al S de Vichuquén",
+   "ref": "CSN",
+   "mag_max": 2.7,
+   "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 45.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400638.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 45.3,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20270102033919_-26.75_-72.06",
    "tiempo": "2027-01-02T03:39:19Z",
