@@ -1,9 +1,9 @@
 {
- "actualizado": "2027-01-02T09:55:53.403013Z",
+ "actualizado": "2027-01-02T10:01:05.653823Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 260
+   "n": 261
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 307
+   "n": 308
   }
  },
  "eventos": [
+  {
+   "id": "20270102094609_-39.07_-75.09",
+   "tiempo": "2027-01-02T09:46:09Z",
+   "lat": -39.067,
+   "lon": -75.087,
+   "prof": 25.0,
+   "lugar": "160 km al SO de Tirúa",
+   "ref": "CSN",
+   "mag_max": 2.8,
+   "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 25.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400680.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 25.2,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20270102071811_-24.06_-67.50",
    "tiempo": "2027-01-02T07:18:11Z",
