@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T03:15:53.616399Z",
+ "actualizado": "2027-01-02T03:21:25.836857Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": false,
-   "error": "HTTP Error 500: Internal Server Error"
+   "error": "The read operation timed out"
   }
  },
  "eventos": [
