@@ -1,9 +1,9 @@
 {
- "actualizado": "2027-01-02T16:21:06.298037Z",
+ "actualizado": "2027-01-02T16:26:02.629903Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 262
+   "n": 263
   },
   "USGS": {
    "ok": true,
@@ -20,15 +20,21 @@
  },
  "eventos": [
   {
-   "id": "20270102154244_-21.03_-67.75",
+   "id": "20270102154244_-21.04_-67.75",
    "tiempo": "2027-01-02T15:42:44Z",
-   "lat": -21.03,
-   "lon": -67.75,
-   "prof": 192.1,
-   "lugar": "POTOSI, BOLIVIA",
-   "ref": "EMSC",
+   "lat": -21.035,
+   "lon": -67.748,
+   "prof": 192.0,
+   "lugar": "57 km al E de Ollagüe",
+   "ref": "CSN",
    "mag_max": 3.4,
    "agencias": {
+    "CSN": {
+     "mag": 3.4,
+     "tipo": "Mlv",
+     "prof": 192.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400713.html"
+    },
     "EMSC": {
      "mag": 3.4,
      "tipo": "ml",
