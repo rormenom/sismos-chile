@@ -1,9 +1,9 @@
 {
- "actualizado": "2027-01-02T05:31:00.272506Z",
+ "actualizado": "2027-01-02T05:35:51.013213Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 257
+   "n": 258
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 305
+   "n": 306
   }
  },
  "eventos": [
+  {
+   "id": "20270102052612_-21.40_-69.08",
+   "tiempo": "2027-01-02T05:26:12Z",
+   "lat": -21.4,
+   "lon": -69.081,
+   "prof": 98.0,
+   "lugar": "55 km al NE de Quillagua",
+   "ref": "CSN",
+   "mag_max": 2.8,
+   "agencias": {
+    "CSN": {
+     "mag": 2.8,
+     "tipo": "Mlv",
+     "prof": 98.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400648.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 98.2,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20270102044121_-21.14_-68.79",
    "tiempo": "2027-01-02T04:41:21Z",
