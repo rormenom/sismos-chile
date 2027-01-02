@@ -1,9 +1,9 @@
 {
- "actualizado": "2027-01-02T03:46:08.085685Z",
+ "actualizado": "2027-01-02T03:50:52.003159Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 254
+   "n": 255
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 301
+   "n": 302
   }
  },
  "eventos": [
+  {
+   "id": "20270102033919_-26.75_-72.06",
+   "tiempo": "2027-01-02T03:39:19Z",
+   "lat": -26.75,
+   "lon": -72.06,
+   "prof": 20.0,
+   "lugar": "128 km al O de Caldera",
+   "ref": "CSN",
+   "mag_max": 3.2,
+   "agencias": {
+    "CSN": {
+     "mag": 3.2,
+     "tipo": "Mlv",
+     "prof": 20.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400636.html"
+    },
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 20.0,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20270102031944_-23.96_-66.94",
    "tiempo": "2027-01-02T03:19:44Z",
