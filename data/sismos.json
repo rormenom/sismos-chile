@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T00:45:53.187335Z",
+ "actualizado": "2027-01-02T00:51:18.876981Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -15,10 +15,28 @@
   },
   "EMSC": {
    "ok": false,
-   "error": "HTTP Error 500: Internal Server Error"
+   "error": "Remote end closed connection without response"
   }
  },
  "eventos": [
+  {
+   "id": "20270102003829_-29.87_-71.54",
+   "tiempo": "2027-01-02T00:38:29Z",
+   "lat": -29.87,
+   "lon": -71.54,
+   "prof": 31.0,
+   "lugar": "28 km al O de La Serena",
+   "ref": "CSN",
+   "mag_max": 2.9,
+   "agencias": {
+    "CSN": {
+     "mag": 2.9,
+     "tipo": "Mlv",
+     "prof": 31.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400621.html"
+    }
+   }
+  },
   {
    "id": "20270102003253_-19.61_-69.38",
    "tiempo": "2027-01-02T00:32:53Z",
@@ -4618,24 +4636,6 @@
      "tipo": "Mlv",
      "prof": 233.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399559.html"
-    }
-   }
-  },
-  {
-   "id": "20261226004551_-28.21_-69.94",
-   "tiempo": "2026-12-26T00:45:51Z",
-   "lat": -28.213,
-   "lon": -69.937,
-   "prof": 98.0,
-   "lugar": "81 km al NE de Alto del Carmen",
-   "ref": "CSN",
-   "mag_max": 2.6,
-   "agencias": {
-    "CSN": {
-     "mag": 2.6,
-     "tipo": "Mlv",
-     "prof": 98.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399556.html"
     }
    }
   }
