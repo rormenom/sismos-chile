@@ -1,9 +1,9 @@
 {
- "actualizado": "2027-01-02T15:15:52.684161Z",
+ "actualizado": "2027-01-02T15:20:54.250760Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 263
+   "n": 264
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 312
+   "n": 313
   }
  },
  "eventos": [
+  {
+   "id": "20270102150944_-35.31_-70.83",
+   "tiempo": "2027-01-02T15:09:44Z",
+   "lat": -35.31,
+   "lon": -70.825,
+   "prof": 102.0,
+   "lugar": "52 km al SE de Curicó",
+   "ref": "CSN",
+   "mag_max": 2.6,
+   "agencias": {
+    "CSN": {
+     "mag": 2.6,
+     "tipo": "Mlv",
+     "prof": 102.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400709.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 102.1,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20270102145420_-21.37_-68.91",
    "tiempo": "2027-01-02T14:54:20Z",
