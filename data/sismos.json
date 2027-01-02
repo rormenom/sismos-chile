@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T07:35:49.463960Z",
+ "actualizado": "2027-01-02T07:40:56.585398Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -14,8 +14,8 @@
    "error": "<urlopen error timed out>"
   },
   "EMSC": {
-   "ok": false,
-   "error": "HTTP Error 500: Internal Server Error"
+   "ok": true,
+   "n": 309
   }
  },
  "eventos": [
@@ -34,6 +34,12 @@
      "tipo": "Mlv",
      "prof": 210.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400664.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 209.9,
+     "url": null
     }
    }
   },
@@ -52,6 +58,12 @@
      "tipo": "Mlv",
      "prof": 129.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400663.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 128.8,
+     "url": null
     }
    }
   },
@@ -70,6 +82,12 @@
      "tipo": "Mlv",
      "prof": 238.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400659.html"
+    },
+    "EMSC": {
+     "mag": 3.6,
+     "tipo": "ml",
+     "prof": 237.9,
+     "url": null
     }
    }
   },
@@ -88,6 +106,12 @@
      "tipo": "Mlv",
      "prof": 213.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400655.html"
+    },
+    "EMSC": {
+     "mag": 3.4,
+     "tipo": "ml",
+     "prof": 213.1,
+     "url": null
     }
    }
   },
@@ -106,6 +130,12 @@
      "tipo": "Mlv",
      "prof": 98.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400648.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 98.2,
+     "url": null
     }
    }
   },
@@ -124,6 +154,12 @@
      "tipo": "Mlv",
      "prof": 14.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400650.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 14.4,
+     "url": null
     }
    }
   },
@@ -142,6 +178,12 @@
      "tipo": "Mlv",
      "prof": 38.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400649.html"
+    },
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "ml",
+     "prof": 37.7,
+     "url": null
     }
    }
   },
@@ -160,6 +202,30 @@
      "tipo": "Mlv",
      "prof": 139.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400641.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 138.8,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20270102042956_-31.60_-68.20",
+   "tiempo": "2027-01-02T04:29:56Z",
+   "lat": -31.6,
+   "lon": -68.2,
+   "prof": 61.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.8,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "m",
+     "prof": 61.0,
+     "url": null
     }
    }
   },
@@ -178,6 +244,12 @@
      "tipo": "Mlv",
      "prof": 200.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400639.html"
+    },
+    "EMSC": {
+     "mag": 3.3,
+     "tipo": "ml",
+     "prof": 199.7,
+     "url": null
     }
    }
   },
@@ -196,6 +268,12 @@
      "tipo": "Mlv",
      "prof": 45.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400638.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 45.3,
+     "url": null
     }
    }
   },
@@ -214,6 +292,12 @@
      "tipo": "Mlv",
      "prof": 20.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400636.html"
+    },
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 20.0,
+     "url": null
     }
    }
   },
@@ -232,6 +316,12 @@
      "tipo": "Mlv",
      "prof": 228.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400635.html"
+    },
+    "EMSC": {
+     "mag": 3.5,
+     "tipo": "ml",
+     "prof": 228.0,
+     "url": null
     }
    }
   },
@@ -250,6 +340,30 @@
      "tipo": "Mlv",
      "prof": 99.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400632.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 98.9,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20270102023750_-31.00_-68.79",
+   "tiempo": "2027-01-02T02:37:50Z",
+   "lat": -31.0,
+   "lon": -68.79,
+   "prof": 106.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 3.2,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "m",
+     "prof": 106.0,
+     "url": null
     }
    }
   },
@@ -268,6 +382,12 @@
      "tipo": "Mlv",
      "prof": 83.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400630.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 82.9,
+     "url": null
     }
    }
   },
@@ -286,6 +406,12 @@
      "tipo": "Mlv",
      "prof": 60.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400629.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 60.0,
+     "url": null
     }
    }
   },
@@ -304,6 +430,12 @@
      "tipo": "Mlv",
      "prof": 86.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400628.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 85.6,
+     "url": null
     }
    }
   },
@@ -322,6 +454,12 @@
      "tipo": "Mlv",
      "prof": 31.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400621.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 31.3,
+     "url": null
     }
    }
   },
@@ -340,6 +478,12 @@
      "tipo": "Mlv",
      "prof": 102.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400620.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 102.0,
+     "url": null
     }
    }
   },
@@ -358,6 +502,12 @@
      "tipo": "Mlv",
      "prof": 20.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400619.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 19.6,
+     "url": null
     }
    }
   },
@@ -376,6 +526,12 @@
      "tipo": "Mlv",
      "prof": 195.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400616.html"
+    },
+    "EMSC": {
+     "mag": 3.4,
+     "tipo": "ml",
+     "prof": 195.0,
+     "url": null
     }
    }
   },
@@ -394,6 +550,12 @@
      "tipo": "Mlv",
      "prof": 64.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400615.html"
+    },
+    "EMSC": {
+     "mag": 3.6,
+     "tipo": "ml",
+     "prof": 64.0,
+     "url": null
     }
    }
   },
@@ -412,6 +574,12 @@
      "tipo": "Mlv",
      "prof": 56.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400610.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 56.0,
+     "url": null
     }
    }
   },
@@ -430,6 +598,12 @@
      "tipo": "Mlv",
      "prof": 30.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400609.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 30.3,
+     "url": null
     }
    }
   },
@@ -448,6 +622,12 @@
      "tipo": "Mlv",
      "prof": 271.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400607.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 270.9,
+     "url": null
     }
    }
   },
@@ -466,6 +646,30 @@
      "tipo": "Mlv",
      "prof": 41.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400606.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 40.9,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20270101222234_-31.76_-69.87",
+   "tiempo": "2027-01-01T22:22:34Z",
+   "lat": -31.756,
+   "lon": -69.871,
+   "prof": 104.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 3.1,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "m",
+     "prof": 104.0,
+     "url": null
     }
    }
   },
@@ -484,6 +688,12 @@
      "tipo": "Mlv",
      "prof": 133.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400599.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 133.2,
+     "url": null
     }
    }
   },
@@ -502,6 +712,12 @@
      "tipo": "Mlv",
      "prof": 120.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400598.html"
+    },
+    "EMSC": {
+     "mag": 3.5,
+     "tipo": "ml",
+     "prof": 120.1,
+     "url": null
     }
    }
   },
@@ -520,6 +736,12 @@
      "tipo": "Mlv",
      "prof": 114.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400593.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 114.0,
+     "url": null
     }
    }
   },
@@ -562,6 +784,12 @@
      "tipo": "mb",
      "prof": 82.156,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9sy"
+    },
+    "EMSC": {
+     "mag": 4.5,
+     "tipo": "mb",
+     "prof": 80.0,
+     "url": null
     }
    }
   },
@@ -580,6 +808,30 @@
      "tipo": "Mlv",
      "prof": 97.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400574.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 97.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20270101185312_-30.92_-68.95",
+   "tiempo": "2027-01-01T18:53:12Z",
+   "lat": -30.916,
+   "lon": -68.948,
+   "prof": 110.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "m",
+     "prof": 110.0,
+     "url": null
     }
    }
   },
@@ -598,6 +850,12 @@
      "tipo": "Mlv",
      "prof": 108.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400568.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 107.8,
+     "url": null
     }
    }
   },
@@ -616,6 +874,12 @@
      "tipo": "Mlv",
      "prof": 102.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400569.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 101.5,
+     "url": null
     }
    }
   },
@@ -634,6 +898,12 @@
      "tipo": "Mlv",
      "prof": 102.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400559.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 101.7,
+     "url": null
     }
    }
   },
@@ -652,6 +922,12 @@
      "tipo": "Mlv",
      "prof": 178.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400557.html"
+    },
+    "EMSC": {
+     "mag": 3.7,
+     "tipo": "ml",
+     "prof": 178.0,
+     "url": null
     }
    }
   },
@@ -670,6 +946,12 @@
      "tipo": "Mlv",
      "prof": 39.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400554.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 39.3,
+     "url": null
     }
    }
   },
@@ -688,6 +970,12 @@
      "tipo": "Mlv",
      "prof": 169.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400548.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 168.8,
+     "url": null
     }
    }
   },
@@ -706,6 +994,12 @@
      "tipo": "Mlv",
      "prof": 26.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400547.html"
+    },
+    "EMSC": {
+     "mag": 3.6,
+     "tipo": "ml",
+     "prof": 25.9,
+     "url": null
     }
    }
   },
@@ -724,6 +1018,12 @@
      "tipo": "Mlv",
      "prof": 30.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400544.html"
+    },
+    "EMSC": {
+     "mag": 3.9,
+     "tipo": "ml",
+     "prof": 29.6,
+     "url": null
     }
    }
   },
@@ -742,6 +1042,30 @@
      "tipo": "Mlv",
      "prof": 108.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400541.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 107.6,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20270101134150_-27.92_-66.68",
+   "tiempo": "2027-01-01T13:41:50Z",
+   "lat": -27.919,
+   "lon": -66.677,
+   "prof": 182.0,
+   "lugar": "CATAMARCA, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "m",
+     "prof": 182.0,
+     "url": null
     }
    }
   },
@@ -760,6 +1084,30 @@
      "tipo": "Mlv",
      "prof": 116.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400532.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 115.7,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20270101131624_-31.37_-69.10",
+   "tiempo": "2027-01-01T13:16:24Z",
+   "lat": -31.37,
+   "lon": -69.1,
+   "prof": 95.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "m",
+     "prof": 95.0,
+     "url": null
     }
    }
   },
@@ -778,6 +1126,12 @@
      "tipo": "Mlv",
      "prof": 140.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400531.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 140.0,
+     "url": null
     }
    }
   },
@@ -796,6 +1150,12 @@
      "tipo": "Mlv",
      "prof": 140.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400530.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 139.6,
+     "url": null
     }
    }
   },
@@ -814,6 +1174,12 @@
      "tipo": "Mlv",
      "prof": 122.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400527.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 121.9,
+     "url": null
     }
    }
   },
@@ -832,6 +1198,12 @@
      "tipo": "Mlv",
      "prof": 112.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400524.html"
+    },
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "ml",
+     "prof": 111.9,
+     "url": null
     }
    }
   },
@@ -850,6 +1222,12 @@
      "tipo": "Mlv",
      "prof": 108.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400519.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 108.0,
+     "url": null
     }
    }
   },
@@ -868,6 +1246,12 @@
      "tipo": "Mlv",
      "prof": 26.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400513.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 26.1,
+     "url": null
     }
    }
   },
@@ -886,6 +1270,12 @@
      "tipo": "Mlv",
      "prof": 29.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400509.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 29.2,
+     "url": null
     }
    }
   },
@@ -922,6 +1312,12 @@
      "tipo": "Mlv",
      "prof": 236.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400499.html"
+    },
+    "EMSC": {
+     "mag": 3.3,
+     "tipo": "ml",
+     "prof": 236.1,
+     "url": null
     }
    }
   },
@@ -940,6 +1336,30 @@
      "tipo": "Mlv",
      "prof": 10.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400498.html"
+    },
+    "EMSC": {
+     "mag": 3.5,
+     "tipo": "ml",
+     "prof": 10.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20270101073608_-31.97_-69.79",
+   "tiempo": "2027-01-01T07:36:08Z",
+   "lat": -31.97,
+   "lon": -69.79,
+   "prof": 103.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "m",
+     "prof": 103.0,
+     "url": null
     }
    }
   },
@@ -958,6 +1378,12 @@
      "tipo": "Mlv",
      "prof": 65.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400491.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 65.3,
+     "url": null
     }
    }
   },
@@ -976,6 +1402,12 @@
      "tipo": "Mlv",
      "prof": 84.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400488.html"
+    },
+    "EMSC": {
+     "mag": 3.3,
+     "tipo": "ml",
+     "prof": 83.8,
+     "url": null
     }
    }
   },
@@ -994,6 +1426,12 @@
      "tipo": "Mlv",
      "prof": 64.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400487.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 63.8,
+     "url": null
     }
    }
   },
@@ -1012,6 +1450,12 @@
      "tipo": "Mlv",
      "prof": 118.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400484.html"
+    },
+    "EMSC": {
+     "mag": 4.4,
+     "tipo": "ml",
+     "prof": 117.5,
+     "url": null
     }
    }
   },
@@ -1030,6 +1474,12 @@
      "tipo": "Mlv",
      "prof": 115.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400481.html"
+    },
+    "EMSC": {
+     "mag": 3.6,
+     "tipo": "ml",
+     "prof": 114.5,
+     "url": null
     }
    }
   },
@@ -1048,6 +1498,12 @@
      "tipo": "Mlv",
      "prof": 135.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400480.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 135.2,
+     "url": null
     }
    }
   },
@@ -1066,6 +1522,12 @@
      "tipo": "Mlv",
      "prof": 107.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400474.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 107.3,
+     "url": null
     }
    }
   },
@@ -1084,6 +1546,12 @@
      "tipo": "Mlv",
      "prof": 103.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400463.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 102.7,
+     "url": null
     }
    }
   },
@@ -1102,6 +1570,12 @@
      "tipo": "Mlv",
      "prof": 246.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400459.html"
+    },
+    "EMSC": {
+     "mag": 3.9,
+     "tipo": "ml",
+     "prof": 245.8,
+     "url": null
     }
    }
   },
@@ -1126,6 +1600,30 @@
      "tipo": "mwr",
      "prof": 19.114,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ps"
+    },
+    "EMSC": {
+     "mag": 3.9,
+     "tipo": "mw",
+     "prof": 8.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20270101020153_-27.94_-66.70",
+   "tiempo": "2027-01-01T02:01:53Z",
+   "lat": -27.94,
+   "lon": -66.7,
+   "prof": 169.0,
+   "lugar": "CATAMARCA, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "m",
+     "prof": 169.0,
+     "url": null
     }
    }
   },
@@ -1144,6 +1642,12 @@
      "tipo": "Mlv",
      "prof": 211.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400453.html"
+    },
+    "EMSC": {
+     "mag": 3.4,
+     "tipo": "ml",
+     "prof": 211.2,
+     "url": null
     }
    }
   },
@@ -1162,6 +1666,12 @@
      "tipo": "Mlv",
      "prof": 113.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400452.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 113.3,
+     "url": null
     }
    }
   },
@@ -1180,6 +1690,12 @@
      "tipo": "Mlv",
      "prof": 110.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400450.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 110.1,
+     "url": null
     }
    }
   },
@@ -1198,6 +1714,12 @@
      "tipo": "Mlv",
      "prof": 32.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400447.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 31.5,
+     "url": null
     }
    }
   },
@@ -1216,6 +1738,12 @@
      "tipo": "Mlv",
      "prof": 30.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400443.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 30.2,
+     "url": null
     }
    }
   },
@@ -1234,6 +1762,48 @@
      "tipo": "Mlv",
      "prof": 248.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400442.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 248.3,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261231220625_-32.09_-68.48",
+   "tiempo": "2026-12-31T22:06:25Z",
+   "lat": -32.089,
+   "lon": -68.478,
+   "prof": 116.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.7,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "m",
+     "prof": 116.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261231214939_-31.39_-67.55",
+   "tiempo": "2026-12-31T21:49:39Z",
+   "lat": -31.39,
+   "lon": -67.55,
+   "prof": 10.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "m",
+     "prof": 10.0,
+     "url": null
     }
    }
   },
@@ -1252,6 +1822,30 @@
      "tipo": "Mlv",
      "prof": 33.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400434.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 32.8,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261231211331_-27.98_-66.57",
+   "tiempo": "2026-12-31T21:13:31Z",
+   "lat": -27.98,
+   "lon": -66.57,
+   "prof": 180.0,
+   "lugar": "CATAMARCA, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.7,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "m",
+     "prof": 180.0,
+     "url": null
     }
    }
   },
@@ -1270,6 +1864,12 @@
      "tipo": "Mlv",
      "prof": 146.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400429.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 146.0,
+     "url": null
     }
    }
   },
@@ -1288,6 +1888,30 @@
      "tipo": "Mlv",
      "prof": 28.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400419.html"
+    },
+    "EMSC": {
+     "mag": 3.6,
+     "tipo": "ml",
+     "prof": 27.9,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261231190238_-27.28_-66.38",
+   "tiempo": "2026-12-31T19:02:38Z",
+   "lat": -27.28,
+   "lon": -66.38,
+   "prof": 10.0,
+   "lugar": "CATAMARCA, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "m",
+     "prof": 10.0,
+     "url": null
     }
    }
   },
@@ -1306,6 +1930,30 @@
      "tipo": "Mlv",
      "prof": 50.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400413.html"
+    },
+    "EMSC": {
+     "mag": 3.9,
+     "tipo": "ml",
+     "prof": 50.1,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261231164942_-31.73_-68.12",
+   "tiempo": "2026-12-31T16:49:42Z",
+   "lat": -31.734,
+   "lon": -68.123,
+   "prof": 111.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "m",
+     "prof": 111.0,
+     "url": null
     }
    }
   },
@@ -1324,6 +1972,12 @@
      "tipo": "Mlv",
      "prof": 218.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400394.html"
+    },
+    "EMSC": {
+     "mag": 3.5,
+     "tipo": "ml",
+     "prof": 218.0,
+     "url": null
     }
    }
   },
@@ -1342,6 +1996,30 @@
      "tipo": "Mlv",
      "prof": 149.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400392.html"
+    },
+    "EMSC": {
+     "mag": 3.4,
+     "tipo": "ml",
+     "prof": 149.3,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261231152138_-32.34_-67.52",
+   "tiempo": "2026-12-31T15:21:38Z",
+   "lat": -32.344,
+   "lon": -67.52,
+   "prof": 141.0,
+   "lugar": "MENDOZA, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "m",
+     "prof": 141.0,
+     "url": null
     }
    }
   },
@@ -1360,6 +2038,12 @@
      "tipo": "Mlv",
      "prof": 80.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400382.html"
+    },
+    "EMSC": {
+     "mag": 3.6,
+     "tipo": "ml",
+     "prof": 80.5,
+     "url": null
     }
    }
   },
@@ -1378,6 +2062,12 @@
      "tipo": "Mlv",
      "prof": 125.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400381.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 124.9,
+     "url": null
     }
    }
   },
@@ -1396,6 +2086,30 @@
      "tipo": "Mlv",
      "prof": 101.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400374.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 101.3,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261231120314_-31.81_-68.88",
+   "tiempo": "2026-12-31T12:03:14Z",
+   "lat": -31.81,
+   "lon": -68.88,
+   "prof": 83.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "m",
+     "prof": 83.0,
+     "url": null
     }
    }
   },
@@ -1414,6 +2128,66 @@
      "tipo": "Mlv",
      "prof": 129.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400366.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 128.9,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261231111545_-31.49_-69.25",
+   "tiempo": "2026-12-31T11:15:45Z",
+   "lat": -31.49,
+   "lon": -69.25,
+   "prof": 81.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "m",
+     "prof": 81.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261231111124_-32.66_-69.50",
+   "tiempo": "2026-12-31T11:11:24Z",
+   "lat": -32.66,
+   "lon": -69.5,
+   "prof": 114.0,
+   "lugar": "MENDOZA, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "m",
+     "prof": 114.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261231103001_-32.40_-69.84",
+   "tiempo": "2026-12-31T10:30:01Z",
+   "lat": -32.4,
+   "lon": -69.84,
+   "prof": 93.0,
+   "lugar": "MENDOZA, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 3.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.5,
+     "tipo": "m",
+     "prof": 93.0,
+     "url": null
     }
    }
   },
@@ -1432,6 +2206,12 @@
      "tipo": "Mlv",
      "prof": 129.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400363.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 129.2,
+     "url": null
     }
    }
   },
@@ -1450,6 +2230,12 @@
      "tipo": "Mlv",
      "prof": 232.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400359.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 232.2,
+     "url": null
     }
    }
   },
@@ -1468,6 +2254,12 @@
      "tipo": "Mlv",
      "prof": 130.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400357.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 130.1,
+     "url": null
     }
    }
   },
@@ -1486,6 +2278,12 @@
      "tipo": "Mlv",
      "prof": 40.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400343.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 40.2,
+     "url": null
     }
    }
   },
@@ -1504,6 +2302,12 @@
      "tipo": "Mlv",
      "prof": 51.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400342.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 50.6,
+     "url": null
     }
    }
   },
@@ -1522,6 +2326,30 @@
      "tipo": "Mlv",
      "prof": 89.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400340.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 89.3,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261231051134_-31.45_-68.57",
+   "tiempo": "2026-12-31T05:11:34Z",
+   "lat": -31.45,
+   "lon": -68.57,
+   "prof": 100.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 3.0,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "m",
+     "prof": 100.0,
+     "url": null
     }
    }
   },
@@ -1540,6 +2368,12 @@
      "tipo": "Mlv",
      "prof": 15.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400332.html"
+    },
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 15.2,
+     "url": null
     }
    }
   },
@@ -1558,6 +2392,48 @@
      "tipo": "Mlv",
      "prof": 215.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400327.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 214.8,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261231033229_-36.63_-70.08",
+   "tiempo": "2026-12-31T03:32:29Z",
+   "lat": -36.63,
+   "lon": -70.08,
+   "prof": 10.0,
+   "lugar": "NEUQUEN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 3.8,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.8,
+     "tipo": "m",
+     "prof": 10.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261231025609_-32.00_-68.06",
+   "tiempo": "2026-12-31T02:56:09Z",
+   "lat": -32.0,
+   "lon": -68.06,
+   "prof": 10.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "m",
+     "prof": 10.0,
+     "url": null
     }
    }
   },
@@ -1576,6 +2452,12 @@
      "tipo": "Mlv",
      "prof": 180.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400315.html"
+    },
+    "EMSC": {
+     "mag": 3.6,
+     "tipo": "ml",
+     "prof": 180.1,
+     "url": null
     }
    }
   },
@@ -1594,6 +2476,12 @@
      "tipo": "Mlv",
      "prof": 45.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400308.html"
+    },
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "ml",
+     "prof": 44.5,
+     "url": null
     }
    }
   },
@@ -1612,6 +2500,12 @@
      "tipo": "Mlv",
      "prof": 106.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400306.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 105.7,
+     "url": null
     }
    }
   },
@@ -1636,6 +2530,12 @@
      "tipo": "mb",
      "prof": 43.934,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hi"
+    },
+    "EMSC": {
+     "mag": 4.1,
+     "tipo": "mb",
+     "prof": 28.4,
+     "url": null
     }
    }
   },
@@ -1654,6 +2554,12 @@
      "tipo": "Mlv",
      "prof": 28.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400300.html"
+    },
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "ml",
+     "prof": 28.2,
+     "url": null
     }
    }
   },
@@ -1672,6 +2578,12 @@
      "tipo": "Mlv",
      "prof": 20.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400299.html"
+    },
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "ml",
+     "prof": 20.0,
+     "url": null
     }
    }
   },
@@ -1690,6 +2602,12 @@
      "tipo": "Mlv",
      "prof": 129.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400298.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 128.8,
+     "url": null
     }
    }
   },
@@ -1708,6 +2626,12 @@
      "tipo": "Mlv",
      "prof": 106.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400297.html"
+    },
+    "EMSC": {
+     "mag": 3.5,
+     "tipo": "ml",
+     "prof": 105.8,
+     "url": null
     }
    }
   },
@@ -1726,6 +2650,12 @@
      "tipo": "Mlv",
      "prof": 25.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400294.html"
+    },
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 24.9,
+     "url": null
     }
    }
   },
@@ -1744,6 +2674,12 @@
      "tipo": "Mlv",
      "prof": 178.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400290.html"
+    },
+    "EMSC": {
+     "mag": 3.7,
+     "tipo": "ml",
+     "prof": 178.2,
+     "url": null
     }
    }
   },
@@ -1762,6 +2698,12 @@
      "tipo": "Mlv",
      "prof": 263.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400287.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 263.5,
+     "url": null
     }
    }
   },
@@ -1780,6 +2722,12 @@
      "tipo": "Mlv",
      "prof": 249.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400286.html"
+    },
+    "EMSC": {
+     "mag": 3.4,
+     "tipo": "ml",
+     "prof": 248.5,
+     "url": null
     }
    }
   },
@@ -1798,6 +2746,12 @@
      "tipo": "Mlv",
      "prof": 20.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400280.html"
+    },
+    "EMSC": {
+     "mag": 3.3,
+     "tipo": "ml",
+     "prof": 20.0,
+     "url": null
     }
    }
   },
@@ -1816,6 +2770,12 @@
      "tipo": "Mlv",
      "prof": 43.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400277.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 42.8,
+     "url": null
     }
    }
   },
@@ -1834,6 +2794,12 @@
      "tipo": "Mlv",
      "prof": 224.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400268.html"
+    },
+    "EMSC": {
+     "mag": 3.4,
+     "tipo": "ml",
+     "prof": 223.5,
+     "url": null
     }
    }
   },
@@ -1862,6 +2828,24 @@
    }
   },
   {
+   "id": "20261230171754_-22.65_-67.60",
+   "tiempo": "2026-12-30T17:17:54.670000Z",
+   "lat": -22.646,
+   "lon": -67.595,
+   "prof": 144.0,
+   "lugar": "POTOSI, BOLIVIA",
+   "ref": "EMSC",
+   "mag_max": 3.9,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.9,
+     "tipo": "ml",
+     "prof": 144.0,
+     "url": null
+    }
+   }
+  },
+  {
    "id": "20261230160906_-31.81_-69.88",
    "tiempo": "2026-12-30T16:09:06Z",
    "lat": -31.807,
@@ -1876,6 +2860,12 @@
      "tipo": "Mlv",
      "prof": 133.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400250.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 132.8,
+     "url": null
     }
    }
   },
@@ -1894,6 +2884,12 @@
      "tipo": "Mlv",
      "prof": 138.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400248.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 138.4,
+     "url": null
     }
    }
   },
@@ -1912,6 +2908,12 @@
      "tipo": "Mlv",
      "prof": 107.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400245.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 107.1,
+     "url": null
     }
    }
   },
@@ -1930,6 +2932,12 @@
      "tipo": "Mlv",
      "prof": 237.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400242.html"
+    },
+    "EMSC": {
+     "mag": 3.4,
+     "tipo": "ml",
+     "prof": 237.2,
+     "url": null
     }
    }
   },
@@ -1948,6 +2956,12 @@
      "tipo": "Mlv",
      "prof": 216.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400241.html"
+    },
+    "EMSC": {
+     "mag": 3.4,
+     "tipo": "ml",
+     "prof": 216.1,
+     "url": null
     }
    }
   },
@@ -1966,6 +2980,12 @@
      "tipo": "Mlv",
      "prof": 240.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400237.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 240.2,
+     "url": null
     }
    }
   },
@@ -1990,6 +3010,12 @@
      "tipo": "mww",
      "prof": 186.875,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2"
+    },
+    "EMSC": {
+     "mag": 6.0,
+     "tipo": "mw",
+     "prof": 197.0,
+     "url": null
     }
    }
   },
@@ -2008,6 +3034,12 @@
      "tipo": "Mlv",
      "prof": 124.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400230.html"
+    },
+    "EMSC": {
+     "mag": 3.7,
+     "tipo": "ml",
+     "prof": 124.1,
+     "url": null
     }
    }
   },
@@ -2026,6 +3058,12 @@
      "tipo": "Mlv",
      "prof": 112.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400226.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 112.4,
+     "url": null
     }
    }
   },
@@ -2044,6 +3082,12 @@
      "tipo": "Mlv",
      "prof": 86.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400224.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 86.3,
+     "url": null
     }
    }
   },
@@ -2062,6 +3106,12 @@
      "tipo": "Mlv",
      "prof": 51.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400222.html"
+    },
+    "EMSC": {
+     "mag": 3.4,
+     "tipo": "ml",
+     "prof": 51.2,
+     "url": null
     }
    }
   },
@@ -2080,6 +3130,12 @@
      "tipo": "Mlv",
      "prof": 103.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400220.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 103.2,
+     "url": null
     }
    }
   },
@@ -2098,6 +3154,12 @@
      "tipo": "Mlv",
      "prof": 76.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400219.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 76.0,
+     "url": null
     }
    }
   },
@@ -2116,6 +3178,12 @@
      "tipo": "Mlv",
      "prof": 50.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400217.html"
+    },
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 49.7,
+     "url": null
     }
    }
   },
@@ -2134,6 +3202,12 @@
      "tipo": "Mlv",
      "prof": 24.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400214.html"
+    },
+    "EMSC": {
+     "mag": 3.3,
+     "tipo": "ml",
+     "prof": 24.0,
+     "url": null
     }
    }
   },
@@ -2152,6 +3226,12 @@
      "tipo": "Mlv",
      "prof": 230.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400211.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 230.2,
+     "url": null
     }
    }
   },
@@ -2170,6 +3250,12 @@
      "tipo": "Mlv",
      "prof": 221.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400210.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 221.3,
+     "url": null
     }
    }
   },
@@ -2188,6 +3274,12 @@
      "tipo": "Mlv",
      "prof": 116.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400209.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 116.1,
+     "url": null
     }
    }
   },
@@ -2206,6 +3298,12 @@
      "tipo": "Mlv",
      "prof": 99.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400199.html"
+    },
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "ml",
+     "prof": 98.6,
+     "url": null
     }
    }
   },
@@ -2224,6 +3322,12 @@
      "tipo": "Mlv",
      "prof": 110.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400197.html"
+    },
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 110.1,
+     "url": null
     }
    }
   },
@@ -2242,6 +3346,12 @@
      "tipo": "Mlv",
      "prof": 238.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400195.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 238.3,
+     "url": null
     }
    }
   },
@@ -2260,6 +3370,12 @@
      "tipo": "Mlv",
      "prof": 280.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400192.html"
+    },
+    "EMSC": {
+     "mag": 3.3,
+     "tipo": "ml",
+     "prof": 279.9,
+     "url": null
     }
    }
   },
@@ -2278,6 +3394,12 @@
      "tipo": "Mlv",
      "prof": 228.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400191.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 227.7,
+     "url": null
     }
    }
   },
@@ -2296,6 +3418,12 @@
      "tipo": "Mlv",
      "prof": 152.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400189.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 151.6,
+     "url": null
     }
    }
   },
@@ -2314,6 +3442,30 @@
      "tipo": "Mlv",
      "prof": 121.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400188.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 120.7,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261230052534_-31.35_-68.67",
+   "tiempo": "2026-12-30T05:25:34Z",
+   "lat": -31.348,
+   "lon": -68.666,
+   "prof": 104.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.9,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "m",
+     "prof": 104.0,
+     "url": null
     }
    }
   },
@@ -2332,6 +3484,12 @@
      "tipo": "Mlv",
      "prof": 104.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400176.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 103.9,
+     "url": null
     }
    }
   },
@@ -2350,6 +3508,12 @@
      "tipo": "Mlv",
      "prof": 123.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400173.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 123.4,
+     "url": null
     }
    }
   },
@@ -2368,6 +3532,48 @@
      "tipo": "Mlv",
      "prof": 25.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400171.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 24.8,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261230014223_-31.60_-69.55",
+   "tiempo": "2026-12-30T01:42:23Z",
+   "lat": -31.597,
+   "lon": -69.553,
+   "prof": 119.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.9,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "m",
+     "prof": 119.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261230004720_-38.34_-68.85",
+   "tiempo": "2026-12-30T00:47:20Z",
+   "lat": -38.34,
+   "lon": -68.85,
+   "prof": 10.0,
+   "lugar": "NEUQUEN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 3.0,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "m",
+     "prof": 10.0,
+     "url": null
     }
    }
   },
@@ -2386,6 +3592,12 @@
      "tipo": "Mlv",
      "prof": 48.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400146.html"
+    },
+    "EMSC": {
+     "mag": 3.5,
+     "tipo": "ml",
+     "prof": 47.9,
+     "url": null
     }
    }
   },
@@ -2404,6 +3616,30 @@
      "tipo": "Mlv",
      "prof": 32.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400145.html"
+    },
+    "EMSC": {
+     "mag": 3.6,
+     "tipo": "ml",
+     "prof": 32.1,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261229225453_-31.67_-69.61",
+   "tiempo": "2026-12-29T22:54:53Z",
+   "lat": -31.67,
+   "lon": -69.613,
+   "prof": 117.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 3.0,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "m",
+     "prof": 117.0,
+     "url": null
     }
    }
   },
@@ -2422,6 +3658,12 @@
      "tipo": "Mlv",
      "prof": 228.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400128.html"
+    },
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "ml",
+     "prof": 228.0,
+     "url": null
     }
    }
   },
@@ -2440,6 +3682,12 @@
      "tipo": "Mlv",
      "prof": 119.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400124.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 119.1,
+     "url": null
     }
    }
   },
@@ -2458,6 +3706,12 @@
      "tipo": "Mlv",
      "prof": 15.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400111.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 14.7,
+     "url": null
     }
    }
   },
@@ -2476,6 +3730,12 @@
      "tipo": "Mlv",
      "prof": 16.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400106.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 16.0,
+     "url": null
     }
    }
   },
@@ -2494,6 +3754,30 @@
      "tipo": "Mlv",
      "prof": 200.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400103.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 200.4,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261229181111_-31.42_-68.47",
+   "tiempo": "2026-12-29T18:11:11Z",
+   "lat": -31.42,
+   "lon": -68.47,
+   "prof": 112.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "m",
+     "prof": 112.0,
+     "url": null
     }
    }
   },
@@ -2512,6 +3796,12 @@
      "tipo": "Mlv",
      "prof": 47.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400101.html"
+    },
+    "EMSC": {
+     "mag": 3.6,
+     "tipo": "ml",
+     "prof": 47.2,
+     "url": null
     }
    }
   },
@@ -2530,6 +3820,12 @@
      "tipo": "Mlv",
      "prof": 165.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400100.html"
+    },
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 164.6,
+     "url": null
     }
    }
   },
@@ -2548,6 +3844,12 @@
      "tipo": "Mlv",
      "prof": 151.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400099.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 150.7,
+     "url": null
     }
    }
   },
@@ -2566,6 +3868,12 @@
      "tipo": "Mlv",
      "prof": 19.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400086.html"
+    },
+    "EMSC": {
+     "mag": 3.3,
+     "tipo": "ml",
+     "prof": 19.0,
+     "url": null
     }
    }
   },
@@ -2584,6 +3892,12 @@
      "tipo": "Mlv",
      "prof": 76.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400079.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 75.6,
+     "url": null
     }
    }
   },
@@ -2608,6 +3922,12 @@
      "tipo": "mb",
      "prof": 123.222,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u97s"
+    },
+    "EMSC": {
+     "mag": 4.2,
+     "tipo": "mb",
+     "prof": 135.3,
+     "url": null
     }
    }
   },
@@ -2626,6 +3946,12 @@
      "tipo": "Mlv",
      "prof": 250.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400066.html"
+    },
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "ml",
+     "prof": 250.1,
+     "url": null
     }
    }
   },
@@ -2644,6 +3970,12 @@
      "tipo": "Mlv",
      "prof": 133.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400064.html"
+    },
+    "EMSC": {
+     "mag": 3.3,
+     "tipo": "ml",
+     "prof": 133.4,
+     "url": null
     }
    }
   },
@@ -2662,6 +3994,12 @@
      "tipo": "Mlv",
      "prof": 172.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400062.html"
+    },
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "ml",
+     "prof": 171.7,
+     "url": null
     }
    }
   },
@@ -2680,6 +4018,48 @@
      "tipo": "Mlv",
      "prof": 116.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400059.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 116.3,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261229115041_-31.31_-68.84",
+   "tiempo": "2026-12-29T11:50:41Z",
+   "lat": -31.31,
+   "lon": -68.84,
+   "prof": 78.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "m",
+     "prof": 78.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261229110159_-38.33_-68.75",
+   "tiempo": "2026-12-29T11:01:59Z",
+   "lat": -38.33,
+   "lon": -68.75,
+   "prof": 10.0,
+   "lugar": "NEUQUEN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "m",
+     "prof": 10.0,
+     "url": null
     }
    }
   },
@@ -2698,6 +4078,12 @@
      "tipo": "Mlv",
      "prof": 208.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400050.html"
+    },
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "ml",
+     "prof": 208.4,
+     "url": null
     }
    }
   },
@@ -2716,6 +4102,48 @@
      "tipo": "Mlv",
      "prof": 126.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400047.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 126.1,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261229093937_-31.22_-68.32",
+   "tiempo": "2026-12-29T09:39:37Z",
+   "lat": -31.22,
+   "lon": -68.32,
+   "prof": 90.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "m",
+     "prof": 90.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261229092449_-49.94_-72.52",
+   "tiempo": "2026-12-29T09:24:49Z",
+   "lat": -49.94,
+   "lon": -72.522,
+   "prof": 3.0,
+   "lugar": "SANTA CRUZ, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 3.0,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "m",
+     "prof": 3.0,
+     "url": null
     }
    }
   },
@@ -2752,6 +4180,12 @@
      "tipo": "Mlv",
      "prof": 144.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400042.html"
+    },
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "ml",
+     "prof": 144.0,
+     "url": null
     }
    }
   },
@@ -2770,6 +4204,12 @@
      "tipo": "Mlv",
      "prof": 110.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400041.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 110.3,
+     "url": null
     }
    }
   },
@@ -2788,6 +4228,12 @@
      "tipo": "Mlv",
      "prof": 48.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400039.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 48.4,
+     "url": null
     }
    }
   },
@@ -2806,6 +4252,12 @@
      "tipo": "Mlv",
      "prof": 221.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400040.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 221.0,
+     "url": null
     }
    }
   },
@@ -2824,6 +4276,12 @@
      "tipo": "Mlv",
      "prof": 31.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400038.html"
+    },
+    "EMSC": {
+     "mag": 4.0,
+     "tipo": "ml",
+     "prof": 10.0,
+     "url": null
     }
    }
   },
@@ -2848,6 +4306,12 @@
      "tipo": "mb",
      "prof": 104.349,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u95x"
+    },
+    "EMSC": {
+     "mag": 4.4,
+     "tipo": "mb",
+     "prof": 104.3,
+     "url": null
     }
    }
   },
@@ -2872,6 +4336,12 @@
      "tipo": "ml",
      "prof": 10,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u95t"
+    },
+    "EMSC": {
+     "mag": 4.3,
+     "tipo": "ml",
+     "prof": 11.9,
+     "url": null
     }
    }
   },
@@ -2890,6 +4360,12 @@
      "tipo": "Mlv",
      "prof": 90.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400028.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 89.8,
+     "url": null
     }
    }
   },
@@ -2908,6 +4384,30 @@
      "tipo": "Mlv",
      "prof": 284.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400026.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 284.1,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261229060731_-22.40_-66.22",
+   "tiempo": "2026-12-29T06:07:31Z",
+   "lat": -22.398,
+   "lon": -66.225,
+   "prof": 247.0,
+   "lugar": "JUJUY, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 3.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.5,
+     "tipo": "m",
+     "prof": 247.0,
+     "url": null
     }
    }
   },
@@ -2926,6 +4426,48 @@
      "tipo": "Mlv",
      "prof": 151.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400022.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 151.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261229052514_-31.81_-69.14",
+   "tiempo": "2026-12-29T05:25:14Z",
+   "lat": -31.81,
+   "lon": -69.14,
+   "prof": 119.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 3.3,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.3,
+     "tipo": "m",
+     "prof": 119.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261229051437_-31.89_-68.12",
+   "tiempo": "2026-12-29T05:14:37Z",
+   "lat": -31.893,
+   "lon": -68.117,
+   "prof": 106.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "m",
+     "prof": 106.0,
+     "url": null
     }
    }
   },
@@ -2944,6 +4486,12 @@
      "tipo": "Mlv",
      "prof": 111.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400018.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 110.5,
+     "url": null
     }
    }
   },
@@ -2962,6 +4510,12 @@
      "tipo": "Mlv",
      "prof": 118.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400014.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 118.2,
+     "url": null
     }
    }
   },
@@ -2980,6 +4534,12 @@
      "tipo": "Mlv",
      "prof": 85.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400011.html"
+    },
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "ml",
+     "prof": 85.0,
+     "url": null
     }
    }
   },
@@ -2998,6 +4558,12 @@
      "tipo": "Mlv",
      "prof": 99.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400009.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 98.7,
+     "url": null
     }
    }
   },
@@ -3016,6 +4582,12 @@
      "tipo": "Mlv",
      "prof": 148.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400005.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 148.2,
+     "url": null
     }
    }
   },
@@ -3034,6 +4606,30 @@
      "tipo": "Mlv",
      "prof": 227.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/400001.html"
+    },
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 227.4,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261229013102_-31.37_-68.76",
+   "tiempo": "2026-12-29T01:31:02Z",
+   "lat": -31.369,
+   "lon": -68.756,
+   "prof": 103.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "m",
+     "prof": 103.0,
+     "url": null
     }
    }
   },
@@ -3052,6 +4648,12 @@
      "tipo": "Mlv",
      "prof": 127.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399996.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 126.8,
+     "url": null
     }
    }
   },
@@ -3070,6 +4672,30 @@
      "tipo": "Mlv",
      "prof": 110.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399994.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 110.1,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261229005125_-33.30_-66.02",
+   "tiempo": "2026-12-29T00:51:25Z",
+   "lat": -33.304,
+   "lon": -66.015,
+   "prof": 7.0,
+   "lugar": "SAN LUIS, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "m",
+     "prof": 7.0,
+     "url": null
     }
    }
   },
@@ -3088,6 +4714,12 @@
      "tipo": "Mlv",
      "prof": 160.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399993.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 159.9,
+     "url": null
     }
    }
   },
@@ -3106,6 +4738,12 @@
      "tipo": "Mlv",
      "prof": 104.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399989.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 103.6,
+     "url": null
     }
    }
   },
@@ -3124,6 +4762,30 @@
      "tipo": "Mlv",
      "prof": 220.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399987.html"
+    },
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 220.3,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261228222456_-35.26_-70.17",
+   "tiempo": "2026-12-28T22:24:56Z",
+   "lat": -35.26,
+   "lon": -70.17,
+   "prof": 151.0,
+   "lugar": "MENDOZA, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 3.8,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.8,
+     "tipo": "m",
+     "prof": 151.0,
+     "url": null
     }
    }
   },
@@ -3142,6 +4804,12 @@
      "tipo": "Mlv",
      "prof": 113.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399981.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 113.4,
+     "url": null
     }
    }
   },
@@ -3160,6 +4828,12 @@
      "tipo": "Mlv",
      "prof": 101.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399980.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 101.5,
+     "url": null
     }
    }
   },
@@ -3178,6 +4852,12 @@
      "tipo": "Mlv",
      "prof": 35.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399975.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 35.4,
+     "url": null
     }
    }
   },
@@ -3196,6 +4876,12 @@
      "tipo": "Mlv",
      "prof": 240.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399970.html"
+    },
+    "EMSC": {
+     "mag": 3.3,
+     "tipo": "ml",
+     "prof": 239.6,
+     "url": null
     }
    }
   },
@@ -3214,6 +4900,12 @@
      "tipo": "Mlv",
      "prof": 123.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399968.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 123.2,
+     "url": null
     }
    }
   },
@@ -3232,6 +4924,12 @@
      "tipo": "Mlv",
      "prof": 13.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399967.html"
+    },
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 12.9,
+     "url": null
     }
    }
   },
@@ -3250,6 +4948,12 @@
      "tipo": "Mlv",
      "prof": 219.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399965.html"
+    },
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "ml",
+     "prof": 218.7,
+     "url": null
     }
    }
   },
@@ -3268,6 +4972,12 @@
      "tipo": "Mlv",
      "prof": 142.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399962.html"
+    },
+    "EMSC": {
+     "mag": 3.4,
+     "tipo": "ml",
+     "prof": 142.3,
+     "url": null
     }
    }
   },
@@ -3286,6 +4996,12 @@
      "tipo": "Mlv",
      "prof": 96.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399961.html"
+    },
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "ml",
+     "prof": 95.8,
+     "url": null
     }
    }
   },
@@ -3304,6 +5020,12 @@
      "tipo": "Mlv",
      "prof": 208.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399958.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 207.5,
+     "url": null
     }
    }
   },
@@ -3322,6 +5044,30 @@
      "tipo": "Mlv",
      "prof": 97.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399956.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 97.3,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261228184604_-31.60_-68.83",
+   "tiempo": "2026-12-28T18:46:04Z",
+   "lat": -31.6,
+   "lon": -68.83,
+   "prof": 84.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.7,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "m",
+     "prof": 84.0,
+     "url": null
     }
    }
   },
@@ -3340,6 +5086,12 @@
      "tipo": "Mlv",
      "prof": 123.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399948.html"
+    },
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "ml",
+     "prof": 122.9,
+     "url": null
     }
    }
   },
@@ -3358,6 +5110,12 @@
      "tipo": "Mlv",
      "prof": 121.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399943.html"
+    },
+    "EMSC": {
+     "mag": 3.6,
+     "tipo": "ml",
+     "prof": 120.9,
+     "url": null
     }
    }
   },
@@ -3376,6 +5134,12 @@
      "tipo": "Mlv",
      "prof": 124.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399931.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 124.3,
+     "url": null
     }
    }
   },
@@ -3394,6 +5158,12 @@
      "tipo": "Mlv",
      "prof": 102.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399926.html"
+    },
+    "EMSC": {
+     "mag": 3.3,
+     "tipo": "ml",
+     "prof": 101.7,
+     "url": null
     }
    }
   },
@@ -3412,6 +5182,12 @@
      "tipo": "Mlv",
      "prof": 82.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399924.html"
+    },
+    "EMSC": {
+     "mag": 3.4,
+     "tipo": "ml",
+     "prof": 81.9,
+     "url": null
     }
    }
   },
@@ -3423,13 +5199,19 @@
    "prof": 140.0,
    "lugar": "138 km al E de Alto del Carmen",
    "ref": "CSN",
-   "mag_max": 2.8,
+   "mag_max": 3.0,
    "agencias": {
     "CSN": {
      "mag": 2.8,
      "tipo": "Mlv",
      "prof": 140.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399917.html"
+    },
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "m",
+     "prof": 139.6,
+     "url": null
     }
    }
   },
@@ -3448,6 +5230,12 @@
      "tipo": "Mlv",
      "prof": 20.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399911.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 19.8,
+     "url": null
     }
    }
   },
@@ -3466,6 +5254,12 @@
      "tipo": "Mlv",
      "prof": 100.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399908.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 100.0,
+     "url": null
     }
    }
   },
@@ -3484,6 +5278,12 @@
      "tipo": "Mlv",
      "prof": 16.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399906.html"
+    },
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 16.1,
+     "url": null
     }
    }
   },
@@ -3502,6 +5302,12 @@
      "tipo": "Mlv",
      "prof": 172.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399903.html"
+    },
+    "EMSC": {
+     "mag": 3.4,
+     "tipo": "ml",
+     "prof": 172.2,
+     "url": null
     }
    }
   },
@@ -3520,6 +5326,12 @@
      "tipo": "Mlv",
      "prof": 97.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399901.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 97.1,
+     "url": null
     }
    }
   },
@@ -3538,6 +5350,12 @@
      "tipo": "Mlv",
      "prof": 112.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399900.html"
+    },
+    "EMSC": {
+     "mag": 3.5,
+     "tipo": "ml",
+     "prof": 112.4,
+     "url": null
     }
    }
   },
@@ -3556,6 +5374,12 @@
      "tipo": "Mlv",
      "prof": 245.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399891.html"
+    },
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 244.6,
+     "url": null
     }
    }
   },
@@ -3574,6 +5398,12 @@
      "tipo": "Mlv",
      "prof": 233.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399884.html"
+    },
+    "EMSC": {
+     "mag": 3.8,
+     "tipo": "ml",
+     "prof": 233.3,
+     "url": null
     }
    }
   },
@@ -3592,6 +5422,30 @@
      "tipo": "Mlv",
      "prof": 96.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399878.html"
+    },
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 96.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261228092003_-32.03_-69.92",
+   "tiempo": "2026-12-28T09:20:03Z",
+   "lat": -32.026,
+   "lon": -69.92,
+   "prof": 107.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.7,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "m",
+     "prof": 107.0,
+     "url": null
     }
    }
   },
@@ -3610,6 +5464,12 @@
      "tipo": "Mlv",
      "prof": 207.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399874.html"
+    },
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 206.7,
+     "url": null
     }
    }
   },
@@ -3628,6 +5488,30 @@
      "tipo": "Mlv",
      "prof": 210.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399873.html"
+    },
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "ml",
+     "prof": 210.2,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261228081346_-31.77_-70.15",
+   "tiempo": "2026-12-28T08:13:46Z",
+   "lat": -31.77,
+   "lon": -70.15,
+   "prof": 129.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.7,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "m",
+     "prof": 129.0,
+     "url": null
     }
    }
   },
@@ -3646,6 +5530,30 @@
      "tipo": "Mlv",
      "prof": 81.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399866.html"
+    },
+    "EMSC": {
+     "mag": 3.8,
+     "tipo": "ml",
+     "prof": 80.8,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261228073215_-32.90_-66.63",
+   "tiempo": "2026-12-28T07:32:15Z",
+   "lat": -32.9,
+   "lon": -66.63,
+   "prof": 10.0,
+   "lugar": "SAN LUIS, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "m",
+     "prof": 10.0,
+     "url": null
     }
    }
   },
@@ -3670,6 +5578,12 @@
      "tipo": "mwr",
      "prof": 50.372,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8z2"
+    },
+    "EMSC": {
+     "mag": 4.5,
+     "tipo": "mw",
+     "prof": 36.8,
+     "url": null
     }
    }
   },
@@ -3688,6 +5602,12 @@
      "tipo": "Mlv",
      "prof": 55.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399853.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 54.6,
+     "url": null
     }
    }
   },
@@ -3706,6 +5626,12 @@
      "tipo": "Mlv",
      "prof": 144.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399850.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 143.7,
+     "url": null
     }
    }
   },
@@ -3724,6 +5650,30 @@
      "tipo": "Mlv",
      "prof": 19.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399846.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 19.2,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261228035757_-31.19_-68.64",
+   "tiempo": "2026-12-28T03:57:57Z",
+   "lat": -31.187,
+   "lon": -68.639,
+   "prof": 105.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "m",
+     "prof": 105.0,
+     "url": null
     }
    }
   },
@@ -3742,6 +5692,12 @@
      "tipo": "Mlv",
      "prof": 173.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399844.html"
+    },
+    "EMSC": {
+     "mag": 3.3,
+     "tipo": "ml",
+     "prof": 172.6,
+     "url": null
     }
    }
   },
@@ -3766,6 +5722,12 @@
      "tipo": "mb",
      "prof": 174.254,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8yg"
+    },
+    "EMSC": {
+     "mag": 4.4,
+     "tipo": "mb",
+     "prof": 176.0,
+     "url": null
     }
    }
   },
@@ -3784,6 +5746,12 @@
      "tipo": "Mlv",
      "prof": 142.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399839.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 141.6,
+     "url": null
     }
    }
   },
@@ -3802,6 +5770,12 @@
      "tipo": "Mlv",
      "prof": 111.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399837.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 111.2,
+     "url": null
     }
    }
   },
@@ -3820,6 +5794,12 @@
      "tipo": "Mlv",
      "prof": 168.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399830.html"
+    },
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 168.1,
+     "url": null
     }
    }
   },
@@ -3838,6 +5818,12 @@
      "tipo": "Mlv",
      "prof": 53.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399829.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 52.9,
+     "url": null
     }
    }
   },
@@ -3856,6 +5842,12 @@
      "tipo": "Mlv",
      "prof": 126.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399819.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 126.5,
+     "url": null
     }
    }
   },
@@ -3874,6 +5866,12 @@
      "tipo": "Mlv",
      "prof": 96.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399815.html"
+    },
+    "EMSC": {
+     "mag": 4.0,
+     "tipo": "ml",
+     "prof": 96.4,
+     "url": null
     }
    }
   },
@@ -3892,6 +5890,12 @@
      "tipo": "Mlv",
      "prof": 27.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399808.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 27.0,
+     "url": null
     }
    }
   },
@@ -3910,6 +5914,12 @@
      "tipo": "Mlv",
      "prof": 137.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399804.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 136.9,
+     "url": null
     }
    }
   },
@@ -3928,6 +5938,30 @@
      "tipo": "Mlv",
      "prof": 103.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399798.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 102.6,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261227191230_-31.66_-68.88",
+   "tiempo": "2026-12-27T19:12:30Z",
+   "lat": -31.66,
+   "lon": -68.88,
+   "prof": 73.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "m",
+     "prof": 73.0,
+     "url": null
     }
    }
   },
@@ -3946,6 +5980,12 @@
      "tipo": "Mlv",
      "prof": 36.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399793.html"
+    },
+    "EMSC": {
+     "mag": 3.5,
+     "tipo": "ml",
+     "prof": 36.0,
+     "url": null
     }
    }
   },
@@ -3964,6 +6004,12 @@
      "tipo": "Mlv",
      "prof": 76.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399786.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 75.8,
+     "url": null
     }
    }
   },
@@ -3982,6 +6028,12 @@
      "tipo": "Mlv",
      "prof": 120.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399779.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 120.5,
+     "url": null
     }
    }
   },
@@ -4000,6 +6052,12 @@
      "tipo": "Mlv",
      "prof": 272.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399775.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 272.5,
+     "url": null
     }
    }
   },
@@ -4018,6 +6076,12 @@
      "tipo": "Mlv",
      "prof": 103.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399772.html"
+    },
+    "EMSC": {
+     "mag": 3.3,
+     "tipo": "ml",
+     "prof": 103.1,
+     "url": null
     }
    }
   },
@@ -4036,6 +6100,12 @@
      "tipo": "Mlv",
      "prof": 124.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399768.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 124.2,
+     "url": null
     }
    }
   },
@@ -4054,6 +6124,12 @@
      "tipo": "Mlv",
      "prof": 99.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399758.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 99.5,
+     "url": null
     }
    }
   },
@@ -4072,6 +6148,30 @@
      "tipo": "Mlv",
      "prof": 117.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399754.html"
+    },
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 116.7,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261227125344_-32.08_-68.43",
+   "tiempo": "2026-12-27T12:53:44Z",
+   "lat": -32.08,
+   "lon": -68.43,
+   "prof": 101.0,
+   "lugar": "MENDOZA, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 3.1,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "m",
+     "prof": 101.0,
+     "url": null
     }
    }
   },
@@ -4090,6 +6190,12 @@
      "tipo": "Mlv",
      "prof": 134.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399749.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 134.4,
+     "url": null
     }
    }
   },
@@ -4108,6 +6214,48 @@
      "tipo": "Mlv",
      "prof": 196.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399747.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 195.8,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261227121224_-31.32_-69.25",
+   "tiempo": "2026-12-27T12:12:24Z",
+   "lat": -31.32,
+   "lon": -69.25,
+   "prof": 112.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 3.0,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "m",
+     "prof": 112.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261227121056_-38.07_-68.62",
+   "tiempo": "2026-12-27T12:10:56Z",
+   "lat": -38.07,
+   "lon": -68.62,
+   "prof": 10.0,
+   "lugar": "NEUQUEN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.8,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "m",
+     "prof": 10.0,
+     "url": null
     }
    }
   },
@@ -4126,6 +6274,30 @@
      "tipo": "Mlv",
      "prof": 207.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399744.html"
+    },
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 207.2,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261227110552_-32.46_-69.41",
+   "tiempo": "2026-12-27T11:05:52Z",
+   "lat": -32.458,
+   "lon": -69.407,
+   "prof": 121.0,
+   "lugar": "MENDOZA, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "m",
+     "prof": 121.0,
+     "url": null
     }
    }
   },
@@ -4144,6 +6316,12 @@
      "tipo": "Mlv",
      "prof": 251.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399739.html"
+    },
+    "EMSC": {
+     "mag": 3.4,
+     "tipo": "ml",
+     "prof": 251.3,
+     "url": null
     }
    }
   },
@@ -4168,6 +6346,12 @@
      "tipo": "mb",
      "prof": 159.517,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8t8"
+    },
+    "EMSC": {
+     "mag": 4.4,
+     "tipo": "mb",
+     "prof": 153.2,
+     "url": null
     }
    }
   },
@@ -4186,6 +6370,48 @@
      "tipo": "Mlv",
      "prof": 10.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399733.html"
+    },
+    "EMSC": {
+     "mag": 3.4,
+     "tipo": "ml",
+     "prof": 9.8,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261227094057_-27.95_-69.00",
+   "tiempo": "2026-12-27T09:40:57Z",
+   "lat": -27.953,
+   "lon": -68.999,
+   "prof": 130.0,
+   "lugar": "LA RIOJA, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "m",
+     "prof": 130.0,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261227093353_-38.03_-68.63",
+   "tiempo": "2026-12-27T09:33:53Z",
+   "lat": -38.03,
+   "lon": -68.63,
+   "prof": 10.0,
+   "lugar": "NEUQUEN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 3.0,
+   "agencias": {
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "m",
+     "prof": 10.0,
+     "url": null
     }
    }
   },
@@ -4204,6 +6430,12 @@
      "tipo": "Mlv",
      "prof": 236.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399723.html"
+    },
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "ml",
+     "prof": 236.0,
+     "url": null
     }
    }
   },
@@ -4222,6 +6454,30 @@
      "tipo": "Mlv",
      "prof": 133.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399721.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 132.9,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261227064826_-31.55_-68.71",
+   "tiempo": "2026-12-27T06:48:26Z",
+   "lat": -31.552,
+   "lon": -68.707,
+   "prof": 105.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.6,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "m",
+     "prof": 105.0,
+     "url": null
     }
    }
   },
@@ -4240,6 +6496,12 @@
      "tipo": "Mlv",
      "prof": 169.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399710.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 169.2,
+     "url": null
     }
    }
   },
@@ -4258,6 +6520,12 @@
      "tipo": "Mlv",
      "prof": 93.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399709.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 92.8,
+     "url": null
     }
    }
   },
@@ -4276,6 +6544,30 @@
      "tipo": "Mlv",
      "prof": 187.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399708.html"
+    },
+    "EMSC": {
+     "mag": 3.5,
+     "tipo": "ml",
+     "prof": 186.8,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20261227042350_-31.17_-68.40",
+   "tiempo": "2026-12-27T04:23:50Z",
+   "lat": -31.17,
+   "lon": -68.403,
+   "prof": 108.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "m",
+     "prof": 108.0,
+     "url": null
     }
    }
   },
@@ -4294,6 +6586,12 @@
      "tipo": "Mlv",
      "prof": 219.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399704.html"
+    },
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "ml",
+     "prof": 218.7,
+     "url": null
     }
    }
   },
@@ -4312,6 +6610,12 @@
      "tipo": "Mlv",
      "prof": 27.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399703.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 27.0,
+     "url": null
     }
    }
   },
@@ -4330,6 +6634,12 @@
      "tipo": "Mlv",
      "prof": 30.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399702.html"
+    },
+    "EMSC": {
+     "mag": 3.6,
+     "tipo": "ml",
+     "prof": 30.3,
+     "url": null
     }
    }
   },
@@ -4354,6 +6664,12 @@
      "tipo": "mb",
      "prof": 112.964,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rj"
+    },
+    "EMSC": {
+     "mag": 4.7,
+     "tipo": "mb",
+     "prof": 111.0,
+     "url": null
     }
    }
   },
@@ -4372,6 +6688,12 @@
      "tipo": "Mlv",
      "prof": 123.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399697.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "m",
+     "prof": 123.2,
+     "url": null
     }
    }
   },
@@ -4390,6 +6712,12 @@
      "tipo": "Mlv",
      "prof": 211.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399696.html"
+    },
+    "EMSC": {
+     "mag": 3.3,
+     "tipo": "ml",
+     "prof": 211.1,
+     "url": null
     }
    }
   },
@@ -4408,6 +6736,12 @@
      "tipo": "Mlv",
      "prof": 200.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399695.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 200.5,
+     "url": null
     }
    }
   },
@@ -4426,6 +6760,12 @@
      "tipo": "Mlv",
      "prof": 116.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399694.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 116.1,
+     "url": null
     }
    }
   },
@@ -4444,6 +6784,12 @@
      "tipo": "Mlv",
      "prof": 31.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399691.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 30.7,
+     "url": null
     }
    }
   },
@@ -4462,6 +6808,12 @@
      "tipo": "Mlv",
      "prof": 98.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399686.html"
+    },
+    "EMSC": {
+     "mag": 3.7,
+     "tipo": "ml",
+     "prof": 97.9,
+     "url": null
     }
    }
   },
@@ -4486,6 +6838,12 @@
      "tipo": "mb",
      "prof": 104.18,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8r0"
+    },
+    "EMSC": {
+     "mag": 4.4,
+     "tipo": "mb",
+     "prof": 110.0,
+     "url": null
     }
    }
   },
@@ -4504,6 +6862,12 @@
      "tipo": "Mlv",
      "prof": 226.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399683.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 226.4,
+     "url": null
     }
    }
   },
@@ -4522,6 +6886,12 @@
      "tipo": "Mlv",
      "prof": 106.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399679.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 105.8,
+     "url": null
     }
    }
   },
@@ -4540,6 +6910,12 @@
      "tipo": "Mlv",
      "prof": 133.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399674.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 132.6,
+     "url": null
     }
    }
   },
@@ -4558,6 +6934,12 @@
      "tipo": "Mlv",
      "prof": 88.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399666.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 88.3,
+     "url": null
     }
    }
   },
@@ -4576,6 +6958,12 @@
      "tipo": "Mlv",
      "prof": 27.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399663.html"
+    },
+    "EMSC": {
+     "mag": 3.2,
+     "tipo": "ml",
+     "prof": 27.1,
+     "url": null
     }
    }
   },
@@ -4594,6 +6982,12 @@
      "tipo": "Mlv",
      "prof": 205.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399656.html"
+    },
+    "EMSC": {
+     "mag": 3.4,
+     "tipo": "ml",
+     "prof": 204.9,
+     "url": null
     }
    }
   },
@@ -4612,6 +7006,12 @@
      "tipo": "Mlv",
      "prof": 81.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399657.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 80.7,
+     "url": null
     }
    }
   },
@@ -4630,6 +7030,12 @@
      "tipo": "Mlv",
      "prof": 137.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399649.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 136.9,
+     "url": null
     }
    }
   },
@@ -4648,6 +7054,12 @@
      "tipo": "Mlv",
      "prof": 157.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399643.html"
+    },
+    "EMSC": {
+     "mag": 3.1,
+     "tipo": "ml",
+     "prof": 157.2,
+     "url": null
     }
    }
   },
@@ -4666,6 +7078,12 @@
      "tipo": "Mlv",
      "prof": 81.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399633.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 80.7,
+     "url": null
     }
    }
   },
@@ -4684,6 +7102,12 @@
      "tipo": "Mlv",
      "prof": 132.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399629.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 131.6,
+     "url": null
     }
    }
   },
@@ -4708,6 +7132,12 @@
      "tipo": "mb",
      "prof": 38.209,
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8nl"
+    },
+    "EMSC": {
+     "mag": 5.0,
+     "tipo": "mb",
+     "prof": 33.4,
+     "url": null
     }
    }
   },
@@ -4726,6 +7156,12 @@
      "tipo": "Mlv",
      "prof": 112.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399623.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 111.9,
+     "url": null
     }
    }
   },
@@ -4744,6 +7180,12 @@
      "tipo": "Mlv",
      "prof": 30.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399619.html"
+    },
+    "EMSC": {
+     "mag": 3.4,
+     "tipo": "ml",
+     "prof": 30.1,
+     "url": null
     }
    }
   },
@@ -4762,6 +7204,12 @@
      "tipo": "Mlv",
      "prof": 148.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399614.html"
+    },
+    "EMSC": {
+     "mag": 2.8,
+     "tipo": "ml",
+     "prof": 148.1,
+     "url": null
     }
    }
   },
@@ -4780,6 +7228,12 @@
      "tipo": "Mlv",
      "prof": 102.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399610.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 102.4,
+     "url": null
     }
    }
   },
@@ -4798,6 +7252,12 @@
      "tipo": "Mlv",
      "prof": 40.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399598.html"
+    },
+    "EMSC": {
+     "mag": 4.3,
+     "tipo": "ml",
+     "prof": 39.8,
+     "url": null
     }
    }
   },
@@ -4816,6 +7276,12 @@
      "tipo": "Mlv",
      "prof": 20.0,
      "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399596.html"
+    },
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "ml",
+     "prof": 20.0,
+     "url": null
     }
    }
   }
