@@ -1,9 +1,9 @@
 {
- "actualizado": "2027-01-02T20:05:49.809377Z",
+ "actualizado": "2027-01-02T20:10:54.357076Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 264
+   "n": 263
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 314
+   "n": 313
   }
  },
  "eventos": [
@@ -7353,30 +7353,6 @@
      "mag": 2.6,
      "tipo": "ml",
      "prof": 88.3,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261226200539_-41.13_-73.91",
-   "tiempo": "2026-12-26T20:05:39Z",
-   "lat": -41.132,
-   "lon": -73.91,
-   "prof": 27.0,
-   "lugar": "41 km al O de Fresia",
-   "ref": "CSN",
-   "mag_max": 3.2,
-   "agencias": {
-    "CSN": {
-     "mag": 3.2,
-     "tipo": "Mlv",
-     "prof": 27.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399663.html"
-    },
-    "EMSC": {
-     "mag": 3.2,
-     "tipo": "ml",
-     "prof": 27.1,
      "url": null
     }
    }
