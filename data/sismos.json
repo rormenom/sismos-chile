@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T14:55:50.888858Z",
+ "actualizado": "2027-01-02T15:01:06.339648Z",
  "fuentes": {
   "CSN": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "USGS": {
    "ok": true,
-   "n": 14
+   "n": 13
   },
   "GFZ": {
    "ok": false,
@@ -19,6 +19,30 @@
   }
  },
  "eventos": [
+  {
+   "id": "20270102145420_-21.37_-68.91",
+   "tiempo": "2027-01-02T14:54:20Z",
+   "lat": -21.368,
+   "lon": -68.913,
+   "prof": 118.0,
+   "lugar": "66 km al SO de Mina Collahuasi",
+   "ref": "CSN",
+   "mag_max": 2.6,
+   "agencias": {
+    "CSN": {
+     "mag": 2.6,
+     "tipo": "Mlv",
+     "prof": 118.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400706.html"
+    },
+    "EMSC": {
+     "mag": 2.6,
+     "tipo": "ml",
+     "prof": 117.7,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20270102143638_-23.20_-68.22",
    "tiempo": "2027-01-02T14:36:38Z",
@@ -7311,36 +7335,6 @@
      "mag": 2.6,
      "tipo": "ml",
      "prof": 131.6,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261226145732_-26.26_-70.78",
-   "tiempo": "2026-12-26T14:57:32Z",
-   "lat": -26.257,
-   "lon": -70.781,
-   "prof": 44.0,
-   "lugar": "19 km al NO de Chañaral",
-   "ref": "CSN",
-   "mag_max": 5.0,
-   "agencias": {
-    "CSN": {
-     "mag": 5.0,
-     "tipo": "Mw",
-     "prof": 44.0,
-     "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/399626.html"
-    },
-    "USGS": {
-     "mag": 5.0,
-     "tipo": "mb",
-     "prof": 38.209,
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8nl"
-    },
-    "EMSC": {
-     "mag": 5.0,
-     "tipo": "mb",
-     "prof": 33.4,
      "url": null
     }
    }
