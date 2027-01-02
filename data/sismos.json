@@ -1,9 +1,9 @@
 {
- "actualizado": "2027-01-02T06:01:02.218537Z",
+ "actualizado": "2027-01-02T06:05:50.664933Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 257
+   "n": 258
   },
   "USGS": {
    "ok": true,
@@ -39,6 +39,30 @@
      "mag": 2.8,
      "tipo": "ml",
      "prof": 98.2,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20270102050007_-43.15_-73.75",
+   "tiempo": "2027-01-02T05:00:07Z",
+   "lat": -43.152,
+   "lon": -73.745,
+   "prof": 38.0,
+   "lugar": "11 km al O de Quellón",
+   "ref": "CSN",
+   "mag_max": 3.0,
+   "agencias": {
+    "CSN": {
+     "mag": 3.0,
+     "tipo": "Mlv",
+     "prof": 38.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400649.html"
+    },
+    "EMSC": {
+     "mag": 3.0,
+     "tipo": "ml",
+     "prof": 37.7,
      "url": null
     }
    }
@@ -7161,24 +7185,6 @@
      "mag": 3.1,
      "tipo": "ml",
      "prof": 101.7,
-     "url": null
-    }
-   }
-  },
-  {
-   "id": "20261226060028_-27.94_-66.71",
-   "tiempo": "2026-12-26T06:00:28Z",
-   "lat": -27.94,
-   "lon": -66.71,
-   "prof": 178.0,
-   "lugar": "CATAMARCA, ARGENTINA",
-   "ref": "EMSC",
-   "mag_max": 3.2,
-   "agencias": {
-    "EMSC": {
-     "mag": 3.2,
-     "tipo": "m",
-     "prof": 178.0,
      "url": null
     }
    }
