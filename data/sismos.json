@@ -1,9 +1,9 @@
 {
- "actualizado": "2027-01-02T18:41:15.843117Z",
+ "actualizado": "2027-01-02T18:45:53.969776Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 262
+   "n": 263
   },
   "USGS": {
    "ok": true,
@@ -15,10 +15,34 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 312
+   "n": 313
   }
  },
  "eventos": [
+  {
+   "id": "20270102183702_-19.98_-69.18",
+   "tiempo": "2027-01-02T18:37:02Z",
+   "lat": -19.978,
+   "lon": -69.181,
+   "prof": 99.0,
+   "lugar": "59 km al N de Pica",
+   "ref": "CSN",
+   "mag_max": 2.9,
+   "agencias": {
+    "CSN": {
+     "mag": 2.9,
+     "tipo": "Mlv",
+     "prof": 99.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400734.html"
+    },
+    "EMSC": {
+     "mag": 2.9,
+     "tipo": "ml",
+     "prof": 99.2,
+     "url": null
+    }
+   }
+  },
   {
    "id": "20270102182353_-24.17_-67.42",
    "tiempo": "2027-01-02T18:23:53Z",
