@@ -1,9 +1,9 @@
 {
- "actualizado": "2027-01-02T06:35:54.194226Z",
+ "actualizado": "2027-01-02T06:40:53.052024Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 259
+   "n": 260
   },
   "USGS": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 306
+   "n": 307
   }
  },
  "eventos": [
@@ -63,6 +63,30 @@
      "mag": 2.8,
      "tipo": "ml",
      "prof": 98.2,
+     "url": null
+    }
+   }
+  },
+  {
+   "id": "20270102051354_-43.23_-74.36",
+   "tiempo": "2027-01-02T05:13:54Z",
+   "lat": -43.235,
+   "lon": -74.363,
+   "prof": 14.0,
+   "lugar": "49 km al NE de Isla Guafo",
+   "ref": "CSN",
+   "mag_max": 2.7,
+   "agencias": {
+    "CSN": {
+     "mag": 2.7,
+     "tipo": "Mlv",
+     "prof": 14.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400650.html"
+    },
+    "EMSC": {
+     "mag": 2.7,
+     "tipo": "ml",
+     "prof": 14.4,
      "url": null
     }
    }
