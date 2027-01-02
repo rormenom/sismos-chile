@@ -1,9 +1,9 @@
 {
- "actualizado": "2027-01-02T11:45:54.139843Z",
+ "actualizado": "2027-01-02T11:50:53.456120Z",
  "fuentes": {
   "CSN": {
    "ok": true,
-   "n": 261
+   "n": 262
   },
   "USGS": {
    "ok": true,
@@ -15,20 +15,44 @@
   },
   "EMSC": {
    "ok": true,
-   "n": 310
+   "n": 311
   }
  },
  "eventos": [
   {
+   "id": "20270102114434_-32.01_-67.64",
+   "tiempo": "2027-01-02T11:44:34Z",
+   "lat": -32.01,
+   "lon": -67.64,
+   "prof": 10.0,
+   "lugar": "SAN JUAN, ARGENTINA",
+   "ref": "EMSC",
+   "mag_max": 2.5,
+   "agencias": {
+    "EMSC": {
+     "mag": 2.5,
+     "tipo": "m",
+     "prof": 10.0,
+     "url": null
+    }
+   }
+  },
+  {
    "id": "20270102114000_-21.19_-68.92",
    "tiempo": "2027-01-02T11:40:00Z",
-   "lat": -21.19,
-   "lon": -68.92,
+   "lat": -21.189,
+   "lon": -68.918,
    "prof": 119.0,
-   "lugar": "TARAPACA, CHILE",
-   "ref": "EMSC",
+   "lugar": "48 km al SO de Mina Collahuasi",
+   "ref": "CSN",
    "mag_max": 3.1,
    "agencias": {
+    "CSN": {
+     "mag": 3.1,
+     "tipo": "Mlv",
+     "prof": 119.0,
+     "url": "https://www.sismologia.cl/sismicidad/informes/2027/01/400690.html"
+    },
     "EMSC": {
      "mag": 3.1,
      "tipo": "ml",
